@@ -14,6 +14,12 @@
     "optTgt": 50,
     "minOptConf": 70,
     "minOptOI": 300,
+    "calibrationDays": 0,
+    "optionSegmentModels": false,
+    "mlRulesOnly": false,
+    "maxStopsPerDay": 3,
+    "maxOpenSignals": 10,
+    "alertMinConf": 75,
     "maxOptCapital": 15000,
     "sectorRsPenalty": 10,
     "oiWallBufferPct": 0.5,
@@ -41,6 +47,6 @@
     "_v": "v4"
   },
   "upstoxId": "132199",
-  "savedAt": "2026-11-29T10:15:50.491Z",
+  "savedAt": "2026-11-29T16:04:52.267Z",
   "version": "v4"
 }
