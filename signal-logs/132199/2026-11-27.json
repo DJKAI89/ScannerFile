@@ -78,27 +78,38 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 9.15,
       "targetT1": 45.75,
       "targetT2": 54.9,
       "targetT3": 64.05,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 37.55,
+          "time": "09:29:52",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 36.6,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 37.55,
+      "exitTime": "09:29:52",
+      "exitDate": "2026-11-30",
+      "pnlPct": 2.6,
+      "exitReason": "TIME_STOP",
       "note": "",
-      "livePrice": 30.95,
-      "livePnlPct": -15.44,
-      "mfePct": 1.78,
-      "maePct": -17.9
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 2.6,
+      "maePct": -17.9,
+      "realizedR": 0.1,
+      "mfeR": 0.1,
+      "maeR": -0.72,
+      "holdMins": 4327
     },
     {
       "id": "2026-11-27-0949-NIFTY-25850-CE",
@@ -204,13 +215,14 @@
       "note": ""
     }
   ],
-  "lastUpdated": "2026-11-28T10:22:19.120Z",
+  "lastUpdated": "2026-11-30T03:59:54.495Z",
+  "upstoxId": "132199",
   "date": "2026-11-27",
   "stats": {
     "total": 2,
-    "hits": 0,
+    "hits": 1,
     "sls": 1,
-    "open": 1,
-    "winRate": 0
+    "open": 0,
+    "winRate": 50
   }
 }
