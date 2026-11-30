@@ -424,28 +424,39 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "atr": 3.99,
       "dayChg": 4.004231684739483,
       "targetT1": 208.52,
       "targetT2": 212.49,
       "targetT3": 220.41,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 193.48,
+          "time": "09:29:52",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 196.62,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 193.48,
+      "exitTime": "09:29:52",
+      "exitDate": "2026-11-30",
+      "pnlPct": -1.6,
+      "exitReason": "TIME_STOP",
       "note": "",
-      "livePrice": 192.1,
-      "livePnlPct": -2.3,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0.01,
-      "maePct": -2.46
+      "maePct": -2.46,
+      "realizedR": -0.4,
+      "mfeR": 0,
+      "maeR": -0.61,
+      "holdMins": 5651
     },
     {
       "id": "2026-11-26-1212-SENSEX-84200-CE",
@@ -551,13 +562,14 @@
       "note": ""
     }
   ],
-  "lastUpdated": "2026-11-28T10:22:16.254Z",
+  "lastUpdated": "2026-11-30T03:59:52.932Z",
+  "upstoxId": "132199",
   "date": "2026-11-26",
   "stats": {
     "total": 5,
     "hits": 1,
-    "sls": 3,
-    "open": 1,
-    "winRate": 25
+    "sls": 4,
+    "open": 0,
+    "winRate": 20
   }
 }
