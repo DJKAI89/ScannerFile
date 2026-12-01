@@ -545,29 +545,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 11.02,
       "targetT1": 55.12,
       "targetT2": 66.15,
       "targetT3": 77.16,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 33.08,
+          "time": "11:30:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 44.1,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 33.08,
+      "exitTime": "11:30:00",
+      "exitDate": "2026-12-01",
+      "pnlPct": -24.99,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 6.54% > 2.5%",
-      "livePrice": 39,
-      "livePnlPct": -11.56,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0,
-      "maePct": -11.56
+      "maePct": -24.99,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 8773
     },
     {
       "id": "shadow-2026-11-25-INFY-1174-PE",
@@ -4875,29 +4886,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 2.34,
       "targetT1": 11.71,
       "targetT2": 14.05,
       "targetT3": 16.39,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 12.4,
+          "time": "10:20:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 9.37,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 12.4,
+      "exitTime": "10:20:00",
+      "exitDate": "2026-12-01",
+      "pnlPct": 32.34,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 3.98% > 2.5%",
-      "livePrice": 9.9,
-      "livePnlPct": 5.66,
-      "mfePct": 13.87,
-      "maePct": -7.04
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 32.34,
+      "maePct": -7.04,
+      "realizedR": 1.29,
+      "mfeR": 1.29,
+      "maeR": -0.28,
+      "holdMins": 8656
     },
     {
       "id": "shadow-2026-11-25-JWL-STOCK",
@@ -13126,5 +13148,5 @@
     }
   ],
   "date": "2026-11-25",
-  "lastUpdated": "2026-12-01T00:11:21.800Z"
+  "lastUpdated": "2026-12-01T22:58:49.090Z"
 }
