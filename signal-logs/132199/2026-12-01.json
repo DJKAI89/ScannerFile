@@ -84,20 +84,37 @@
       "targetT1": 144.06,
       "targetT2": 172.88,
       "targetT3": 201.68,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 115.25,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 144.06,
+          "time": "09:31:52",
+          "pctClosed": 50
+        },
+        {
+          "level": "T2",
+          "price": 194,
+          "time": "09:31:52",
+          "pctClosed": 30
+        }
+      ],
+      "remainingPct": 20,
+      "beActive": true,
+      "trailSL": 176.714,
+      "maxFavPrice": 194,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 194,
+      "livePnlPct": 68.33,
+      "mfePct": 68.33,
+      "maePct": 0
     }
   ],
-  "lastUpdated": "2026-12-01T03:46:44.898Z",
+  "lastUpdated": "2026-12-01T04:01:52.406Z",
   "upstoxId": "132199",
   "date": "2026-12-01",
   "stats": {
