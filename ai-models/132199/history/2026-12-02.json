@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-02",
+  "snapshot": {
+    "version": "ai-ensemble-v2",
+    "modelName": "AI Ensemble Brain",
+    "computedAt": "2026-12-02T09:14:37.510Z",
+    "stock": {
+      "trainedOn": 260,
+      "accuracy": 0.685,
+      "edge": 0.0256,
+      "walkForward": 0.415,
+      "topFeatures": [
+        {
+          "feature": "baseConf",
+          "gain": 0,
+          "splits": 21,
+          "importance": 0
+        },
+        {
+          "feature": "rr",
+          "gain": 0,
+          "splits": 6,
+          "importance": 0
+        },
+        {
+          "feature": "riskInv",
+          "gain": 0,
+          "splits": 17,
+          "importance": 0
+        },
+        {
+          "feature": "potential",
+          "gain": 0,
+          "splits": 67,
+          "importance": 0
+        },
+        {
+          "feature": "expectedWR",
+          "gain": 0,
+          "splits": 22,
+          "importance": 0
+        },
+        {
+          "feature": "adxBull",
+          "gain": 0,
+          "splits": 4,
+          "importance": 0
+        },
+        {
+          "feature": "weekday",
+          "gain": 0,
+          "splits": 14,
+          "importance": 0
+        },
+        {
+          "feature": "regime",
+          "gain": 0,
+          "splits": 2,
+          "importance": 0
+        }
+      ],
+      "servingLabel": "stock_midday",
+      "oofEdge": -0.1596,
+      "holdoutEdge": null,
+      "calibration": "walk-forward",
+      "degraded": false
+    },
+    "option": {
+      "trainedOn": 725,
+      "accuracy": 0.695,
+      "edge": 0.0577,
+      "walkForward": 0.685,
+      "topFeatures": [
+        {
+          "feature": "baseConf",
+          "gain": 0,
+          "splits": 47,
+          "importance": 0
+        },
+        {
+          "feature": "score",
+          "gain": 0,
+          "splits": 7,
+          "importance": 0
+        },
+        {
+          "feature": "composite",
+          "gain": 0,
+          "splits": 1,
+          "importance": 0
+        },
+        {
+          "feature": "volSpike",
+          "gain": 0,
+          "splits": 25,
+          "importance": 0
+        },
+        {
+          "feature": "oiBuildUp",
+          "gain": 0,
+          "splits": 1,
+          "importance": 0
+        },
+        {
+          "feature": "deltaAbs",
+          "gain": 0,
+          "splits": 18,
+          "importance": 0
+        },
+        {
+          "feature": "iv",
+          "gain": 0,
+          "splits": 41,
+          "importance": 0
+        },
+        {
+          "feature": "thetaAbs",
+          "gain": 0,
+          "splits": 56,
+          "importance": 0
+        }
+      ],
+      "servingLabel": "stock_pe",
+      "oofEdge": 0.0066,
+      "holdoutEdge": 0.0509,
+      "calibration": "walk-forward",
+      "degraded": false
+    }
+  },
+  "promotion": {
+    "stock": {
+      "promote": true,
+      "reason": "out-of-fold edge -0.0273 (live -0.0273)"
+    },
+    "option": {
+      "promote": true,
+      "reason": "out-of-fold edge 0.0413 (live 0.0324)"
+    }
+  },
+  "trainedOffline": true,
+  "userId": "132199"
+}
