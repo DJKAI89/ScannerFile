@@ -23410,29 +23410,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 32.5,
       "targetT1": 162.5,
       "targetT2": 195,
       "targetT3": 227.5,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 125,
+          "time": "14:50:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 130,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 125,
+      "exitTime": "14:50:00",
+      "exitDate": "2026-12-02",
+      "pnlPct": -3.85,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 9.42% > 2.5%",
-      "livePrice": 130,
-      "livePnlPct": 0,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0,
-      "maePct": 0
+      "maePct": -3.85,
+      "realizedR": -0.15,
+      "mfeR": 0,
+      "maeR": -0.15,
+      "holdMins": 8798
     },
     {
       "id": "shadow-2026-11-26-TCS-2260-CE",
@@ -27990,5 +28001,5 @@
     }
   ],
   "date": "2026-11-26",
-  "lastUpdated": "2026-12-02T09:11:39.818Z"
+  "lastUpdated": "2026-12-03T04:08:38.399Z"
 }
