@@ -10810,29 +10810,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 9.2,
       "targetT1": 46,
       "targetT2": 55.2,
       "targetT3": 64.4,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 43.5,
+          "time": "14:15:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 36.8,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 43.5,
+      "exitTime": "14:15:00",
+      "exitDate": "2026-12-03",
+      "pnlPct": 18.21,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 37.45,
-      "livePnlPct": 1.77,
-      "mfePct": 2.58,
-      "maePct": -0.41
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 18.21,
+      "maePct": -0.41,
+      "realizedR": 0.73,
+      "mfeR": 0.73,
+      "maeR": -0.02,
+      "holdMins": 10356
     },
     {
       "id": "shadow-2026-11-26-SHRIRAMFIN-940-CE",
@@ -28001,5 +28012,5 @@
     }
   ],
   "date": "2026-11-26",
-  "lastUpdated": "2026-12-03T04:08:38.399Z"
+  "lastUpdated": "2026-12-03T13:38:12.305Z"
 }
