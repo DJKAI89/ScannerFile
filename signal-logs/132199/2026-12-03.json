@@ -78,23 +78,38 @@
         "fiiAgainst": false
       },
       "regime": "CHOPPY",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 141.35,
       "targetT1": 706.75,
       "targetT2": 904.64,
       "targetT3": 1074.26,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 355.75,
+          "time": "13:32:31",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 565.4,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
-      "note": ""
+      "exitPrice": 355.75,
+      "exitTime": "13:32:31",
+      "exitDate": "2026-12-03",
+      "pnlPct": -37.08,
+      "exitReason": "SL",
+      "note": "",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -37.08,
+      "realizedR": -1.48,
+      "mfeR": 0,
+      "maeR": -1.48,
+      "holdMins": 138
     },
     {
       "id": "2026-12-03-1332-URBANCO-STOCK",
@@ -210,7 +225,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 196.36,
+      "livePnlPct": -0.09,
+      "mfePct": 0,
+      "maePct": -0.09
     },
     {
       "id": "2026-12-03-1332-KITEX-STOCK",
@@ -326,17 +345,21 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 188.59,
+      "livePnlPct": -0.03,
+      "mfePct": 0,
+      "maePct": -0.03
     }
   ],
-  "lastUpdated": "2026-12-03T08:02:25.499Z",
+  "lastUpdated": "2026-12-03T08:02:31.990Z",
   "upstoxId": "132199",
   "date": "2026-12-03",
   "stats": {
     "total": 3,
     "hits": 0,
-    "sls": 0,
-    "open": 3,
-    "winRate": null
+    "sls": 1,
+    "open": 2,
+    "winRate": 0
   }
 }
