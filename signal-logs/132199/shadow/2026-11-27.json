@@ -17850,25 +17850,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 66.25,
       "targetT1": 331.25,
       "targetT2": 397.5,
       "targetT3": 463.75,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 228.5,
+          "time": "13:15:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 265,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 228.5,
+      "exitTime": "13:15:00",
+      "exitDate": "2026-12-04",
+      "pnlPct": -13.77,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 21.16% > 2.5%"
+      "shadowReason": "spread: 21.16% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -13.77,
+      "realizedR": -0.55,
+      "mfeR": 0,
+      "maeR": -0.55,
+      "holdMins": 10137
     },
     {
       "id": "shadow-2026-11-27-ADANIPORTS-1800-CE",
@@ -21601,5 +21616,5 @@
     }
   ],
   "date": "2026-11-27",
-  "lastUpdated": "2026-12-04T05:28:25.301Z"
+  "lastUpdated": "2026-12-04T14:04:16.144Z"
 }
