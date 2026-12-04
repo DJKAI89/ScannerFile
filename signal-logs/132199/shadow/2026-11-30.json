@@ -2309,29 +2309,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 372.25,
       "targetT1": 1861.25,
       "targetT2": 2233.5,
       "targetT3": 2605.75,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 1423.45,
+          "time": "15:05:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 1489,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 1423.45,
+      "exitTime": "15:05:00",
+      "exitDate": "2026-12-04",
+      "pnlPct": -4.4,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 6.39% > 2.5%",
-      "livePrice": 1839.9,
-      "livePnlPct": 23.57,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 23.57,
-      "maePct": -18.02
+      "maePct": -18.02,
+      "realizedR": -0.18,
+      "mfeR": 0.94,
+      "maeR": -0.72,
+      "holdMins": 6095
     },
     {
       "id": "shadow-2026-11-30-ICICIBANK-1570-CE",
@@ -21940,29 +21951,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 82.37,
       "targetT1": 411.87,
       "targetT2": 494.25,
       "targetT3": 576.61,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 298.9,
+          "time": "14:15:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 329.5,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 298.9,
+      "exitTime": "14:15:00",
+      "exitDate": "2026-12-04",
+      "pnlPct": -9.29,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 7.97% > 2.5%",
-      "livePrice": 265.75,
-      "livePnlPct": -19.35,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0,
-      "maePct": -19.35
+      "maePct": -19.35,
+      "realizedR": -0.37,
+      "mfeR": 0,
+      "maeR": -0.77,
+      "holdMins": 5956
     },
     {
       "id": "shadow-2026-11-30-LODHA-1200-CE",
@@ -36697,25 +36719,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 429.16,
       "targetT1": 2145.81,
       "targetT2": 2574.98,
       "targetT3": 3004.13,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 2582.9,
+          "time": "12:15:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 1716.65,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 2582.9,
+      "exitTime": "12:15:00",
+      "exitDate": "2026-12-04",
+      "pnlPct": 50.46,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 182.21% > 2.5%"
+      "shadowReason": "spread: 182.21% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 50.46,
+      "maePct": 0,
+      "realizedR": 2.02,
+      "mfeR": 2.02,
+      "maeR": 0,
+      "holdMins": 5326
     },
     {
       "id": "shadow-2026-11-30-MOTHERSON-155-CE",
@@ -37623,5 +37660,5 @@
     }
   ],
   "date": "2026-11-30",
-  "lastUpdated": "2026-12-04T05:29:53.753Z"
+  "lastUpdated": "2026-12-04T14:04:25.519Z"
 }
