@@ -94,7 +94,7 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "atr": 61.84,
       "dayChg": -4.489223313352904,
@@ -104,22 +104,33 @@
       "targetT1": 2357.37,
       "targetT2": 2391.63,
       "targetT3": 2413.31,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 2210.6,
+          "time": "08:33:59",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 2246.7,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 2210.6,
+      "exitTime": "08:33:59",
+      "exitDate": "2026-12-05",
+      "pnlPct": -1.61,
+      "exitReason": "TIME_STOP",
       "note": "",
       "taken": false,
-      "livePrice": 2203.6,
-      "livePnlPct": -1.92,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0.23,
-      "maePct": -1.92
+      "maePct": -1.92,
+      "realizedR": -0.83,
+      "mfeR": 0.12,
+      "maeR": -0.99,
+      "holdMins": 4271
     },
     {
       "id": "2026-12-02-1156-JSWCEMENT-STOCK",
@@ -254,13 +265,14 @@
       "holdMins": 2967
     }
   ],
-  "lastUpdated": "2026-12-04T19:48:44.064Z",
+  "lastUpdated": "2026-12-05T03:03:59.731Z",
+  "upstoxId": "132199",
   "date": "2026-12-02",
   "stats": {
     "total": 2,
     "hits": 0,
-    "sls": 1,
-    "open": 1,
+    "sls": 2,
+    "open": 0,
     "winRate": 0
   }
 }
