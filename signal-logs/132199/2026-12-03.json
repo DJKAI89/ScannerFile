@@ -205,7 +205,7 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "atr": 10.05,
       "dayChg": 6.197989841132605,
@@ -215,21 +215,32 @@
       "targetT1": 217.68,
       "targetT2": 224.73,
       "targetT3": 238.83,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 197.42,
+          "time": "06:53:07",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 196.53,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 197.42,
+      "exitTime": "06:53:07",
+      "exitDate": "2026-12-07",
+      "pnlPct": 0.45,
+      "exitReason": "TIME_STOP",
       "note": "",
-      "livePrice": 197.5,
-      "livePnlPct": 0.49,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0.9,
-      "maePct": -2.38
+      "maePct": -2.38,
+      "realizedR": 0.06,
+      "mfeR": 0.13,
+      "maeR": -0.33,
+      "holdMins": 5361
     },
     {
       "id": "2026-12-03-1332-KITEX-STOCK",
@@ -325,7 +336,7 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "atr": 4.99,
       "dayChg": 17.752808988764045,
@@ -335,30 +346,42 @@
       "targetT1": 211.09,
       "targetT2": 218.58,
       "targetT3": 233.55,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 185.11,
+          "time": "06:53:07",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 188.64,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 185.11,
+      "exitTime": "06:53:07",
+      "exitDate": "2026-12-07",
+      "pnlPct": -1.87,
+      "exitReason": "TIME_STOP",
       "note": "",
-      "livePrice": 184.65,
-      "livePnlPct": -2.12,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0.77,
-      "maePct": -6.95
+      "maePct": -6.95,
+      "realizedR": -0.24,
+      "mfeR": 0.1,
+      "maeR": -0.88,
+      "holdMins": 5361
     }
   ],
-  "lastUpdated": "2026-12-05T05:06:02.357Z",
+  "lastUpdated": "2026-12-07T01:23:07.933Z",
+  "upstoxId": "132199",
   "date": "2026-12-03",
   "stats": {
     "total": 3,
-    "hits": 0,
-    "sls": 1,
-    "open": 2,
-    "winRate": 0
+    "hits": 1,
+    "sls": 2,
+    "open": 0,
+    "winRate": 33
   }
 }
