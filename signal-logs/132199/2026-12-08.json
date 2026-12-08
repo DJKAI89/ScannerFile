@@ -78,7 +78,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 7.45,
       "targetT1": 37.25,
@@ -96,17 +96,23 @@
           "price": 50.2,
           "time": "11:26:02",
           "pctClosed": 30
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 45.2,
+          "time": "12:57:32",
+          "pctClosed": 20
         }
       ],
-      "remainingPct": 20,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 45.730000000000004,
       "maxFavPrice": 50.2,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 45.2,
+      "exitTime": "12:57:32",
+      "exitDate": "2026-12-08",
+      "pnlPct": 50.5,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "taken": false
     },
@@ -793,33 +799,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "riskDist": 15.92,
       "targetT1": 79.62,
       "targetT2": 95.55,
       "targetT3": 111.46,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 47.2,
+          "time": "12:57:32",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 63.7,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 47.2,
+      "exitTime": "12:57:32",
+      "exitDate": "2026-12-08",
+      "pnlPct": -25.9,
+      "exitReason": "SL",
       "note": ""
     }
   ],
-  "lastUpdated": "2026-12-08T05:58:07.534Z",
+  "lastUpdated": "2026-12-08T07:27:32.154Z",
   "upstoxId": "132199",
   "date": "2026-12-08",
   "stats": {
     "total": 8,
-    "hits": 1,
-    "sls": 0,
-    "open": 7,
-    "winRate": 100
+    "hits": 2,
+    "sls": 1,
+    "open": 5,
+    "winRate": 67
   }
 }
