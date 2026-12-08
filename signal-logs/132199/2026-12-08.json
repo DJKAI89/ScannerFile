@@ -84,11 +84,18 @@
       "targetT1": 37.25,
       "targetT2": 44.7,
       "targetT3": 52.15,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 29.8,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 41.5,
+          "time": "10:40:29",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 50,
+      "beActive": true,
+      "trailSL": 37.03,
+      "maxFavPrice": 41.5,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
@@ -180,11 +187,18 @@
       "targetT1": 689.56,
       "targetT2": 827.47,
       "targetT3": 965.38,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 551.65,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 816.7,
+          "time": "10:40:29",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 50,
+      "beActive": true,
+      "trailSL": 733.9540000000001,
+      "maxFavPrice": 816.7,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
@@ -385,7 +399,7 @@
       "note": ""
     }
   ],
-  "lastUpdated": "2026-12-08T04:26:22.946Z",
+  "lastUpdated": "2026-12-08T05:10:30.627Z",
   "upstoxId": "132199",
   "date": "2026-12-08",
   "stats": {
