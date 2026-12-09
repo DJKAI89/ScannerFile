@@ -434,11 +434,18 @@
       "targetT1": 77.62,
       "targetT2": 93.15,
       "targetT3": 108.66,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 62.1,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 78.4,
+          "time": "09:40:58",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 50,
+      "beActive": true,
+      "trailSL": 69.08800000000001,
+      "maxFavPrice": 78.4,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
@@ -446,9 +453,9 @@
       "exitReason": null,
       "note": "",
       "taken": false,
-      "livePrice": 64.9,
-      "livePnlPct": 4.51,
-      "mfePct": 18.28,
+      "livePrice": 78.4,
+      "livePnlPct": 26.25,
+      "mfePct": 26.25,
       "maePct": -1.29
     },
     {
@@ -529,27 +536,38 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "riskDist": 152.91,
       "targetT1": 662.61,
       "targetT2": 815.52,
       "targetT3": 968.43,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 350,
+          "time": "09:40:58",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 509.7,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 350,
+      "exitTime": "09:40:58",
+      "exitDate": "2026-12-09",
+      "pnlPct": -31.33,
+      "exitReason": "SL",
       "note": "",
-      "livePrice": 530,
-      "livePnlPct": 3.98,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 9.23,
-      "maePct": -20.36
+      "maePct": -31.33,
+      "realizedR": -1.04,
+      "mfeR": 0.31,
+      "maeR": -1.04,
+      "holdMins": 1333
     },
     {
       "id": "2026-12-08-1127-FORTIS-920-CE",
@@ -646,8 +664,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 15.25,
-      "livePnlPct": -6.73,
+      "livePrice": 13.85,
+      "livePnlPct": -15.29,
       "mfePct": 1.53,
       "maePct": -17.13
     },
@@ -746,9 +764,9 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 27.1,
-      "livePnlPct": -9.82,
-      "mfePct": 0,
+      "livePrice": 36.75,
+      "livePnlPct": 22.3,
+      "mfePct": 22.3,
       "maePct": -22.8
     },
     {
@@ -1060,8 +1078,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 32.3,
-      "livePnlPct": 2.7,
+      "livePrice": 30,
+      "livePnlPct": -4.61,
       "mfePct": 5.56,
       "maePct": -9.06
     },
@@ -1160,9 +1178,9 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 57,
-      "livePnlPct": -7.17,
-      "mfePct": 0.16,
+      "livePrice": 67.7,
+      "livePnlPct": 10.26,
+      "mfePct": 10.26,
       "maePct": -8.71
     },
     {
@@ -1260,19 +1278,20 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 88,
-      "livePnlPct": -8.14,
-      "mfePct": 0,
+      "livePrice": 113,
+      "livePnlPct": 17.95,
+      "mfePct": 17.95,
       "maePct": -14.25
     }
   ],
-  "lastUpdated": "2026-12-09T03:44:55.976Z",
+  "lastUpdated": "2026-12-09T04:10:58.181Z",
+  "upstoxId": "132199",
   "date": "2026-12-08",
   "stats": {
     "total": 12,
     "hits": 3,
-    "sls": 2,
-    "open": 7,
-    "winRate": 60
+    "sls": 3,
+    "open": 6,
+    "winRate": 50
   }
 }
