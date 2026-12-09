@@ -95,10 +95,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 20.25,
-      "livePnlPct": 18.42,
+      "livePrice": 17.5,
+      "livePnlPct": 2.34,
       "mfePct": 18.42,
-      "maePct": 0
+      "maePct": -25.15
     },
     {
       "id": "2026-12-09-0954-TCS-2740-CE",
@@ -178,27 +178,38 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "riskDist": 15.99,
       "targetT1": 79.94,
       "targetT2": 95.93,
       "targetT3": 111.92,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 47.96,
+          "time": "10:25:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 63.95,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 47.96,
+      "exitTime": "10:25:00",
+      "exitDate": "2026-12-09",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
-      "livePrice": 75,
-      "livePnlPct": 17.28,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 21.19,
-      "maePct": 0
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0.85,
+      "maeR": -1,
+      "holdMins": 31
     },
     {
       "id": "2026-12-09-0954-ICICIBANK-2300-CE",
@@ -295,10 +306,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 16.8,
-      "livePnlPct": 5,
-      "mfePct": 5,
-      "maePct": -2.5
+      "livePrice": 16.2,
+      "livePnlPct": 1.25,
+      "mfePct": 6.25,
+      "maePct": -20.31
     },
     {
       "id": "2026-12-09-0954-HDFCBANK-870-CE",
@@ -395,10 +406,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 16.4,
-      "livePnlPct": -2.96,
+      "livePrice": 15.55,
+      "livePnlPct": -7.99,
       "mfePct": 0,
-      "maePct": -12.72
+      "maePct": -18.05
     },
     {
       "id": "2026-12-09-0954-RELIANCE-1300-PE",
@@ -608,10 +619,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 49.95,
-      "livePnlPct": -11.04,
-      "mfePct": 0,
-      "maePct": -11.04
+      "livePrice": 50.8,
+      "livePnlPct": -9.53,
+      "mfePct": 1.16,
+      "maePct": -24.04
     },
     {
       "id": "2026-12-09-1033-HCLTECH-1600-CE",
@@ -691,7 +702,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 10.83,
       "targetT1": 46.93,
@@ -703,22 +714,32 @@
           "price": 47.15,
           "time": "13:12:15",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 42.502,
+          "time": "10:40:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 42.502,
       "maxFavPrice": 49,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 42.5,
+      "exitTime": "10:40:00",
+      "exitDate": "2026-12-09",
+      "pnlPct": 24.17,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 49,
-      "livePnlPct": 35.73,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 35.73,
-      "maePct": 0
+      "maePct": 0,
+      "realizedR": 0.81,
+      "mfeR": 1.19,
+      "maeR": 0,
+      "holdMins": 7
     },
     {
       "id": "2026-12-09-1033-MAZDOCK-2080-CE",
@@ -815,10 +836,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 25.1,
-      "livePnlPct": -19.29,
-      "mfePct": 0,
-      "maePct": -19.94
+      "livePrice": 23.8,
+      "livePnlPct": -23.47,
+      "mfePct": 4.82,
+      "maePct": -23.47
     },
     {
       "id": "2026-12-09-1033-INDUSINDBK-1000-CE",
@@ -1032,10 +1053,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 12.5,
-      "livePnlPct": -15.82,
-      "mfePct": 0,
-      "maePct": -19.87
+      "livePrice": 12.1,
+      "livePnlPct": -18.52,
+      "mfePct": 1.68,
+      "maePct": -21.89
     },
     {
       "id": "2026-12-09-1302-DIXON-13500-CE",
@@ -1132,10 +1153,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 197.2,
-      "livePnlPct": -13.24,
+      "livePrice": 195.05,
+      "livePnlPct": -14.19,
       "mfePct": 0,
-      "maePct": -13.24
+      "maePct": -17.97
     },
     {
       "id": "2026-12-09-1302-KPITTECH-620-CE",
@@ -1232,10 +1253,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 12.7,
-      "livePnlPct": -8.96,
+      "livePrice": 12.85,
+      "livePnlPct": -7.89,
       "mfePct": 10.75,
-      "maePct": -8.96
+      "maePct": -13.98
     },
     {
       "id": "2026-12-09-1302-MCX-4350-CE",
@@ -1332,10 +1353,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 64.55,
-      "livePnlPct": 5.56,
+      "livePrice": 62.25,
+      "livePnlPct": 1.8,
       "mfePct": 5.56,
-      "maePct": -3.43
+      "maePct": -3.84
     },
     {
       "id": "2026-12-09-1302-TITAN-4950-CE",
@@ -1432,10 +1453,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 55.45,
-      "livePnlPct": 7.36,
+      "livePrice": 50.95,
+      "livePnlPct": -1.36,
       "mfePct": 7.36,
-      "maePct": -4.36
+      "maePct": -9.97
     },
     {
       "id": "2026-12-09-1350-SWIGGY-185-PE",
@@ -1532,10 +1553,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 7.81,
-      "livePnlPct": 5.68,
-      "mfePct": 5.68,
-      "maePct": 0
+      "livePrice": 8.02,
+      "livePnlPct": 8.53,
+      "mfePct": 11.64,
+      "maePct": -0.95
     },
     {
       "id": "2026-12-09-1350-ETERNAL-420-CE",
@@ -1632,10 +1653,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 5.45,
-      "livePnlPct": 2.83,
-      "mfePct": 2.83,
-      "maePct": 0
+      "livePrice": 5.5,
+      "livePnlPct": 3.77,
+      "mfePct": 12.26,
+      "maePct": -5.66
     },
     {
       "id": "2026-12-09-1350-MAHABANK-112-CE",
@@ -1721,20 +1742,27 @@
       "targetT1": 2.33,
       "targetT2": 2.87,
       "targetT3": 3.41,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 1.79,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 2.33,
+          "time": "15:00:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 50,
+      "beActive": true,
+      "trailSL": 2.0060000000000002,
+      "maxFavPrice": 2.33,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 2.25,
-      "livePnlPct": 25.7,
-      "mfePct": 25.7,
+      "livePrice": 2.07,
+      "livePnlPct": 15.64,
+      "mfePct": 30.17,
       "maePct": 0
     },
     {
@@ -1832,10 +1860,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 43.85,
-      "livePnlPct": 5.41,
-      "mfePct": 5.41,
-      "maePct": 0
+      "livePrice": 42.95,
+      "livePnlPct": 3.25,
+      "mfePct": 18.15,
+      "maePct": -2.4
     },
     {
       "id": "2026-12-09-1435-CUPID-STOCK",
@@ -1952,20 +1980,19 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 468.3,
-      "livePnlPct": 0.12,
-      "mfePct": 0.12,
-      "maePct": 0
+      "livePrice": 469.25,
+      "livePnlPct": 0.32,
+      "mfePct": 0.32,
+      "maePct": -0.12
     }
   ],
-  "lastUpdated": "2026-12-09T09:13:13.444Z",
-  "upstoxId": "132199",
+  "lastUpdated": "2026-12-09T18:16:19.951Z",
   "date": "2026-12-09",
   "stats": {
     "total": 19,
-    "hits": 2,
-    "sls": 0,
-    "open": 17,
-    "winRate": 100
+    "hits": 3,
+    "sls": 1,
+    "open": 15,
+    "winRate": 75
   }
 }
