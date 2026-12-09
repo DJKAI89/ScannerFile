@@ -680,8 +680,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 13.85,
-      "livePnlPct": -15.29,
+      "livePrice": 13.3,
+      "livePnlPct": -18.65,
       "mfePct": 1.53,
       "maePct": -23.55
     },
@@ -1111,8 +1111,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 25,
-      "livePnlPct": -20.51,
+      "livePrice": 26.65,
+      "livePnlPct": -15.26,
       "mfePct": 5.56,
       "maePct": -23.69
     },
@@ -1194,7 +1194,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 18.42,
       "targetT1": 79.82,
@@ -1206,22 +1206,32 @@
           "price": 81.5,
           "time": "13:03:43",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 74.35,
+          "time": "15:00:20",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 76.948,
       "maxFavPrice": 88,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 74.35,
+      "exitTime": "15:00:20",
+      "exitDate": "2026-12-09",
+      "pnlPct": 26.91,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 88,
-      "livePnlPct": 43.32,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 43.32,
-      "maePct": -8.71
+      "maePct": -8.71,
+      "realizedR": 0.9,
+      "mfeR": 1.44,
+      "maeR": -0.29,
+      "holdMins": 1536
     },
     {
       "id": "2026-12-08-1324-TATAELXSI-4100-CE",
@@ -1337,14 +1347,14 @@
       "maePct": -14.25
     }
   ],
-  "lastUpdated": "2026-12-09T08:08:58.620Z",
+  "lastUpdated": "2026-12-09T09:30:20.510Z",
   "upstoxId": "132199",
   "date": "2026-12-08",
   "stats": {
     "total": 12,
-    "hits": 6,
+    "hits": 7,
     "sls": 3,
-    "open": 3,
-    "winRate": 67
+    "open": 2,
+    "winRate": 70
   }
 }
