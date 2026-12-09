@@ -440,12 +440,18 @@
           "price": 78.4,
           "time": "09:40:58",
           "pctClosed": 50
+        },
+        {
+          "level": "T2",
+          "price": 98.1,
+          "time": "09:53:01",
+          "pctClosed": 30
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 20,
       "beActive": true,
-      "trailSL": 70.038,
-      "maxFavPrice": 79.35,
+      "trailSL": 88.788,
+      "maxFavPrice": 98.1,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
@@ -453,9 +459,9 @@
       "exitReason": null,
       "note": "",
       "taken": false,
-      "livePrice": 79.35,
-      "livePnlPct": 27.78,
-      "mfePct": 27.78,
+      "livePrice": 98.1,
+      "livePnlPct": 57.97,
+      "mfePct": 57.97,
       "maePct": -1.29
     },
     {
@@ -664,8 +670,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 14.4,
-      "livePnlPct": -11.93,
+      "livePrice": 13.9,
+      "livePnlPct": -14.98,
       "mfePct": 1.53,
       "maePct": -17.13
     },
@@ -753,20 +759,27 @@
       "targetT1": 39.06,
       "targetT2": 48.07,
       "targetT3": 57.08,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 30.05,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 40,
+          "time": "09:53:01",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 50,
+      "beActive": true,
+      "trailSL": 34.594,
+      "maxFavPrice": 40,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 38.8,
-      "livePnlPct": 29.12,
-      "mfePct": 29.12,
+      "livePrice": 40,
+      "livePnlPct": 33.11,
+      "mfePct": 33.11,
       "maePct": -22.8
     },
     {
@@ -1078,8 +1091,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 28.9,
-      "livePnlPct": -8.11,
+      "livePrice": 30.1,
+      "livePnlPct": -4.29,
       "mfePct": 5.56,
       "maePct": -9.06
     },
@@ -1178,9 +1191,9 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 69,
-      "livePnlPct": 12.38,
-      "mfePct": 12.38,
+      "livePrice": 73.95,
+      "livePnlPct": 20.44,
+      "mfePct": 20.44,
       "maePct": -8.71
     },
     {
@@ -1284,7 +1297,7 @@
       "maePct": -14.25
     }
   ],
-  "lastUpdated": "2026-12-09T04:13:39.703Z",
+  "lastUpdated": "2026-12-09T04:23:01.046Z",
   "upstoxId": "132199",
   "date": "2026-12-08",
   "stats": {
