@@ -94,7 +94,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 19.75,
+      "livePnlPct": 15.5,
+      "mfePct": 15.5,
+      "maePct": 0
     },
     {
       "id": "2026-12-09-0954-TCS-2740-CE",
@@ -190,7 +194,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 74.5,
+      "livePnlPct": 16.5,
+      "mfePct": 16.5,
+      "maePct": 0
     },
     {
       "id": "2026-12-09-0954-ICICIBANK-2300-CE",
@@ -286,7 +294,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 15.6,
+      "livePnlPct": -2.5,
+      "mfePct": 0,
+      "maePct": -2.5
     },
     {
       "id": "2026-12-09-0954-HDFCBANK-870-CE",
@@ -382,7 +394,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 15.5,
+      "livePnlPct": -8.28,
+      "mfePct": 0,
+      "maePct": -8.28
     },
     {
       "id": "2026-12-09-0954-RELIANCE-1300-PE",
@@ -478,7 +494,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 20.6,
+      "livePnlPct": 18.73,
+      "mfePct": 18.73,
+      "maePct": 0
     },
     {
       "id": "2026-12-09-1033-BSE-4350-CE",
@@ -574,7 +594,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 54.55,
+      "livePnlPct": -2.85,
+      "mfePct": 0,
+      "maePct": -2.85
     },
     {
       "id": "2026-12-09-1033-HCLTECH-1600-CE",
@@ -660,17 +684,28 @@
       "targetT1": 46.93,
       "targetT2": 57.76,
       "targetT3": 68.59,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 36.1,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 47.15,
+          "time": "13:12:15",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 50,
+      "beActive": true,
+      "trailSL": 40.652,
+      "maxFavPrice": 47.15,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 47.15,
+      "livePnlPct": 30.61,
+      "mfePct": 30.61,
+      "maePct": 0
     },
     {
       "id": "2026-12-09-1033-MAZDOCK-2080-CE",
@@ -766,7 +801,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 25.75,
+      "livePnlPct": -17.2,
+      "mfePct": 0,
+      "maePct": -17.2
     },
     {
       "id": "2026-12-09-1033-INDUSINDBK-1000-CE",
@@ -869,7 +908,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 17,
+      "livePnlPct": 23.64,
+      "mfePct": 23.64,
+      "maePct": 0
     },
     {
       "id": "2026-12-09-1033-INDHOTEL-950-CE",
@@ -965,7 +1008,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 13.15,
+      "livePnlPct": -11.45,
+      "mfePct": 0,
+      "maePct": -11.45
     },
     {
       "id": "2026-12-09-1302-DIXON-13500-CE",
@@ -1061,7 +1108,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 209.2,
+      "livePnlPct": -7.96,
+      "mfePct": 0,
+      "maePct": -7.96
     },
     {
       "id": "2026-12-09-1302-KPITTECH-620-CE",
@@ -1157,7 +1208,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 15.45,
+      "livePnlPct": 10.75,
+      "mfePct": 10.75,
+      "maePct": 0
     },
     {
       "id": "2026-12-09-1302-MCX-4350-CE",
@@ -1253,7 +1308,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 63.15,
+      "livePnlPct": 3.27,
+      "mfePct": 3.27,
+      "maePct": 0
     },
     {
       "id": "2026-12-09-1302-TITAN-4950-CE",
@@ -1349,10 +1408,14 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 49.4,
+      "livePnlPct": -4.36,
+      "mfePct": 0,
+      "maePct": -4.36
     }
   ],
-  "lastUpdated": "2026-12-09T07:41:30.537Z",
+  "lastUpdated": "2026-12-09T07:42:15.397Z",
   "upstoxId": "132199",
   "date": "2026-12-09",
   "stats": {
