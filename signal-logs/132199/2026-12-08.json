@@ -428,7 +428,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 15.52,
       "targetT1": 77.62,
@@ -446,23 +446,33 @@
           "price": 98.1,
           "time": "09:53:01",
           "pctClosed": 30
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 77.7,
+          "time": "10:32:02",
+          "pctClosed": 20
         }
       ],
-      "remainingPct": 20,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 88.788,
       "maxFavPrice": 98.1,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 77.7,
+      "exitTime": "10:32:02",
+      "exitDate": "2026-12-09",
+      "pnlPct": 35.54,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "taken": false,
-      "livePrice": 95,
-      "livePnlPct": 52.98,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 57.97,
-      "maePct": -1.29
+      "maePct": -1.29,
+      "realizedR": 1.42,
+      "mfeR": 2.32,
+      "maeR": -0.05,
+      "holdMins": 1476
     },
     {
       "id": "2026-12-08-1127-FORCEMOT-25500-CE",
@@ -670,8 +680,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 14.05,
-      "livePnlPct": -14.07,
+      "livePrice": 13.6,
+      "livePnlPct": -16.82,
       "mfePct": 1.53,
       "maePct": -17.13
     },
@@ -753,7 +763,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 9.01,
       "targetT1": 39.06,
@@ -765,22 +775,32 @@
           "price": 40,
           "time": "09:53:01",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 37.25,
+          "time": "10:32:02",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 38.394,
       "maxFavPrice": 43.8,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 37.25,
+      "exitTime": "10:32:02",
+      "exitDate": "2026-12-09",
+      "pnlPct": 28.54,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 42.8,
-      "livePnlPct": 42.43,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 42.43,
-      "maePct": -22.8
+      "maePct": -22.8,
+      "realizedR": 0.95,
+      "mfeR": 1.42,
+      "maeR": -0.76,
+      "holdMins": 1385
     },
     {
       "id": "2026-12-08-1127-SRF-2800-CE",
@@ -1091,10 +1111,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 31.7,
-      "livePnlPct": 0.79,
+      "livePrice": 25.4,
+      "livePnlPct": -19.24,
       "mfePct": 5.56,
-      "maePct": -9.06
+      "maePct": -19.24
     },
     {
       "id": "2026-12-08-1324-TCS-2720-CE",
@@ -1191,8 +1211,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 72.8,
-      "livePnlPct": 18.57,
+      "livePrice": 59.65,
+      "livePnlPct": -2.85,
       "mfePct": 20.44,
       "maePct": -8.71
     },
@@ -1280,31 +1300,38 @@
       "targetT1": 124.54,
       "targetT2": 153.28,
       "targetT3": 182.02,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 95.8,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 153.1,
+          "time": "10:32:02",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 50,
+      "beActive": true,
+      "trailSL": 135.856,
+      "maxFavPrice": 153.1,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 113.05,
-      "livePnlPct": 18.01,
-      "mfePct": 20.56,
+      "livePrice": 153.1,
+      "livePnlPct": 59.81,
+      "mfePct": 59.81,
       "maePct": -14.25
     }
   ],
-  "lastUpdated": "2026-12-09T04:25:21.038Z",
+  "lastUpdated": "2026-12-09T05:02:02.551Z",
   "upstoxId": "132199",
   "date": "2026-12-08",
   "stats": {
     "total": 12,
-    "hits": 3,
+    "hits": 5,
     "sls": 3,
-    "open": 6,
-    "winRate": 50
+    "open": 4,
+    "winRate": 63
   }
 }
