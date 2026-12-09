@@ -3,7 +3,7 @@
   "snapshot": {
     "version": "ai-ensemble-v2",
     "modelName": "AI Ensemble Brain",
-    "computedAt": "2026-12-02T09:14:37.510Z",
+    "computedAt": "2026-12-09T03:01:48.074Z",
     "stock": {
       "trainedOn": 260,
       "accuracy": 0.685,
@@ -127,16 +127,5 @@
       "degraded": true
     }
   },
-  "promotion": {
-    "stock": {
-      "promote": false,
-      "reason": "out-of-fold edge fell -0.0273 -> -0.1033"
-    },
-    "option": {
-      "promote": false,
-      "reason": "out-of-fold edge fell 0.0201 -> -0.0111"
-    }
-  },
-  "trainedOffline": true,
-  "userId": "132199"
+  "upstoxId": "132199"
 }
