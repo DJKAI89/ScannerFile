@@ -95,7 +95,11 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "taken": false
+      "taken": false,
+      "livePrice": 35.2,
+      "livePnlPct": -16.59,
+      "mfePct": 0,
+      "maePct": -24.76
     },
     {
       "id": "2026-12-10-1003-TRIDENT-STOCK",
@@ -201,17 +205,28 @@
       "targetT1": 28.56,
       "targetT2": 29.28,
       "targetT3": 30.72,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 26.4,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 28.56,
+          "time": "11:10:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 50,
+      "beActive": true,
+      "trailSL": 27.419999999999998,
+      "maxFavPrice": 28.56,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 27.81,
+      "livePnlPct": 5.34,
+      "mfePct": 8.18,
+      "maePct": -0.15
     },
     {
       "id": "2026-12-10-1003-CUPID-STOCK",
@@ -327,7 +342,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 470,
+      "livePnlPct": 0.15,
+      "mfePct": 0.43,
+      "maePct": -1.25
     },
     {
       "id": "2026-12-10-1420-SWIGGY-185-PE",
@@ -423,7 +442,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 4.32,
+      "livePnlPct": -11.29,
+      "mfePct": 0,
+      "maePct": -14.99
     },
     {
       "id": "2026-12-10-1420-TATAELXSI-4100-CE",
@@ -519,7 +542,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 109,
+      "livePnlPct": -4.18,
+      "mfePct": 0,
+      "maePct": -4.18
     },
     {
       "id": "2026-12-10-1420-TCS-2680-CE",
@@ -615,11 +642,14 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 66.35,
+      "livePnlPct": 0.68,
+      "mfePct": 7.89,
+      "maePct": -1.21
     }
   ],
-  "lastUpdated": "2026-12-10T08:50:25.052Z",
-  "upstoxId": "132199",
+  "lastUpdated": "2026-12-10T20:00:45.911Z",
   "date": "2026-12-10",
   "stats": {
     "total": 6,
