@@ -300,27 +300,38 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 4.8,
       "targetT1": 20.8,
       "targetT2": 25.6,
       "targetT3": 30.4,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 11.2,
+          "time": "09:20:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 16,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 11.2,
+      "exitTime": "09:20:00",
+      "exitDate": "2026-12-10",
+      "pnlPct": -30,
+      "exitReason": "SL",
       "note": "",
-      "livePrice": 13.6,
-      "livePnlPct": -15,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 21.88,
-      "maePct": -21.25
+      "maePct": -30,
+      "realizedR": -1,
+      "mfeR": 0.73,
+      "maeR": -1,
+      "holdMins": 1406
     },
     {
       "id": "2026-12-09-0954-HDFCBANK-870-CE",
@@ -1430,10 +1441,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 45.7,
-      "livePnlPct": -25.27,
+      "livePrice": 49.05,
+      "livePnlPct": -19.79,
       "mfePct": 13,
-      "maePct": -25.27
+      "maePct": -27.23
     },
     {
       "id": "2026-12-09-1302-TITAN-4950-CE",
@@ -1981,27 +1992,50 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 12.48,
       "targetT1": 54.08,
       "targetT2": 66.56,
       "targetT3": 79.04,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 41.6,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 54.6,
+          "time": "09:20:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "T2",
+          "price": 66.56,
+          "time": "09:20:00",
+          "pctClosed": 30
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 59.072,
+          "time": "09:25:00",
+          "pctClosed": 20
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 59.072,
+      "maxFavPrice": 66.56,
+      "exitPrice": 59.07,
+      "exitTime": "09:25:00",
+      "exitDate": "2026-12-10",
+      "pnlPct": 42.02,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 43,
-      "livePnlPct": 3.37,
-      "mfePct": 22.84,
-      "maePct": -4.93
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 60,
+      "maePct": -4.93,
+      "realizedR": 1.4,
+      "mfeR": 2,
+      "maeR": -0.16,
+      "holdMins": 1175
     },
     {
       "id": "2026-12-09-1435-CUPID-STOCK",
@@ -2118,20 +2152,19 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 468.95,
-      "livePnlPct": 0.26,
+      "livePrice": 470,
+      "livePnlPct": 0.48,
       "mfePct": 1.08,
-      "maePct": -0.32
+      "maePct": -2.35
     }
   ],
-  "lastUpdated": "2026-12-10T08:50:52.640Z",
-  "upstoxId": "132199",
+  "lastUpdated": "2026-12-10T20:00:39.933Z",
   "date": "2026-12-09",
   "stats": {
     "total": 19,
-    "hits": 6,
-    "sls": 9,
-    "open": 4,
-    "winRate": 40
+    "hits": 7,
+    "sls": 10,
+    "open": 2,
+    "winRate": 41
   }
 }
