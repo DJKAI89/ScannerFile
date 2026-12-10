@@ -1736,7 +1736,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 0.54,
       "targetT1": 2.33,
@@ -1748,22 +1748,32 @@
           "price": 2.33,
           "time": "15:00:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 2.0060000000000002,
+          "time": "14:00:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 2.0060000000000002,
       "maxFavPrice": 2.33,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 2.01,
+      "exitTime": "14:00:00",
+      "exitDate": "2026-12-09",
+      "pnlPct": 21.12,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 2.07,
-      "livePnlPct": 15.64,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 30.17,
-      "maePct": 0
+      "maePct": 0,
+      "realizedR": 0.7,
+      "mfeR": 1,
+      "maeR": 0,
+      "holdMins": 10
     },
     {
       "id": "2026-12-09-1350-POLICYBZR-1240-CE",
@@ -1986,13 +1996,13 @@
       "maePct": -0.12
     }
   ],
-  "lastUpdated": "2026-12-09T18:16:19.951Z",
+  "lastUpdated": "2026-12-10T01:37:07.767Z",
   "date": "2026-12-09",
   "stats": {
     "total": 19,
-    "hits": 3,
+    "hits": 4,
     "sls": 1,
-    "open": 15,
-    "winRate": 75
+    "open": 14,
+    "winRate": 80
   }
 }
