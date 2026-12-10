@@ -663,27 +663,38 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "riskDist": 4.9,
       "targetT1": 21.25,
       "targetT2": 26.15,
       "targetT3": 31.05,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 10.8,
+          "time": "15:28:36",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 16.35,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 10.8,
+      "exitTime": "15:28:36",
+      "exitDate": "2026-12-10",
+      "pnlPct": -33.94,
+      "exitReason": "SL",
       "note": "",
-      "livePrice": 13.35,
-      "livePnlPct": -18.35,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 1.53,
-      "maePct": -23.85
+      "maePct": -33.94,
+      "realizedR": -1.13,
+      "mfeR": 0.05,
+      "maeR": -1.13,
+      "holdMins": 3121
     },
     {
       "id": "2026-12-08-1127-HCLTECH-1600-CE",
@@ -1358,13 +1369,14 @@
       "maePct": -14.25
     }
   ],
-  "lastUpdated": "2026-12-10T01:36:53.484Z",
+  "lastUpdated": "2026-12-10T09:58:36.602Z",
+  "upstoxId": "132199",
   "date": "2026-12-08",
   "stats": {
     "total": 12,
     "hits": 7,
-    "sls": 4,
-    "open": 1,
-    "winRate": 64
+    "sls": 5,
+    "open": 0,
+    "winRate": 58
   }
 }
