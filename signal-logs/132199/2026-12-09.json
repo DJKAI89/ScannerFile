@@ -317,8 +317,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 12.6,
-      "livePnlPct": -21.25,
+      "livePrice": 13.8,
+      "livePnlPct": -13.75,
       "mfePct": 21.88,
       "maePct": -21.25
     },
@@ -417,8 +417,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 14.55,
-      "livePnlPct": -13.91,
+      "livePrice": 13.9,
+      "livePnlPct": -17.75,
       "mfePct": 0,
       "maePct": -18.05
     },
@@ -841,27 +841,38 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 9.33,
       "targetT1": 40.43,
       "targetT2": 49.76,
       "targetT3": 59.09,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 20.7,
+          "time": "12:36:18",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 31.1,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 20.7,
+      "exitTime": "12:36:18",
+      "exitDate": "2026-12-10",
+      "pnlPct": -33.44,
+      "exitReason": "SL",
       "note": "",
-      "livePrice": 22.45,
-      "livePnlPct": -27.81,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 4.82,
-      "maePct": -27.81
+      "maePct": -33.44,
+      "realizedR": -1.11,
+      "mfeR": 0.16,
+      "maeR": -1.11,
+      "holdMins": 1563
     },
     {
       "id": "2026-12-09-1033-INDUSINDBK-1000-CE",
@@ -1169,27 +1180,38 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "riskDist": 68.19,
       "targetT1": 295.49,
       "targetT2": 363.68,
       "targetT3": 431.87,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 132,
+          "time": "12:36:18",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 227.3,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 132,
+      "exitTime": "12:36:18",
+      "exitDate": "2026-12-10",
+      "pnlPct": -41.93,
+      "exitReason": "SL",
       "note": "",
-      "livePrice": 164.2,
-      "livePnlPct": -27.76,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0,
-      "maePct": -27.76
+      "maePct": -41.93,
+      "realizedR": -1.4,
+      "mfeR": 0,
+      "maeR": -1.4,
+      "holdMins": 1414
     },
     {
       "id": "2026-12-09-1302-KPITTECH-620-CE",
@@ -1397,10 +1419,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 54.35,
-      "livePnlPct": -11.12,
+      "livePrice": 49.4,
+      "livePnlPct": -19.22,
       "mfePct": 13,
-      "maePct": -11.12
+      "maePct": -19.22
     },
     {
       "id": "2026-12-09-1302-TITAN-4950-CE",
@@ -1603,27 +1625,38 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "riskDist": 1.85,
       "targetT1": 9.24,
       "targetT2": 11.09,
       "targetT3": 12.94,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 4.32,
+          "time": "12:36:18",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 7.39,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 4.32,
+      "exitTime": "12:36:18",
+      "exitDate": "2026-12-10",
+      "pnlPct": -41.54,
+      "exitReason": "SL",
       "note": "",
-      "livePrice": 6.99,
-      "livePnlPct": -5.41,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 11.64,
-      "maePct": -5.41
+      "maePct": -41.54,
+      "realizedR": -1.66,
+      "mfeR": 0.46,
+      "maeR": -1.66,
+      "holdMins": 1366
     },
     {
       "id": "2026-12-09-1350-ETERNAL-420-CE",
@@ -1954,10 +1987,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 44.45,
-      "livePnlPct": 6.85,
+      "livePrice": 39.55,
+      "livePnlPct": -4.93,
       "mfePct": 22.84,
-      "maePct": -2.4
+      "maePct": -4.93
     },
     {
       "id": "2026-12-09-1435-CUPID-STOCK",
@@ -2074,20 +2107,20 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 469.25,
-      "livePnlPct": 0.32,
+      "livePrice": 466.25,
+      "livePnlPct": -0.32,
       "mfePct": 1.08,
-      "maePct": -0.12
+      "maePct": -0.32
     }
   ],
-  "lastUpdated": "2026-12-10T05:11:56.909Z",
+  "lastUpdated": "2026-12-10T07:06:18.700Z",
   "upstoxId": "132199",
   "date": "2026-12-09",
   "stats": {
     "total": 19,
     "hits": 6,
-    "sls": 5,
-    "open": 8,
-    "winRate": 55
+    "sls": 8,
+    "open": 5,
+    "winRate": 43
   }
 }
