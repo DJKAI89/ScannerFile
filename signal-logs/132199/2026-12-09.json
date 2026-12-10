@@ -317,9 +317,9 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 16.2,
-      "livePnlPct": 1.25,
-      "mfePct": 6.25,
+      "livePrice": 19.5,
+      "livePnlPct": 21.88,
+      "mfePct": 21.88,
       "maePct": -20.31
     },
     {
@@ -417,8 +417,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 15.55,
-      "livePnlPct": -7.99,
+      "livePrice": 15.85,
+      "livePnlPct": -6.21,
       "mfePct": 0,
       "maePct": -18.05
     },
@@ -630,8 +630,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 50.8,
-      "livePnlPct": -9.53,
+      "livePrice": 50.7,
+      "livePnlPct": -9.71,
       "mfePct": 1.16,
       "maePct": -24.04
     },
@@ -847,8 +847,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 23.8,
-      "livePnlPct": -23.47,
+      "livePrice": 28.3,
+      "livePnlPct": -9,
       "mfePct": 4.82,
       "maePct": -23.47
     },
@@ -1064,8 +1064,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 12.1,
-      "livePnlPct": -18.52,
+      "livePrice": 13.6,
+      "livePnlPct": -8.42,
       "mfePct": 1.68,
       "maePct": -21.89
     },
@@ -1164,8 +1164,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 195.05,
-      "livePnlPct": -14.19,
+      "livePrice": 193.1,
+      "livePnlPct": -15.05,
       "mfePct": 0,
       "maePct": -17.97
     },
@@ -1375,9 +1375,9 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 62.25,
-      "livePnlPct": 1.8,
-      "mfePct": 5.56,
+      "livePrice": 69.1,
+      "livePnlPct": 13,
+      "mfePct": 13,
       "maePct": -3.84
     },
     {
@@ -1458,7 +1458,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 15.5,
       "targetT1": 67.15,
@@ -1476,22 +1476,32 @@
           "price": 87,
           "time": "09:29:15",
           "pctClosed": 30
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 76.5,
+          "time": "09:30:00",
+          "pctClosed": 20
         }
       ],
-      "remainingPct": 20,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 77.95,
       "maxFavPrice": 87.25,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 76.5,
+      "exitTime": "09:30:00",
+      "exitDate": "2026-12-10",
+      "pnlPct": 45.16,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 50.95,
-      "livePnlPct": -1.36,
-      "mfePct": 7.36,
-      "maePct": -9.97
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 68.44,
+      "maePct": -9.97,
+      "realizedR": 1.5,
+      "mfeR": 2.28,
+      "maeR": -0.33,
+      "holdMins": 1228
     },
     {
       "id": "2026-12-09-1350-SWIGGY-185-PE",
@@ -1588,8 +1598,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 8.02,
-      "livePnlPct": 8.53,
+      "livePrice": 7.97,
+      "livePnlPct": 7.85,
       "mfePct": 11.64,
       "maePct": -0.95
     },
@@ -1688,8 +1698,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 5.5,
-      "livePnlPct": 3.77,
+      "livePrice": 5.65,
+      "livePnlPct": 6.6,
       "mfePct": 12.26,
       "maePct": -5.66
     },
@@ -1905,9 +1915,9 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 42.95,
-      "livePnlPct": 3.25,
-      "mfePct": 18.15,
+      "livePrice": 51.1,
+      "livePnlPct": 22.84,
+      "mfePct": 22.84,
       "maePct": -2.4
     },
     {
@@ -2025,20 +2035,20 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 469.25,
-      "livePnlPct": 0.32,
-      "mfePct": 0.32,
+      "livePrice": 472.8,
+      "livePnlPct": 1.08,
+      "mfePct": 1.08,
       "maePct": -0.12
     }
   ],
-  "lastUpdated": "2026-12-10T03:59:24.771Z",
+  "lastUpdated": "2026-12-10T04:00:00.478Z",
   "upstoxId": "132199",
   "date": "2026-12-09",
   "stats": {
     "total": 19,
-    "hits": 4,
+    "hits": 5,
     "sls": 3,
-    "open": 12,
-    "winRate": 57
+    "open": 11,
+    "winRate": 63
   }
 }
