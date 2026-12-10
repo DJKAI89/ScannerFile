@@ -317,8 +317,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 13.8,
-      "livePnlPct": -13.75,
+      "livePrice": 13.6,
+      "livePnlPct": -15,
       "mfePct": 21.88,
       "maePct": -21.25
     },
@@ -400,27 +400,38 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 4.23,
       "targetT1": 21.13,
       "targetT2": 25.36,
       "targetT3": 29.59,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 12.2,
+          "time": "14:20:52",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 16.9,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 12.2,
+      "exitTime": "14:20:52",
+      "exitDate": "2026-12-10",
+      "pnlPct": -27.81,
+      "exitReason": "SL",
       "note": "",
-      "livePrice": 13.9,
-      "livePnlPct": -17.75,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0,
-      "maePct": -18.05
+      "maePct": -27.81,
+      "realizedR": -1.11,
+      "mfeR": 0,
+      "maeR": -1.11,
+      "holdMins": 1706
     },
     {
       "id": "2026-12-09-0954-RELIANCE-1300-PE",
@@ -1419,10 +1430,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 49.4,
-      "livePnlPct": -19.22,
+      "livePrice": 45.7,
+      "livePnlPct": -25.27,
       "mfePct": 13,
-      "maePct": -19.22
+      "maePct": -25.27
     },
     {
       "id": "2026-12-09-1302-TITAN-4950-CE",
@@ -1987,8 +1998,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 39.55,
-      "livePnlPct": -4.93,
+      "livePrice": 43,
+      "livePnlPct": 3.37,
       "mfePct": 22.84,
       "maePct": -4.93
     },
@@ -2107,20 +2118,20 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 466.25,
-      "livePnlPct": -0.32,
+      "livePrice": 468.95,
+      "livePnlPct": 0.26,
       "mfePct": 1.08,
       "maePct": -0.32
     }
   ],
-  "lastUpdated": "2026-12-10T07:06:18.700Z",
+  "lastUpdated": "2026-12-10T08:50:52.640Z",
   "upstoxId": "132199",
   "date": "2026-12-09",
   "stats": {
     "total": 19,
     "hits": 6,
-    "sls": 8,
-    "open": 5,
-    "winRate": 43
+    "sls": 9,
+    "open": 4,
+    "winRate": 40
   }
 }
