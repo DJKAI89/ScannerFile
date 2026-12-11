@@ -96,9 +96,9 @@
       "exitReason": null,
       "note": "",
       "taken": false,
-      "livePrice": 38.85,
-      "livePnlPct": -7.94,
-      "mfePct": 0,
+      "livePrice": 45,
+      "livePnlPct": 6.64,
+      "mfePct": 6.64,
       "maePct": -24.76
     },
     {
@@ -353,8 +353,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 471.85,
-      "livePnlPct": 0.54,
+      "livePrice": 470.9,
+      "livePnlPct": 0.34,
       "mfePct": 0.54,
       "maePct": -1.25
     },
@@ -436,27 +436,38 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "riskDist": 1.46,
       "targetT1": 6.33,
       "targetT2": 7.79,
       "targetT3": 9.25,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 3.35,
+          "time": "09:42:58",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 4.87,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 3.35,
+      "exitTime": "09:42:58",
+      "exitDate": "2026-12-11",
+      "pnlPct": -31.21,
+      "exitReason": "SL",
       "note": "",
-      "livePrice": 4.08,
-      "livePnlPct": -16.22,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0,
-      "maePct": -16.22
+      "maePct": -31.21,
+      "realizedR": -1.04,
+      "mfeR": 0,
+      "maeR": -1.04,
+      "holdMins": 1162
     },
     {
       "id": "2026-12-10-1420-TATAELXSI-4100-CE",
@@ -553,8 +564,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 81.95,
-      "livePnlPct": -27.96,
+      "livePrice": 94.6,
+      "livePnlPct": -16.84,
       "mfePct": 0,
       "maePct": -27.96
     },
@@ -670,14 +681,14 @@
       "holdMins": 1144
     }
   ],
-  "lastUpdated": "2026-12-11T03:54:33.505Z",
+  "lastUpdated": "2026-12-11T04:12:58.713Z",
   "upstoxId": "132199",
   "date": "2026-12-10",
   "stats": {
     "total": 6,
     "hits": 1,
-    "sls": 1,
-    "open": 4,
-    "winRate": 50
+    "sls": 2,
+    "open": 3,
+    "winRate": 33
   }
 }
