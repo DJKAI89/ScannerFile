@@ -3,7 +3,7 @@
   "snapshot": {
     "version": "ai-ensemble-v2",
     "modelName": "AI Ensemble Brain",
-    "computedAt": "2026-12-09T03:01:48.074Z",
+    "computedAt": "2026-12-11T04:36:50.066Z",
     "stock": {
       "trainedOn": 260,
       "accuracy": 0.685,
@@ -66,65 +66,65 @@
       "degraded": false
     },
     "option": {
-      "trainedOn": 1187,
-      "accuracy": 0.666,
-      "edge": 0.0411,
-      "walkForward": 0.635,
+      "trainedOn": 1261,
+      "accuracy": 0.675,
+      "edge": 0.0504,
+      "walkForward": 0.595,
       "topFeatures": [
         {
           "feature": "baseConf",
           "gain": 0,
-          "splits": 28,
+          "splits": 30,
           "importance": 0
         },
         {
           "feature": "score",
           "gain": 0,
-          "splits": 3,
+          "splits": 11,
           "importance": 0
         },
         {
           "feature": "composite",
           "gain": 0,
-          "splits": 3,
+          "splits": 4,
           "importance": 0
         },
         {
           "feature": "bullish",
           "gain": 0,
-          "splits": 22,
-          "importance": 0
-        },
-        {
-          "feature": "freshCross",
-          "gain": 0,
-          "splits": 2,
+          "splits": 21,
           "importance": 0
         },
         {
           "feature": "volSpike",
           "gain": 0,
-          "splits": 6,
+          "splits": 10,
           "importance": 0
         },
         {
           "feature": "deltaAbs",
           "gain": 0,
-          "splits": 6,
+          "splits": 12,
           "importance": 0
         },
         {
           "feature": "iv",
           "gain": 0,
-          "splits": 31,
+          "splits": 25,
+          "importance": 0
+        },
+        {
+          "feature": "thetaAbs",
+          "gain": 0,
+          "splits": 26,
           "importance": 0
         }
       ],
       "servingLabel": "stock_ce",
-      "oofEdge": -0.0072,
-      "holdoutEdge": -0.025,
+      "oofEdge": -0.0141,
+      "holdoutEdge": -0.0258,
       "calibration": "walk-forward",
-      "degraded": true
+      "degraded": false
     }
   },
   "promotion": {
@@ -133,8 +133,8 @@
       "reason": "out-of-fold edge fell -0.0273 -> -0.1099"
     },
     "option": {
-      "promote": false,
-      "reason": "out-of-fold edge fell 0.0201 -> 0.0013"
+      "promote": true,
+      "reason": "out-of-fold edge 0.0652 (live 0.0201)"
     }
   },
   "trainedOffline": true,
