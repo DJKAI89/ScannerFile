@@ -1424,27 +1424,38 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "riskDist": 18.35,
       "targetT1": 79.5,
       "targetT2": 97.85,
       "targetT3": 116.2,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 34.9,
+          "time": "09:19:55",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 61.15,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 34.9,
+      "exitTime": "09:19:55",
+      "exitDate": "2026-12-11",
+      "pnlPct": -42.93,
+      "exitReason": "SL",
       "note": "",
-      "livePrice": 49.05,
-      "livePnlPct": -19.79,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 13,
-      "maePct": -27.23
+      "maePct": -42.93,
+      "realizedR": -1.43,
+      "mfeR": 0.43,
+      "maeR": -1.43,
+      "holdMins": 2657
     },
     {
       "id": "2026-12-09-1302-TITAN-4950-CE",
@@ -2152,19 +2163,20 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 470,
-      "livePnlPct": 0.48,
+      "livePrice": 472.6,
+      "livePnlPct": 1.04,
       "mfePct": 1.08,
       "maePct": -2.35
     }
   ],
-  "lastUpdated": "2026-12-11T02:51:15.527Z",
+  "lastUpdated": "2026-12-11T03:49:55.147Z",
+  "upstoxId": "132199",
   "date": "2026-12-09",
   "stats": {
     "total": 19,
     "hits": 7,
-    "sls": 10,
-    "open": 2,
-    "winRate": 41
+    "sls": 11,
+    "open": 1,
+    "winRate": 39
   }
 }
