@@ -204,10 +204,10 @@
       "exitReason": null,
       "note": "",
       "taken": false,
-      "livePrice": 37.8,
-      "livePnlPct": 25.17,
+      "livePrice": 35.05,
+      "livePnlPct": 16.06,
       "mfePct": 25.17,
-      "maePct": -7.12
+      "maePct": -15.56
     },
     {
       "id": "2026-12-11-0947-MAXHEALTH-1100-CE",
@@ -395,7 +395,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 1.95,
       "targetT1": 8.45,
@@ -407,23 +407,33 @@
           "price": 8.5,
           "time": "14:21:21",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 7.58,
+          "time": "09:55:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 7.58,
       "maxFavPrice": 8.75,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 7.58,
+      "exitTime": "09:55:00",
+      "exitDate": "2026-12-11",
+      "pnlPct": 23.7,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "taken": false,
-      "livePrice": 8.75,
-      "livePnlPct": 34.62,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 34.62,
-      "maePct": -15.38
+      "maePct": -15.38,
+      "realizedR": 0.79,
+      "mfeR": 1.15,
+      "maeR": -0.51,
+      "holdMins": 8
     },
     {
       "id": "2026-12-11-1215-JSWENERGY-480-PE",
@@ -623,20 +633,19 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 7.27,
-      "livePnlPct": 5.82,
-      "mfePct": 5.82,
-      "maePct": 0
+      "livePrice": 6.58,
+      "livePnlPct": -4.22,
+      "mfePct": 11.79,
+      "maePct": -4.22
     }
   ],
-  "lastUpdated": "2026-12-11T08:52:18.001Z",
-  "upstoxId": "132199",
+  "lastUpdated": "2026-12-11T21:15:11.817Z",
   "date": "2026-12-11",
   "stats": {
     "total": 6,
-    "hits": 0,
+    "hits": 1,
     "sls": 3,
-    "open": 3,
-    "winRate": 0
+    "open": 2,
+    "winRate": 25
   }
 }
