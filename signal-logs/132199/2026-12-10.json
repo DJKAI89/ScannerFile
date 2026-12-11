@@ -96,8 +96,8 @@
       "exitReason": null,
       "note": "",
       "taken": false,
-      "livePrice": 45,
-      "livePnlPct": 6.64,
+      "livePrice": 36.6,
+      "livePnlPct": -13.27,
       "mfePct": 6.64,
       "maePct": -24.76
     },
@@ -353,8 +353,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 470.9,
-      "livePnlPct": 0.34,
+      "livePrice": 467.5,
+      "livePnlPct": -0.38,
       "mfePct": 0.54,
       "maePct": -1.25
     },
@@ -547,27 +547,38 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "riskDist": 34.12,
       "targetT1": 147.87,
       "targetT2": 181.99,
       "targetT3": 216.11,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 79.63,
+          "time": "09:25:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 113.75,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 79.63,
+      "exitTime": "09:25:00",
+      "exitDate": "2026-12-11",
+      "pnlPct": -30,
+      "exitReason": "SL",
       "note": "",
-      "livePrice": 94.6,
-      "livePnlPct": -16.84,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0,
-      "maePct": -27.96
+      "maePct": -30,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 1145
     },
     {
       "id": "2026-12-10-1420-TCS-2680-CE",
@@ -681,14 +692,13 @@
       "holdMins": 1144
     }
   ],
-  "lastUpdated": "2026-12-11T04:12:58.713Z",
-  "upstoxId": "132199",
+  "lastUpdated": "2026-12-11T04:32:29.037Z",
   "date": "2026-12-10",
   "stats": {
     "total": 6,
     "hits": 1,
-    "sls": 2,
-    "open": 3,
-    "winRate": 33
+    "sls": 3,
+    "open": 2,
+    "winRate": 25
   }
 }
