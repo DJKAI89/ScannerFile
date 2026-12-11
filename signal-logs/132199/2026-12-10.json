@@ -96,8 +96,8 @@
       "exitReason": null,
       "note": "",
       "taken": false,
-      "livePrice": 35.2,
-      "livePnlPct": -16.59,
+      "livePrice": 38.85,
+      "livePnlPct": -7.94,
       "mfePct": 0,
       "maePct": -24.76
     },
@@ -353,9 +353,9 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 470,
-      "livePnlPct": 0.15,
-      "mfePct": 0.43,
+      "livePrice": 471.85,
+      "livePnlPct": 0.54,
+      "mfePct": 0.54,
       "maePct": -1.25
     },
     {
@@ -453,10 +453,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 4.32,
-      "livePnlPct": -11.29,
+      "livePrice": 4.08,
+      "livePnlPct": -16.22,
       "mfePct": 0,
-      "maePct": -14.99
+      "maePct": -16.22
     },
     {
       "id": "2026-12-10-1420-TATAELXSI-4100-CE",
@@ -553,10 +553,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 109,
-      "livePnlPct": -4.18,
+      "livePrice": 81.95,
+      "livePnlPct": -27.96,
       "mfePct": 0,
-      "maePct": -4.18
+      "maePct": -27.96
     },
     {
       "id": "2026-12-10-1420-TCS-2680-CE",
@@ -636,36 +636,48 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "riskDist": 16.47,
       "targetT1": 82.37,
       "targetT2": 98.85,
       "targetT3": 115.31,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 49.05,
+          "time": "09:24:33",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 65.9,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 49.05,
+      "exitTime": "09:24:33",
+      "exitDate": "2026-12-11",
+      "pnlPct": -25.57,
+      "exitReason": "SL",
       "note": "",
-      "livePrice": 66.35,
-      "livePnlPct": 0.68,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 7.89,
-      "maePct": -1.21
+      "maePct": -25.57,
+      "realizedR": -1.02,
+      "mfeR": 0.32,
+      "maeR": -1.02,
+      "holdMins": 1144
     }
   ],
-  "lastUpdated": "2026-12-11T02:51:22.365Z",
+  "lastUpdated": "2026-12-11T03:54:33.505Z",
+  "upstoxId": "132199",
   "date": "2026-12-10",
   "stats": {
     "total": 6,
     "hits": 1,
-    "sls": 0,
-    "open": 5,
-    "winRate": 100
+    "sls": 1,
+    "open": 4,
+    "winRate": 50
   }
 }
