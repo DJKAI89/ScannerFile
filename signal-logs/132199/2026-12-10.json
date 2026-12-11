@@ -78,28 +78,39 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 10.55,
       "targetT1": 52.75,
       "targetT2": 63.3,
       "targetT3": 73.85,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 31.5,
+          "time": "12:15:19",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 42.2,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 31.5,
+      "exitTime": "12:15:19",
+      "exitDate": "2026-12-11",
+      "pnlPct": -25.36,
+      "exitReason": "SL",
       "note": "",
       "taken": false,
-      "livePrice": 36.6,
-      "livePnlPct": -13.27,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 6.64,
-      "maePct": -24.76
+      "maePct": -25.36,
+      "realizedR": -1.01,
+      "mfeR": 0.27,
+      "maeR": -1.01,
+      "holdMins": 1606
     },
     {
       "id": "2026-12-10-1003-TRIDENT-STOCK",
@@ -353,8 +364,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 467.5,
-      "livePnlPct": -0.38,
+      "livePrice": 468.5,
+      "livePnlPct": -0.17,
       "mfePct": 0.54,
       "maePct": -1.25
     },
@@ -692,13 +703,14 @@
       "holdMins": 1144
     }
   ],
-  "lastUpdated": "2026-12-11T04:32:29.037Z",
+  "lastUpdated": "2026-12-11T06:45:19.063Z",
+  "upstoxId": "132199",
   "date": "2026-12-10",
   "stats": {
     "total": 6,
     "hits": 1,
-    "sls": 3,
-    "open": 2,
-    "winRate": 25
+    "sls": 4,
+    "open": 1,
+    "winRate": 20
   }
 }
