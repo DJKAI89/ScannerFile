@@ -18896,7 +18896,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 45.62,
       "targetT1": 228.12,
@@ -18908,24 +18908,34 @@
           "price": 228.12,
           "time": "14:35:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 226.67800000000003,
+          "time": "13:15:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 226.67800000000003,
       "maxFavPrice": 254.05,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 226.68,
+      "exitTime": "13:15:00",
+      "exitDate": "2026-12-11",
+      "pnlPct": 24.61,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "maxCapital",
-      "livePrice": 228.12,
-      "livePnlPct": 25,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 39.21,
-      "maePct": 0
+      "maePct": 0,
+      "realizedR": 0.98,
+      "mfeR": 1.57,
+      "maeR": 0,
+      "holdMins": 7
     },
     {
       "id": "shadow-2026-12-11-PIIND-1560-PE",
@@ -21274,7 +21284,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 7.33,
+      "livePnlPct": 5.47,
+      "mfePct": 5.47,
+      "maePct": -2.73
     },
     {
       "id": "shadow-2026-12-11-ASHOKLEY-160-PE",
@@ -21372,7 +21386,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 9.02,
+      "livePnlPct": 2.97,
+      "mfePct": 3.88,
+      "maePct": -2.74
     },
     {
       "id": "shadow-2026-12-11-ASHOKLEY-162.5-PE",
@@ -21470,7 +21488,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 11.03,
+      "livePnlPct": 0.36,
+      "mfePct": 0.45,
+      "maePct": -4.19
     },
     {
       "id": "shadow-2026-12-11-MUTHOOTFIN-2500-PE",
@@ -21568,7 +21590,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 66.05,
+      "livePnlPct": -3.58,
+      "mfePct": 2.26,
+      "maePct": -11.97
     },
     {
       "id": "shadow-2026-12-11-MUTHOOTFIN-2450-PE",
@@ -21666,7 +21692,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 45.85,
+      "livePnlPct": -6.05,
+      "mfePct": 0,
+      "maePct": -14.45
     },
     {
       "id": "shadow-2026-12-11-M&M-3300-CE",
@@ -21764,7 +21794,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 203.4,
+      "livePnlPct": 1.98,
+      "mfePct": 3.58,
+      "maePct": -9.13
     },
     {
       "id": "shadow-2026-12-11-ASHOKLEY-155-PE",
@@ -21862,7 +21896,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 5.6,
+      "livePnlPct": 5.07,
+      "mfePct": 5.82,
+      "maePct": -3.38
     },
     {
       "id": "shadow-2026-12-11-M&M-3400-CE",
@@ -21960,7 +21998,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 122.9,
+      "livePnlPct": 0.66,
+      "mfePct": 3.44,
+      "maePct": -13.27
     },
     {
       "id": "shadow-2026-12-11-M&M-3200-CE",
@@ -22058,7 +22100,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 299.65,
+      "livePnlPct": 0.22,
+      "mfePct": 0.22,
+      "maePct": -8.16
     },
     {
       "id": "shadow-2026-12-11-PIIND-1520-PE",
@@ -22138,25 +22184,46 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 28.56,
       "targetT1": 142.81,
       "targetT2": 171.38,
       "targetT3": 199.93,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 114.25,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 142.81,
+          "time": "14:05:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 142.81,
+          "time": "15:15:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 146.864,
+      "maxFavPrice": 164,
+      "exitPrice": 142.81,
+      "exitTime": "15:15:00",
+      "exitDate": "2026-12-11",
+      "pnlPct": 25,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 43.54,
+      "maePct": 0,
+      "realizedR": 1,
+      "mfeR": 1.74,
+      "maeR": 0,
+      "holdMins": 127
     },
     {
       "id": "shadow-2026-12-11-ASHOKLEY-177.5-PE",
@@ -22352,7 +22419,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "minConfidence"
+      "shadowReason": "minConfidence",
+      "livePrice": 13.27,
+      "livePnlPct": 1.3,
+      "mfePct": 1.3,
+      "maePct": -1.91
     },
     {
       "id": "shadow-2026-12-11-ASHOKLEY-170-PE",
@@ -22450,7 +22521,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "minConfidence"
+      "shadowReason": "minConfidence",
+      "livePrice": 17.76,
+      "livePnlPct": 2.9,
+      "mfePct": 2.9,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-11-MUTHOOTFIN-2400-PE",
@@ -22548,7 +22623,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "minConfidence"
+      "shadowReason": "minConfidence",
+      "livePrice": 31,
+      "livePnlPct": -4.62,
+      "mfePct": 1.54,
+      "maePct": -14.15
     },
     {
       "id": "shadow-2026-12-11-TVSMOTOR-4400-PE",
@@ -22646,7 +22725,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 64,
+      "livePnlPct": -14.95,
+      "mfePct": 0,
+      "maePct": -21.06
     },
     {
       "id": "shadow-2026-12-11-FORCEMOT-26000-CE",
@@ -22744,7 +22827,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 410.2,
+      "livePnlPct": -20.23,
+      "mfePct": 0,
+      "maePct": -21.89
     },
     {
       "id": "shadow-2026-12-11-TVSMOTOR-4700-PE",
@@ -22842,7 +22929,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 244,
+      "livePnlPct": -7.65,
+      "mfePct": 0.36,
+      "maePct": -7.93
     },
     {
       "id": "shadow-2026-12-11-TVSMOTOR-4500-PE",
@@ -22940,7 +23031,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 110,
+      "livePnlPct": -10.75,
+      "mfePct": 0.61,
+      "maePct": -17.28
     },
     {
       "id": "shadow-2026-12-11-FORCEMOT-26500-CE",
@@ -23038,7 +23133,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.81% > 2.5%"
+      "shadowReason": "spread: 4.81% > 2.5%",
+      "livePrice": 315,
+      "livePnlPct": 1.88,
+      "mfePct": 7.71,
+      "maePct": -3.62
     },
     {
       "id": "shadow-2026-12-11-TVSMOTOR-4750-PE",
@@ -23234,7 +23333,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 35.35,
+      "livePnlPct": -15.33,
+      "mfePct": 0,
+      "maePct": -23.35
     },
     {
       "id": "shadow-2026-12-11-TVSMOTOR-5000-PE",
@@ -23528,7 +23631,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 2.55% > 2.5%"
+      "shadowReason": "spread: 2.55% > 2.5%",
+      "livePrice": 204.05,
+      "livePnlPct": -13.32,
+      "mfePct": 0,
+      "maePct": -14.51
     },
     {
       "id": "shadow-2026-12-11-JSWENERGY-560-PE",
@@ -23608,25 +23715,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 22.61,
       "targetT1": 113.06,
       "targetT2": 135.68,
       "targetT3": 158.28,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 67.84,
+          "time": "15:35:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 90.45,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 67.84,
+      "exitTime": "15:35:00",
+      "exitDate": "2026-12-11",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.57% > 2.5%"
+      "shadowReason": "spread: 3.57% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 74
     },
     {
       "id": "shadow-2026-12-11-TVSMOTOR-4550-PE",
@@ -23724,7 +23846,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 140.05,
+      "livePnlPct": -10.02,
+      "mfePct": 0,
+      "maePct": -16.96
     },
     {
       "id": "shadow-2026-12-11-TVSMOTOR-4600-PE",
@@ -23822,7 +23948,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 168.15,
+      "livePnlPct": -10.01,
+      "mfePct": 0.72,
+      "maePct": -13.65
     },
     {
       "id": "shadow-2026-12-11-TVSMOTOR-4450-PE",
@@ -23920,7 +24050,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 85.15,
+      "livePnlPct": -12.4,
+      "mfePct": 0,
+      "maePct": -20.11
     },
     {
       "id": "shadow-2026-12-11-FORCEMOT-21500-CE",
@@ -24018,7 +24152,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 6.52% > 2.5%"
+      "shadowReason": "spread: 6.52% > 2.5%",
+      "livePrice": 3804.45,
+      "livePnlPct": 0,
+      "mfePct": 0,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-11-TVSMOTOR-4800-PE",
@@ -24116,7 +24254,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 8.33% > 2.5%"
+      "shadowReason": "spread: 8.33% > 2.5%",
+      "livePrice": 329.1,
+      "livePnlPct": -20.89,
+      "mfePct": 0,
+      "maePct": -20.89
     },
     {
       "id": "shadow-2026-12-11-JSWENERGY-480-CE",
@@ -24214,7 +24356,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "minConfidence"
+      "shadowReason": "minConfidence",
+      "livePrice": 21.4,
+      "livePnlPct": 7.36,
+      "mfePct": 10.61,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-11-TVSMOTOR-4400-CE",
@@ -24312,7 +24458,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "minConfidence"
+      "shadowReason": "minConfidence",
+      "livePrice": 154.55,
+      "livePnlPct": -10.51,
+      "mfePct": 4,
+      "maePct": -20.13
     },
     {
       "id": "shadow-2026-12-11-TVSMOTOR-4300-CE",
@@ -24708,5 +24858,5 @@
     }
   ],
   "date": "2026-12-11",
-  "lastUpdated": "2026-12-12T04:24:42.443Z"
+  "lastUpdated": "2026-12-13T13:16:19.462Z"
 }
