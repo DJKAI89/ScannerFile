@@ -3,7 +3,7 @@
     "RELIANCE": {
       "symbol": "RELIANCE",
       "name": "Reliance Industries Ltd.",
-      "generated_at": "2026-12-14T07:40:43+05:30",
+      "generated_at": "2026-12-14T09:47:18+05:30",
       "data_source": "Upstox daily candles",
       "last_close": 1284.7,
       "last_date": "2026-12-11",
@@ -11,179 +11,13 @@
       "algos": {
         "lstm": {
           "name": "LSTM",
-          "rmse": 0.033049,
+          "rmse": 0.03421,
           "forecast": [
             {
               "date": "2026-12-14",
-              "high": 1371.07,
-              "low": 1343.83,
-              "close": 1355.59,
-              "prev_close": 1284.7,
-              "signal": {
-                "label": "HOLD",
-                "confidence": 36.9,
-                "confidence_orig": 36.9,
-                "confidence_delta": "+0.0",
-                "regime_adjusted": false,
-                "regime_direction": "—"
-              }
-            },
-            {
-              "date": "2026-12-15",
-              "high": 1361.75,
-              "low": 1334.4,
-              "close": 1346.2,
-              "prev_close": 1355.59,
-              "signal": {
-                "label": "HOLD",
-                "confidence": 37.0,
-                "confidence_orig": 37.0,
-                "confidence_delta": "+0.0",
-                "regime_adjusted": false,
-                "regime_direction": "—"
-              }
-            },
-            {
-              "date": "2026-12-16",
-              "high": 1354.9,
-              "low": 1327.46,
-              "close": 1339.28,
-              "prev_close": 1346.2,
-              "signal": {
-                "label": "HOLD",
-                "confidence": 37.1,
-                "confidence_orig": 37.1,
-                "confidence_delta": "+0.0",
-                "regime_adjusted": false,
-                "regime_direction": "—"
-              }
-            },
-            {
-              "date": "2026-12-17",
-              "high": 1350.08,
-              "low": 1322.67,
-              "close": 1334.48,
-              "prev_close": 1339.28,
-              "signal": {
-                "label": "HOLD",
-                "confidence": 37.2,
-                "confidence_orig": 37.2,
-                "confidence_delta": "+0.0",
-                "regime_adjusted": false,
-                "regime_direction": "—"
-              }
-            },
-            {
-              "date": "2026-12-18",
-              "high": 1348.73,
-              "low": 1321.36,
-              "close": 1333.15,
-              "prev_close": 1334.48,
-              "signal": {
-                "label": "HOLD",
-                "confidence": 37.2,
-                "confidence_orig": 37.2,
-                "confidence_delta": "+0.0",
-                "regime_adjusted": false,
-                "regime_direction": "—"
-              }
-            }
-          ],
-          "exp_change_pct": 3.77,
-          "cache_status": "miss"
-        },
-        "bilstm": {
-          "name": "BiLSTM",
-          "rmse": 0.019649,
-          "forecast": [
-            {
-              "date": "2026-12-14",
-              "high": 1340.23,
-              "low": 1313.04,
-              "close": 1324.9,
-              "prev_close": 1284.7,
-              "signal": {
-                "label": "HOLD",
-                "confidence": 36.7,
-                "confidence_orig": 36.7,
-                "confidence_delta": "+0.0",
-                "regime_adjusted": false,
-                "regime_direction": "—"
-              }
-            },
-            {
-              "date": "2026-12-15",
-              "high": 1335.72,
-              "low": 1308.53,
-              "close": 1320.38,
-              "prev_close": 1324.9,
-              "signal": {
-                "label": "HOLD",
-                "confidence": 36.8,
-                "confidence_orig": 36.8,
-                "confidence_delta": "+0.0",
-                "regime_adjusted": false,
-                "regime_direction": "—"
-              }
-            },
-            {
-              "date": "2026-12-16",
-              "high": 1331.99,
-              "low": 1304.61,
-              "close": 1316.54,
-              "prev_close": 1320.38,
-              "signal": {
-                "label": "HOLD",
-                "confidence": 36.9,
-                "confidence_orig": 36.9,
-                "confidence_delta": "+0.0",
-                "regime_adjusted": false,
-                "regime_direction": "—"
-              }
-            },
-            {
-              "date": "2026-12-17",
-              "high": 1328.34,
-              "low": 1300.98,
-              "close": 1312.9,
-              "prev_close": 1316.54,
-              "signal": {
-                "label": "HOLD",
-                "confidence": 37.0,
-                "confidence_orig": 37.0,
-                "confidence_delta": "+0.0",
-                "regime_adjusted": false,
-                "regime_direction": "—"
-              }
-            },
-            {
-              "date": "2026-12-18",
-              "high": 1324.83,
-              "low": 1297.37,
-              "close": 1309.33,
-              "prev_close": 1312.9,
-              "signal": {
-                "label": "HOLD",
-                "confidence": 37.1,
-                "confidence_orig": 37.1,
-                "confidence_delta": "+0.0",
-                "regime_adjusted": false,
-                "regime_direction": "—"
-              }
-            }
-          ],
-          "exp_change_pct": 1.92,
-          "cache_status": "miss"
-        },
-        "gru": {
-          "name": "GRU",
-          "rmse": 0.017847,
-          "forecast": [
-            {
-              "date": "2026-12-14",
-              "high": 1322.45,
-              "low": 1292.58,
-              "close": 1305.92,
+              "high": 1361.56,
+              "low": 1335.59,
+              "close": 1347.1,
               "prev_close": 1284.7,
               "signal": {
                 "label": "HOLD",
@@ -196,14 +30,14 @@
             },
             {
               "date": "2026-12-15",
-              "high": 1319.11,
-              "low": 1289.23,
-              "close": 1302.46,
-              "prev_close": 1305.92,
+              "high": 1352.71,
+              "low": 1326.73,
+              "close": 1338.27,
+              "prev_close": 1347.1,
               "signal": {
                 "label": "HOLD",
-                "confidence": 37.7,
-                "confidence_orig": 37.7,
+                "confidence": 37.4,
+                "confidence_orig": 37.4,
                 "confidence_delta": "+0.0",
                 "regime_adjusted": false,
                 "regime_direction": "—"
@@ -211,14 +45,14 @@
             },
             {
               "date": "2026-12-16",
-              "high": 1317.05,
-              "low": 1286.81,
-              "close": 1300.12,
-              "prev_close": 1302.46,
+              "high": 1345.93,
+              "low": 1319.95,
+              "close": 1331.51,
+              "prev_close": 1338.27,
               "signal": {
                 "label": "HOLD",
-                "confidence": 38.0,
-                "confidence_orig": 38.0,
+                "confidence": 37.5,
+                "confidence_orig": 37.5,
                 "confidence_delta": "+0.0",
                 "regime_adjusted": false,
                 "regime_direction": "—"
@@ -226,14 +60,14 @@
             },
             {
               "date": "2026-12-17",
-              "high": 1315.44,
-              "low": 1285.07,
-              "close": 1298.41,
-              "prev_close": 1300.12,
+              "high": 1341.04,
+              "low": 1315.1,
+              "close": 1326.65,
+              "prev_close": 1331.51,
               "signal": {
                 "label": "HOLD",
-                "confidence": 38.2,
-                "confidence_orig": 38.2,
+                "confidence": 37.5,
+                "confidence_orig": 37.5,
                 "confidence_delta": "+0.0",
                 "regime_adjusted": false,
                 "regime_direction": "—"
@@ -241,37 +75,37 @@
             },
             {
               "date": "2026-12-18",
-              "high": 1314.62,
-              "low": 1283.93,
-              "close": 1297.4,
-              "prev_close": 1298.41,
+              "high": 1339.26,
+              "low": 1313.36,
+              "close": 1324.89,
+              "prev_close": 1326.65,
               "signal": {
                 "label": "HOLD",
-                "confidence": 38.3,
-                "confidence_orig": 38.3,
+                "confidence": 37.6,
+                "confidence_orig": 37.6,
                 "confidence_delta": "+0.0",
                 "regime_adjusted": false,
                 "regime_direction": "—"
               }
             }
           ],
-          "exp_change_pct": 0.99,
+          "exp_change_pct": 3.13,
           "cache_status": "miss"
         },
-        "cnn_lstm": {
-          "name": "CNN-LSTM",
-          "rmse": 0.028356,
+        "bilstm": {
+          "name": "BiLSTM",
+          "rmse": 0.028281,
           "forecast": [
             {
               "date": "2026-12-14",
-              "high": 1320.63,
-              "low": 1289.79,
-              "close": 1305.72,
+              "high": 1363.28,
+              "low": 1336.23,
+              "close": 1347.44,
               "prev_close": 1284.7,
               "signal": {
                 "label": "HOLD",
-                "confidence": 34.4,
-                "confidence_orig": 34.4,
+                "confidence": 36.3,
+                "confidence_orig": 36.3,
                 "confidence_delta": "+0.0",
                 "regime_adjusted": false,
                 "regime_direction": "—"
@@ -279,14 +113,14 @@
             },
             {
               "date": "2026-12-15",
-              "high": 1316.86,
-              "low": 1284.5,
-              "close": 1300.8,
-              "prev_close": 1305.72,
+              "high": 1355.77,
+              "low": 1328.53,
+              "close": 1339.82,
+              "prev_close": 1347.44,
               "signal": {
                 "label": "HOLD",
-                "confidence": 34.5,
-                "confidence_orig": 34.5,
+                "confidence": 36.4,
+                "confidence_orig": 36.4,
                 "confidence_delta": "+0.0",
                 "regime_adjusted": false,
                 "regime_direction": "—"
@@ -294,14 +128,14 @@
             },
             {
               "date": "2026-12-16",
-              "high": 1318.13,
-              "low": 1286.68,
-              "close": 1301.88,
-              "prev_close": 1300.8,
+              "high": 1353.34,
+              "low": 1326.01,
+              "close": 1337.31,
+              "prev_close": 1339.82,
               "signal": {
                 "label": "HOLD",
-                "confidence": 34.5,
-                "confidence_orig": 34.5,
+                "confidence": 36.4,
+                "confidence_orig": 36.4,
                 "confidence_delta": "+0.0",
                 "regime_adjusted": false,
                 "regime_direction": "—"
@@ -309,14 +143,14 @@
             },
             {
               "date": "2026-12-17",
-              "high": 1310.44,
-              "low": 1280.39,
-              "close": 1296.22,
-              "prev_close": 1301.88,
+              "high": 1351.47,
+              "low": 1324.22,
+              "close": 1335.46,
+              "prev_close": 1337.31,
               "signal": {
                 "label": "HOLD",
-                "confidence": 34.5,
-                "confidence_orig": 34.5,
+                "confidence": 36.5,
+                "confidence_orig": 36.5,
                 "confidence_delta": "+0.0",
                 "regime_adjusted": false,
                 "regime_direction": "—"
@@ -324,21 +158,187 @@
             },
             {
               "date": "2026-12-18",
-              "high": 1308.92,
-              "low": 1279.47,
-              "close": 1294.97,
-              "prev_close": 1296.22,
+              "high": 1352.07,
+              "low": 1324.88,
+              "close": 1336.07,
+              "prev_close": 1335.46,
               "signal": {
                 "label": "HOLD",
-                "confidence": 34.6,
-                "confidence_orig": 34.6,
+                "confidence": 36.6,
+                "confidence_orig": 36.6,
                 "confidence_delta": "+0.0",
                 "regime_adjusted": false,
                 "regime_direction": "—"
               }
             }
           ],
-          "exp_change_pct": 0.8,
+          "exp_change_pct": 4.0,
+          "cache_status": "miss"
+        },
+        "gru": {
+          "name": "GRU",
+          "rmse": 0.01738,
+          "forecast": [
+            {
+              "date": "2026-12-14",
+              "high": 1317.21,
+              "low": 1289.24,
+              "close": 1301.79,
+              "prev_close": 1284.7,
+              "signal": {
+                "label": "HOLD",
+                "confidence": 36.8,
+                "confidence_orig": 36.8,
+                "confidence_delta": "+0.0",
+                "regime_adjusted": false,
+                "regime_direction": "—"
+              }
+            },
+            {
+              "date": "2026-12-15",
+              "high": 1311.98,
+              "low": 1284.4,
+              "close": 1296.66,
+              "prev_close": 1301.79,
+              "signal": {
+                "label": "HOLD",
+                "confidence": 36.9,
+                "confidence_orig": 36.9,
+                "confidence_delta": "+0.0",
+                "regime_adjusted": false,
+                "regime_direction": "—"
+              }
+            },
+            {
+              "date": "2026-12-16",
+              "high": 1309.13,
+              "low": 1281.37,
+              "close": 1293.57,
+              "prev_close": 1296.66,
+              "signal": {
+                "label": "HOLD",
+                "confidence": 37.1,
+                "confidence_orig": 37.1,
+                "confidence_delta": "+0.0",
+                "regime_adjusted": false,
+                "regime_direction": "—"
+              }
+            },
+            {
+              "date": "2026-12-17",
+              "high": 1306.74,
+              "low": 1279.04,
+              "close": 1291.15,
+              "prev_close": 1293.57,
+              "signal": {
+                "label": "HOLD",
+                "confidence": 37.4,
+                "confidence_orig": 37.4,
+                "confidence_delta": "+0.0",
+                "regime_adjusted": false,
+                "regime_direction": "—"
+              }
+            },
+            {
+              "date": "2026-12-18",
+              "high": 1304.39,
+              "low": 1276.52,
+              "close": 1288.66,
+              "prev_close": 1291.15,
+              "signal": {
+                "label": "HOLD",
+                "confidence": 37.5,
+                "confidence_orig": 37.5,
+                "confidence_delta": "+0.0",
+                "regime_adjusted": false,
+                "regime_direction": "—"
+              }
+            }
+          ],
+          "exp_change_pct": 0.31,
+          "cache_status": "miss"
+        },
+        "cnn_lstm": {
+          "name": "CNN-LSTM",
+          "rmse": 0.020626,
+          "forecast": [
+            {
+              "date": "2026-12-14",
+              "high": 1329.74,
+              "low": 1302.7,
+              "close": 1313.61,
+              "prev_close": 1284.7,
+              "signal": {
+                "label": "HOLD",
+                "confidence": 35.6,
+                "confidence_orig": 35.6,
+                "confidence_delta": "+0.0",
+                "regime_adjusted": false,
+                "regime_direction": "—"
+              }
+            },
+            {
+              "date": "2026-12-15",
+              "high": 1298.19,
+              "low": 1269.65,
+              "close": 1284.73,
+              "prev_close": 1313.61,
+              "signal": {
+                "label": "HOLD",
+                "confidence": 35.6,
+                "confidence_orig": 35.6,
+                "confidence_delta": "+0.0",
+                "regime_adjusted": false,
+                "regime_direction": "—"
+              }
+            },
+            {
+              "date": "2026-12-16",
+              "high": 1317.02,
+              "low": 1286.47,
+              "close": 1298.27,
+              "prev_close": 1284.73,
+              "signal": {
+                "label": "HOLD",
+                "confidence": 35.6,
+                "confidence_orig": 35.6,
+                "confidence_delta": "+0.0",
+                "regime_adjusted": false,
+                "regime_direction": "—"
+              }
+            },
+            {
+              "date": "2026-12-17",
+              "high": 1300.86,
+              "low": 1274.95,
+              "close": 1289.08,
+              "prev_close": 1298.27,
+              "signal": {
+                "label": "HOLD",
+                "confidence": 35.7,
+                "confidence_orig": 35.7,
+                "confidence_delta": "+0.0",
+                "regime_adjusted": false,
+                "regime_direction": "—"
+              }
+            },
+            {
+              "date": "2026-12-18",
+              "high": 1310.72,
+              "low": 1280.89,
+              "close": 1296.07,
+              "prev_close": 1289.08,
+              "signal": {
+                "label": "HOLD",
+                "confidence": 35.7,
+                "confidence_orig": 35.7,
+                "confidence_delta": "+0.0",
+                "regime_adjusted": false,
+                "regime_direction": "—"
+              }
+            }
+          ],
+          "exp_change_pct": 0.89,
           "cache_status": "miss"
         }
       },
@@ -1340,7 +1340,7 @@
       ]
     }
   },
-  "lastUpdated": "2026-12-14T07:40:43+05:30",
+  "lastUpdated": "2026-12-14T09:47:18+05:30",
   "upstoxId": "132199",
   "date": "2026-12-14"
 }
