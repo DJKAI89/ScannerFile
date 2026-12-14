@@ -186,7 +186,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 9.06,
       "targetT1": 39.26,
@@ -198,23 +198,39 @@
           "price": 42.85,
           "time": "09:43:49",
           "pctClosed": 50
+        },
+        {
+          "level": "T2",
+          "price": 48.32,
+          "time": "10:01:18",
+          "pctClosed": 30
+        },
+        {
+          "level": "T3",
+          "price": 62.65,
+          "time": "10:01:18",
+          "pctClosed": 20
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 42.514,
       "maxFavPrice": 47.95,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 62.65,
+      "exitTime": "10:01:18",
+      "exitDate": "2026-12-14",
+      "pnlPct": 60.44,
+      "exitReason": "TARGET",
       "note": "",
       "taken": false,
-      "livePrice": 47.95,
-      "livePnlPct": 58.77,
-      "mfePct": 58.77,
-      "maePct": -15.56
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 107.45,
+      "maePct": -15.56,
+      "realizedR": 2.01,
+      "mfeR": 3.58,
+      "maeR": -0.52,
+      "holdMins": 4334
     },
     {
       "id": "2026-12-11-0947-MAXHEALTH-1100-CE",
@@ -657,14 +673,14 @@
       "holdMins": 3989
     }
   ],
-  "lastUpdated": "2026-12-14T04:20:40.912Z",
+  "lastUpdated": "2026-12-14T04:31:20.495Z",
   "upstoxId": "132199",
   "date": "2026-12-11",
   "stats": {
     "total": 6,
-    "hits": 1,
+    "hits": 2,
     "sls": 4,
-    "open": 1,
-    "winRate": 20
+    "open": 0,
+    "winRate": 33
   }
 }
