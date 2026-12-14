@@ -343,7 +343,7 @@
         "fiiAgainst": false
       },
       "regime": "CHOPPY",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "atr": 23.25,
       "dayChg": -0.04259850905218075,
@@ -353,21 +353,32 @@
       "targetT1": 494.98,
       "targetT2": 503.54,
       "targetT3": 520.66,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 451.2,
+          "time": "10:01:18",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 469.3,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 451.2,
+      "exitTime": "10:01:18",
+      "exitDate": "2026-12-14",
+      "pnlPct": -3.86,
+      "exitReason": "SL",
       "note": "",
-      "livePrice": 463.6,
-      "livePnlPct": -1.21,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0.54,
-      "maePct": -1.51
+      "maePct": -3.86,
+      "realizedR": -1.06,
+      "mfeR": 0.15,
+      "maeR": -1.06,
+      "holdMins": 5758
     },
     {
       "id": "2026-12-10-1420-SWIGGY-185-PE",
@@ -703,13 +714,14 @@
       "holdMins": 1144
     }
   ],
-  "lastUpdated": "2026-12-13T13:14:20.791Z",
+  "lastUpdated": "2026-12-14T04:31:18.899Z",
+  "upstoxId": "132199",
   "date": "2026-12-10",
   "stats": {
     "total": 6,
     "hits": 1,
-    "sls": 4,
-    "open": 1,
-    "winRate": 20
+    "sls": 5,
+    "open": 0,
+    "winRate": 17
   }
 }
