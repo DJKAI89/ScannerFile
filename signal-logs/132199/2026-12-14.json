@@ -94,7 +94,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 69.35,
+      "livePnlPct": 15.39,
+      "mfePct": 15.39,
+      "maePct": 0
     },
     {
       "id": "2026-12-14-0951-UNIONBANK-215-CE",
@@ -174,23 +178,38 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "riskDist": 0.96,
       "targetT1": 4.16,
       "targetT2": 5.12,
       "targetT3": 6.08,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 2.14,
+          "time": "12:07:27",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 3.2,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
-      "note": ""
+      "exitPrice": 2.14,
+      "exitTime": "12:07:27",
+      "exitDate": "2026-12-14",
+      "pnlPct": -33.13,
+      "exitReason": "SL",
+      "note": "",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -33.13,
+      "realizedR": -1.1,
+      "mfeR": 0,
+      "maeR": -1.1,
+      "holdMins": 136
     },
     {
       "id": "2026-12-14-0951-ATHERENERG-2140-CE",
@@ -286,7 +305,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 39,
+      "livePnlPct": 0.65,
+      "mfePct": 0.65,
+      "maePct": 0
     },
     {
       "id": "2026-12-14-0951-CANBK-137-CE",
@@ -382,7 +405,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 1.69,
+      "livePnlPct": -15.92,
+      "mfePct": 0,
+      "maePct": -15.92
     },
     {
       "id": "2026-12-14-0951-SONACOMS-1050-CE",
@@ -488,14 +515,14 @@
       "note": ""
     }
   ],
-  "lastUpdated": "2026-12-14T06:14:01.536Z",
+  "lastUpdated": "2026-12-14T06:37:27.861Z",
   "upstoxId": "132199",
   "date": "2026-12-14",
   "stats": {
     "total": 5,
     "hits": 0,
-    "sls": 1,
-    "open": 4,
+    "sls": 2,
+    "open": 3,
     "winRate": 0
   }
 }
