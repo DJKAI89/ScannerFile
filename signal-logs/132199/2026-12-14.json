@@ -98,7 +98,7 @@
       "livePrice": 52.75,
       "livePnlPct": -12.23,
       "mfePct": 16.64,
-      "maePct": -14.73
+      "maePct": -19.97
     },
     {
       "id": "2026-12-14-0951-UNIONBANK-215-CE",
@@ -289,27 +289,38 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "riskDist": 11.62,
       "targetT1": 50.37,
       "targetT2": 61.99,
       "targetT3": 73.61,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 27.13,
+          "time": "10:00:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 38.75,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 27.13,
+      "exitTime": "10:00:00",
+      "exitDate": "2026-12-15",
+      "pnlPct": -29.99,
+      "exitReason": "SL",
       "note": "",
-      "livePrice": 36.75,
-      "livePnlPct": -5.16,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 11.48,
-      "maePct": -21.81
+      "maePct": -29.99,
+      "realizedR": -1,
+      "mfeR": 0.38,
+      "maeR": -1,
+      "holdMins": 1449
     },
     {
       "id": "2026-12-14-0951-CANBK-137-CE",
@@ -603,7 +614,7 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 24.92,
       "targetT1": 107.97,
@@ -615,22 +626,32 @@
           "price": 109.3,
           "time": "10:58:53",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 102.048,
+          "time": "12:15:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 102.048,
       "maxFavPrice": 117,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 102.05,
+      "exitTime": "12:15:00",
+      "exitDate": "2026-12-14",
+      "pnlPct": 27.24,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 113.45,
-      "livePnlPct": 36.6,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 40.88,
-      "maePct": -13.91
+      "maePct": -13.91,
+      "realizedR": 0.91,
+      "mfeR": 1.36,
+      "maeR": -0.46,
+      "holdMins": 8
     },
     {
       "id": "2026-12-14-1207-CAMS-790-CE",
@@ -827,7 +848,7 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 5.1,
       "targetT1": 22.1,
@@ -839,32 +860,41 @@
           "price": 22.4,
           "time": "14:00:54",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 20.540000000000003,
+          "time": "12:15:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 20.540000000000003,
       "maxFavPrice": 23.6,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 20.54,
+      "exitTime": "12:15:00",
+      "exitDate": "2026-12-14",
+      "pnlPct": 26.29,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 23.6,
-      "livePnlPct": 38.82,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 38.82,
-      "maePct": -22.65
+      "maePct": -22.65,
+      "realizedR": 0.88,
+      "mfeR": 1.29,
+      "maeR": -0.76,
+      "holdMins": 8
     }
   ],
-  "lastUpdated": "2026-12-15T08:31:49.786Z",
-  "upstoxId": "132199",
+  "lastUpdated": "2026-12-15T08:48:56.067Z",
   "date": "2026-12-14",
   "stats": {
     "total": 8,
-    "hits": 1,
-    "sls": 3,
-    "open": 4,
-    "winRate": 25
+    "hits": 3,
+    "sls": 4,
+    "open": 1,
+    "winRate": 43
   }
 }
