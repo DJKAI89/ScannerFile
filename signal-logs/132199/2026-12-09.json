@@ -2142,7 +2142,7 @@
         "fiiAgainst": false
       },
       "regime": "CHOPPY",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "atr": 23.69,
       "dayChg": 5.467869222096956,
@@ -2152,30 +2152,42 @@
       "targetT1": 522.9,
       "targetT2": 541.29,
       "targetT3": 578.06,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 437.75,
+          "time": "07:02:01",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 467.75,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 437.75,
+      "exitTime": "07:02:01",
+      "exitDate": "2026-12-15",
+      "pnlPct": -6.41,
+      "exitReason": "TIME_STOP",
       "note": "",
-      "livePrice": 437,
-      "livePnlPct": -6.57,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 1.08,
-      "maePct": -7.39
+      "maePct": -7.39,
+      "realizedR": -0.82,
+      "mfeR": 0.14,
+      "maeR": -0.94,
+      "holdMins": 8187
     }
   ],
-  "lastUpdated": "2026-12-14T21:25:33.388Z",
+  "lastUpdated": "2026-12-15T01:32:01.594Z",
+  "upstoxId": "132199",
   "date": "2026-12-09",
   "stats": {
     "total": 19,
     "hits": 7,
-    "sls": 11,
-    "open": 1,
-    "winRate": 39
+    "sls": 12,
+    "open": 0,
+    "winRate": 37
   }
 }
