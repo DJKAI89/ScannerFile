@@ -95,10 +95,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 52.5,
-      "livePnlPct": -12.65,
+      "livePrice": 51.25,
+      "livePnlPct": -14.73,
       "mfePct": 16.64,
-      "maePct": -12.65
+      "maePct": -14.73
     },
     {
       "id": "2026-12-14-0951-UNIONBANK-215-CE",
@@ -306,8 +306,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 40.9,
-      "livePnlPct": 5.55,
+      "livePrice": 36.75,
+      "livePnlPct": -5.16,
       "mfePct": 11.48,
       "maePct": -21.81
     },
@@ -619,17 +619,17 @@
       ],
       "remainingPct": 50,
       "beActive": true,
-      "trailSL": 101.898,
-      "maxFavPrice": 116.85,
+      "trailSL": 102.048,
+      "maxFavPrice": 117,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 116.85,
-      "livePnlPct": 40.7,
-      "mfePct": 40.7,
+      "livePrice": 117,
+      "livePnlPct": 40.88,
+      "mfePct": 40.88,
       "maePct": -13.91
     },
     {
@@ -833,24 +833,31 @@
       "targetT1": 22.1,
       "targetT2": 27.2,
       "targetT3": 32.3,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 17,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 22.4,
+          "time": "14:00:54",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 50,
+      "beActive": true,
+      "trailSL": 19.34,
+      "maxFavPrice": 22.4,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 18.55,
-      "livePnlPct": 9.12,
-      "mfePct": 14.71,
+      "livePrice": 22.4,
+      "livePnlPct": 31.76,
+      "mfePct": 31.76,
       "maePct": -22.65
     }
   ],
-  "lastUpdated": "2026-12-15T07:36:32.911Z",
+  "lastUpdated": "2026-12-15T08:30:54.983Z",
   "upstoxId": "132199",
   "date": "2026-12-14",
   "stats": {
