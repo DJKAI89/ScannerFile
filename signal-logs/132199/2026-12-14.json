@@ -95,10 +95,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 64.6,
-      "livePnlPct": 7.49,
+      "livePrice": 55.75,
+      "livePnlPct": -7.24,
       "mfePct": 16.64,
-      "maePct": -5.16
+      "maePct": -7.24
     },
     {
       "id": "2026-12-14-0951-UNIONBANK-215-CE",
@@ -306,8 +306,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 36,
-      "livePnlPct": -7.1,
+      "livePrice": 33.65,
+      "livePnlPct": -13.16,
       "mfePct": 11.48,
       "maePct": -14.97
     },
@@ -406,8 +406,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 1.57,
-      "livePnlPct": -21.89,
+      "livePrice": 1.53,
+      "livePnlPct": -23.88,
       "mfePct": 0,
       "maePct": -27.36
     },
@@ -609,8 +609,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 80.35,
-      "livePnlPct": -3.25,
+      "livePrice": 79.35,
+      "livePnlPct": -4.46,
       "mfePct": 2.77,
       "maePct": -13.91
     },
@@ -692,7 +692,7 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 3.45,
       "targetT1": 14.95,
@@ -704,22 +704,32 @@
           "price": 14.95,
           "time": "13:10:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 10.65,
+          "time": "09:42:29",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 12.93,
       "maxFavPrice": 15,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 10.65,
+      "exitTime": "09:42:29",
+      "exitDate": "2026-12-15",
+      "pnlPct": 11.3,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 13.85,
-      "livePnlPct": 20.43,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 30.43,
-      "maePct": 0
+      "maePct": -7.39,
+      "realizedR": 0.38,
+      "mfeR": 1.01,
+      "maeR": -0.25,
+      "holdMins": 1295
     },
     {
       "id": "2026-12-14-1207-SUNPHARMA-2040-CE",
@@ -816,19 +826,20 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 16,
-      "livePnlPct": -5.88,
+      "livePrice": 13.15,
+      "livePnlPct": -22.65,
       "mfePct": 5.29,
-      "maePct": -18.53
+      "maePct": -22.65
     }
   ],
-  "lastUpdated": "2026-12-14T21:25:39.955Z",
+  "lastUpdated": "2026-12-15T04:12:29.964Z",
+  "upstoxId": "132199",
   "date": "2026-12-14",
   "stats": {
     "total": 8,
-    "hits": 0,
+    "hits": 1,
     "sls": 2,
-    "open": 6,
-    "winRate": 0
+    "open": 5,
+    "winRate": 33
   }
 }
