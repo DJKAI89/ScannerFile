@@ -78,27 +78,44 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 15.02,
       "targetT1": 75.12,
       "targetT2": 90.15,
       "targetT3": 105.16,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 60.1,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 75.12,
+          "time": "10:05:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 75.12,
+          "time": "10:35:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 76.238,
+      "maxFavPrice": 85.25,
+      "exitPrice": 75.12,
+      "exitTime": "10:35:00",
+      "exitDate": "2026-12-16",
+      "pnlPct": 24.99,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 49.9,
-      "livePnlPct": -16.97,
-      "mfePct": 16.64,
-      "maePct": -19.97
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 41.85,
+      "maePct": -19.97,
+      "realizedR": 1,
+      "mfeR": 1.67,
+      "maeR": -0.8,
+      "holdMins": 2924
     },
     {
       "id": "2026-12-14-0951-UNIONBANK-215-CE",
@@ -888,13 +905,13 @@
       "holdMins": 8
     }
   ],
-  "lastUpdated": "2026-12-16T00:38:46.449Z",
+  "lastUpdated": "2026-12-16T05:06:32.117Z",
   "date": "2026-12-14",
   "stats": {
     "total": 8,
-    "hits": 3,
+    "hits": 4,
     "sls": 4,
-    "open": 1,
-    "winRate": 43
+    "open": 0,
+    "winRate": 50
   }
 }
