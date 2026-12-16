@@ -11551,7 +11551,7 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 30.84,
       "targetT1": 154.19,
@@ -11563,24 +11563,34 @@
           "price": 154.19,
           "time": "09:40:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 148.996,
+          "time": "09:20:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 148.996,
       "maxFavPrice": 167.5,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 149,
+      "exitTime": "09:20:00",
+      "exitDate": "2026-12-16",
+      "pnlPct": 22.89,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 154.19,
-      "livePnlPct": 25,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 35.79,
-      "maePct": 0
+      "maePct": 0,
+      "realizedR": 0.92,
+      "mfeR": 1.43,
+      "maeR": 0,
+      "holdMins": 1341
     },
     {
       "id": "shadow-2026-12-15-DIXON-14000-PE",
@@ -17614,5 +17624,5 @@
     }
   ],
   "date": "2026-12-15",
-  "lastUpdated": "2026-12-16T15:35:03.463Z"
+  "lastUpdated": "2026-12-16T20:23:50.022Z"
 }
