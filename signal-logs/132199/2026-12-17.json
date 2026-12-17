@@ -78,7 +78,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 4.68,
       "targetT1": 23.38,
@@ -90,22 +90,32 @@
           "price": 23.7,
           "time": "12:20:27",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 20.892,
+          "time": "10:40:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 20.892,
       "maxFavPrice": 23.7,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 20.89,
+      "exitTime": "10:40:00",
+      "exitDate": "2026-12-17",
+      "pnlPct": 19.23,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 23.7,
-      "livePnlPct": 26.74,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 26.74,
-      "maePct": 0
+      "maePct": 0,
+      "realizedR": 0.77,
+      "mfeR": 1.07,
+      "maeR": 0,
+      "holdMins": 8
     },
     {
       "id": "2026-12-17-1032-M&M-3450-CE",
@@ -185,27 +195,44 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 12.62,
       "targetT1": 63.12,
       "targetT2": 75.75,
       "targetT3": 88.36,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 50.5,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 63.12,
+          "time": "14:10:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 63.12,
+          "time": "15:40:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 63.128,
+      "maxFavPrice": 70.7,
+      "exitPrice": 63.12,
+      "exitTime": "15:40:00",
+      "exitDate": "2026-12-17",
+      "pnlPct": 24.99,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 50.95,
-      "livePnlPct": 0.89,
-      "mfePct": 0.89,
-      "maePct": 0
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 40,
+      "maePct": -9.5,
+      "realizedR": 1,
+      "mfeR": 1.6,
+      "maeR": -0.38,
+      "holdMins": 308
     },
     {
       "id": "2026-12-17-1220-SIEMENS-3900-CE",
@@ -302,10 +329,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 54.5,
-      "livePnlPct": 0.65,
-      "mfePct": 0.65,
-      "maePct": 0
+      "livePrice": 54.45,
+      "livePnlPct": 0.55,
+      "mfePct": 3.51,
+      "maePct": -12
     },
     {
       "id": "2026-12-17-1220-SWIGGY-210-CE",
@@ -402,20 +429,19 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 8.02,
-      "livePnlPct": -1.11,
+      "livePrice": 7.7,
+      "livePnlPct": -5.06,
       "mfePct": 0,
-      "maePct": -1.11
+      "maePct": -23.8
     }
   ],
-  "lastUpdated": "2026-12-17T06:50:27.951Z",
-  "upstoxId": "132199",
+  "lastUpdated": "2026-12-17T11:11:09.412Z",
   "date": "2026-12-17",
   "stats": {
     "total": 4,
-    "hits": 0,
+    "hits": 2,
     "sls": 0,
-    "open": 4,
-    "winRate": null
+    "open": 2,
+    "winRate": 100
   }
 }
