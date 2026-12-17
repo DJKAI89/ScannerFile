@@ -435,7 +435,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 7.6,
       "targetT1": 38,
@@ -447,24 +447,34 @@
           "price": 38,
           "time": "14:30:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 33.69,
+          "time": "09:55:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 33.69,
       "maxFavPrice": 38.25,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 33.69,
+      "exitTime": "09:55:00",
+      "exitDate": "2026-12-17",
+      "pnlPct": 17.91,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "maxCapital",
-      "livePrice": 37.6,
-      "livePnlPct": 23.68,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 25.82,
-      "maePct": -1.32
+      "maePct": -1.32,
+      "realizedR": 0.72,
+      "mfeR": 1.03,
+      "maeR": -0.05,
+      "holdMins": 8
     },
     {
       "id": "shadow-2026-12-17-BHEL-410-CE",
@@ -2649,7 +2659,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 5.64,
       "targetT1": 28.19,
@@ -2661,24 +2671,34 @@
           "price": 28.19,
           "time": "10:50:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 25.816,
+          "time": "09:55:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 25.816,
       "maxFavPrice": 29.2,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 25.82,
+      "exitTime": "09:55:00",
+      "exitDate": "2026-12-17",
+      "pnlPct": 19.75,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 28.19,
-      "livePnlPct": 25.01,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 29.49,
-      "maePct": -1.77
+      "maePct": -1.77,
+      "realizedR": 0.79,
+      "mfeR": 1.18,
+      "maeR": -0.07,
+      "holdMins": 8
     },
     {
       "id": "shadow-2026-12-17-HDFCBANK-870-CE",
@@ -7272,7 +7292,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 27.12,
       "targetT1": 135.62,
@@ -7284,24 +7304,34 @@
           "price": 135.62,
           "time": "15:10:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 128.37800000000001,
+          "time": "10:40:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 128.37800000000001,
       "maxFavPrice": 144.65,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 128.38,
+      "exitTime": "10:40:00",
+      "exitDate": "2026-12-17",
+      "pnlPct": 21.66,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 135.62,
-      "livePnlPct": 25,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 33.32,
-      "maePct": -7.42
+      "maePct": -7.42,
+      "realizedR": 0.87,
+      "mfeR": 1.33,
+      "maeR": -0.3,
+      "holdMins": 8
     },
     {
       "id": "shadow-2026-12-17-TECHM-940-CE",
@@ -7796,7 +7826,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 9.57,
       "targetT1": 41.47,
@@ -7808,24 +7838,34 @@
           "price": 41.47,
           "time": "14:15:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 40.608000000000004,
+          "time": "10:40:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 40.608000000000004,
       "maxFavPrice": 46.35,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 40.61,
+      "exitTime": "10:40:00",
+      "exitDate": "2026-12-17",
+      "pnlPct": 28.65,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 41.47,
-      "livePnlPct": 30,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 45.3,
-      "maePct": -9.87
+      "maePct": -9.87,
+      "realizedR": 0.95,
+      "mfeR": 1.51,
+      "maeR": -0.33,
+      "holdMins": 8
     },
     {
       "id": "shadow-2026-12-17-TECHM-910-CE",
@@ -8941,7 +8981,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 36.96,
       "targetT1": 184.81,
@@ -8953,24 +8993,34 @@
           "price": 184.81,
           "time": "15:30:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 167.174,
+          "time": "10:40:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 167.174,
       "maxFavPrice": 189.35,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 167.17,
+      "exitTime": "10:40:00",
+      "exitDate": "2026-12-17",
+      "pnlPct": 19.04,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 184.81,
-      "livePnlPct": 25,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 28.07,
-      "maePct": -6.02
+      "maePct": -6.02,
+      "realizedR": 0.76,
+      "mfeR": 1.12,
+      "maeR": -0.24,
+      "holdMins": 8
     },
     {
       "id": "shadow-2026-12-17-BAJFINANCE-1000-CE",
@@ -14716,5 +14766,5 @@
     }
   ],
   "date": "2026-12-17",
-  "lastUpdated": "2026-12-17T11:12:13.638Z"
+  "lastUpdated": "2026-12-17T17:16:23.545Z"
 }
