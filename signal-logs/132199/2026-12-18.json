@@ -298,20 +298,27 @@
       "targetT1": 69.68,
       "targetT2": 85.76,
       "targetT3": 101.84,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 53.6,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 78.5,
+          "time": "11:35:13",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 50,
+      "beActive": true,
+      "trailSL": 68.852,
+      "maxFavPrice": 78.5,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 59,
-      "livePnlPct": 10.07,
-      "mfePct": 10.07,
+      "livePrice": 78.5,
+      "livePnlPct": 46.46,
+      "mfePct": 46.46,
       "maePct": 0
     },
     {
@@ -409,10 +416,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 5.56,
-      "livePnlPct": -4.14,
+      "livePrice": 5.09,
+      "livePnlPct": -12.24,
       "mfePct": 0,
-      "maePct": -4.14
+      "maePct": -12.24
     },
     {
       "id": "2026-12-18-1025-SUNPHARMA-2140-CE",
@@ -504,21 +511,27 @@
           "price": 29.6,
           "time": "11:00:52",
           "pctClosed": 50
+        },
+        {
+          "level": "T2",
+          "price": 35,
+          "time": "11:35:13",
+          "pctClosed": 30
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 20,
       "beActive": true,
-      "trailSL": 27.134,
-      "maxFavPrice": 30.65,
+      "trailSL": 31.484,
+      "maxFavPrice": 35,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 30,
-      "livePnlPct": 53.45,
-      "mfePct": 53.45,
+      "livePrice": 35,
+      "livePnlPct": 79.03,
+      "mfePct": 79.03,
       "maePct": 0
     },
     {
@@ -616,8 +629,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 1.4,
-      "livePnlPct": -15.15,
+      "livePrice": 1.61,
+      "livePnlPct": -2.42,
       "mfePct": 0,
       "maePct": -15.15
     },
@@ -716,13 +729,13 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 39.65,
-      "livePnlPct": -10.19,
+      "livePrice": 40.65,
+      "livePnlPct": -7.93,
       "mfePct": 0,
       "maePct": -10.19
     }
   ],
-  "lastUpdated": "2026-12-18T05:31:01.274Z",
+  "lastUpdated": "2026-12-18T06:05:13.474Z",
   "upstoxId": "132199",
   "date": "2026-12-18",
   "stats": {
