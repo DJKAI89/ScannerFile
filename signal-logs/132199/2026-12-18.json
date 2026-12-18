@@ -428,9 +428,9 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 6.26,
-      "livePnlPct": 7.93,
-      "mfePct": 14.83,
+      "livePrice": 7.07,
+      "livePnlPct": 21.9,
+      "mfePct": 21.9,
       "maePct": -12.24
     },
     {
@@ -647,8 +647,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 1.28,
-      "livePnlPct": -22.42,
+      "livePrice": 1.35,
+      "livePnlPct": -18.18,
       "mfePct": 0,
       "maePct": -22.42
     },
@@ -747,8 +747,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 50.5,
-      "livePnlPct": 14.38,
+      "livePrice": 53.4,
+      "livePnlPct": 20.95,
       "mfePct": 21.18,
       "maePct": -10.19
     },
@@ -847,8 +847,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 10.45,
-      "livePnlPct": -8.73,
+      "livePrice": 10.5,
+      "livePnlPct": -8.3,
       "mfePct": 0,
       "maePct": -8.73
     },
@@ -946,17 +946,17 @@
       ],
       "remainingPct": 50,
       "beActive": true,
-      "trailSL": 44.730000000000004,
-      "maxFavPrice": 50.85,
+      "trailSL": 46.480000000000004,
+      "maxFavPrice": 52.6,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 50.85,
-      "livePnlPct": 49.56,
-      "mfePct": 49.56,
+      "livePrice": 52.6,
+      "livePnlPct": 54.71,
+      "mfePct": 54.71,
       "maePct": 0
     },
     {
@@ -1054,8 +1054,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 41.95,
-      "livePnlPct": 12.47,
+      "livePrice": 40.75,
+      "livePnlPct": 9.25,
       "mfePct": 13.4,
       "maePct": 0
     },
@@ -1154,10 +1154,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 64.4,
-      "livePnlPct": -18.27,
+      "livePrice": 61.5,
+      "livePnlPct": -21.95,
       "mfePct": 0,
-      "maePct": -18.78
+      "maePct": -21.95
     },
     {
       "id": "2026-12-18-1216-SHRIRAMFIN-840-PE",
@@ -1254,10 +1254,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 8.15,
-      "livePnlPct": -6.32,
+      "livePrice": 7.85,
+      "livePnlPct": -9.77,
       "mfePct": 5.17,
-      "maePct": -6.32
+      "maePct": -9.77
     },
     {
       "id": "2026-12-18-1216-SBIN-1100-CE",
@@ -1354,10 +1354,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 16.6,
-      "livePnlPct": -15.52,
+      "livePrice": 16.1,
+      "livePnlPct": -18.07,
       "mfePct": 0,
-      "maePct": -17.81
+      "maePct": -18.07
     },
     {
       "id": "2026-12-18-1216-CANBK-126-PE",
@@ -1454,9 +1454,9 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 1.89,
-      "livePnlPct": -1.05,
-      "mfePct": 0,
+      "livePrice": 1.96,
+      "livePnlPct": 2.62,
+      "mfePct": 2.62,
       "maePct": -2.62
     },
     {
@@ -1537,7 +1537,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 5.31,
       "targetT1": 26.56,
@@ -1549,22 +1549,32 @@
           "price": 28.3,
           "time": "13:19:55",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 23.85,
+          "time": "13:26:50",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 25.114,
       "maxFavPrice": 28.3,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 23.85,
+      "exitTime": "13:26:50",
+      "exitDate": "2026-12-18",
+      "pnlPct": 22.71,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 28.3,
-      "livePnlPct": 33.18,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 33.18,
-      "maePct": -1.18
+      "maePct": -1.18,
+      "realizedR": 0.91,
+      "mfeR": 1.33,
+      "maeR": -0.05,
+      "holdMins": 17
     },
     {
       "id": "2026-12-18-1309-INDIGO-5600-CE",
@@ -1661,8 +1671,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 92,
-      "livePnlPct": 9.98,
+      "livePrice": 88.35,
+      "livePnlPct": 5.62,
       "mfePct": 9.98,
       "maePct": -0.54
     },
@@ -1761,20 +1771,20 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 2.65,
-      "livePnlPct": 7.72,
+      "livePrice": 2.58,
+      "livePnlPct": 4.88,
       "mfePct": 8.54,
       "maePct": 0
     }
   ],
-  "lastUpdated": "2026-12-18T07:49:55.749Z",
+  "lastUpdated": "2026-12-18T07:56:50.652Z",
   "upstoxId": "132199",
   "date": "2026-12-18",
   "stats": {
     "total": 17,
-    "hits": 2,
+    "hits": 3,
     "sls": 2,
-    "open": 13,
-    "winRate": 50
+    "open": 12,
+    "winRate": 60
   }
 }
