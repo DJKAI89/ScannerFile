@@ -127,5 +127,16 @@
       "degraded": false
     }
   },
-  "upstoxId": "132199"
+  "promotion": {
+    "stock": {
+      "promote": false,
+      "reason": "out-of-fold edge fell -0.0273 -> -0.0847"
+    },
+    "option": {
+      "promote": false,
+      "reason": "out-of-fold edge fell 0.0413 -> -0.0428"
+    }
+  },
+  "trainedOffline": true,
+  "userId": "132199"
 }
