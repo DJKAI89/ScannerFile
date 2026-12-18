@@ -316,29 +316,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 43.69,
       "targetT1": 218.44,
       "targetT2": 262.13,
       "targetT3": 305.82,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 177.7,
+          "time": "09:20:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 174.75,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 177.7,
+      "exitTime": "09:20:00",
+      "exitDate": "2026-12-18",
+      "pnlPct": 1.69,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 16.67% > 2.5%",
-      "livePrice": 185,
-      "livePnlPct": 5.87,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 23.55,
-      "maePct": 0
+      "maePct": 0,
+      "realizedR": 0.07,
+      "mfeR": 0.94,
+      "maeR": 0,
+      "holdMins": 4329
     },
     {
       "id": "shadow-2026-12-15-BHARATFORG-1900-CE",
@@ -2090,7 +2101,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 21.72,
       "targetT1": 108.62,
@@ -2102,24 +2113,34 @@
           "price": 108.62,
           "time": "09:50:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 96.968,
+          "time": "12:35:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 96.968,
       "maxFavPrice": 110,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 96.97,
+      "exitTime": "12:35:00",
+      "exitDate": "2026-12-15",
+      "pnlPct": 18.29,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 4.8% > 2.5%",
-      "livePrice": 108.62,
-      "livePnlPct": 24.99,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 26.58,
-      "maePct": -7.31
+      "maePct": -7.31,
+      "realizedR": 0.73,
+      "mfeR": 1.06,
+      "maeR": -0.29,
+      "holdMins": 173
     },
     {
       "id": "shadow-2026-12-15-ANGELONE-410-CE",
@@ -2990,25 +3011,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 8.7,
       "targetT1": 43.5,
       "targetT2": 52.2,
       "targetT3": 60.9,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 31.5,
+          "time": "10:40:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 34.8,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 31.5,
+      "exitTime": "10:40:00",
+      "exitDate": "2026-12-18",
+      "pnlPct": -9.48,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 15.61% > 2.5%"
+      "shadowReason": "spread: 15.61% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -9.48,
+      "realizedR": -0.38,
+      "mfeR": 0,
+      "maeR": -0.38,
+      "holdMins": 4378
     },
     {
       "id": "shadow-2026-12-15-ANGELONE-350-CE",
@@ -3088,29 +3124,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 14.34,
       "targetT1": 71.69,
       "targetT2": 86.03,
       "targetT3": 100.37,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 51,
+          "time": "11:50:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 57.35,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 51,
+      "exitTime": "11:50:00",
+      "exitDate": "2026-12-18",
+      "pnlPct": -11.07,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 2.72% > 2.5%",
-      "livePrice": 52.5,
-      "livePnlPct": -8.46,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0,
-      "maePct": -24.59
+      "maePct": -24.59,
+      "realizedR": -0.44,
+      "mfeR": 0,
+      "maeR": -0.98,
+      "holdMins": 4448
     },
     {
       "id": "shadow-2026-12-15-ANGELONE-340-CE",
@@ -17896,5 +17943,5 @@
     }
   ],
   "date": "2026-12-15",
-  "lastUpdated": "2026-12-17T17:17:36.534Z"
+  "lastUpdated": "2026-12-18T16:53:24.387Z"
 }
