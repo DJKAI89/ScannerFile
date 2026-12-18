@@ -428,8 +428,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 7.07,
-      "livePnlPct": 21.9,
+      "livePrice": 6.07,
+      "livePnlPct": 4.66,
       "mfePct": 21.9,
       "maePct": -12.24
     },
@@ -630,27 +630,38 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 0.5,
       "targetT1": 2.15,
       "targetT2": 2.65,
       "targetT3": 3.15,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 0.91,
+          "time": "15:25:06",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 1.65,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 0.91,
+      "exitTime": "15:25:06",
+      "exitDate": "2026-12-18",
+      "pnlPct": -44.85,
+      "exitReason": "SL",
       "note": "",
-      "livePrice": 1.35,
-      "livePnlPct": -18.18,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0,
-      "maePct": -22.42
+      "maePct": -44.85,
+      "realizedR": -1.48,
+      "mfeR": 0,
+      "maeR": -1.48,
+      "holdMins": 300
     },
     {
       "id": "2026-12-18-1025-RADICO-4200-PE",
@@ -747,9 +758,9 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 53.4,
-      "livePnlPct": 20.95,
-      "mfePct": 21.18,
+      "livePrice": 54.8,
+      "livePnlPct": 24.12,
+      "mfePct": 24.12,
       "maePct": -10.19
     },
     {
@@ -830,27 +841,38 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 3.44,
       "targetT1": 14.89,
       "targetT2": 18.33,
       "targetT3": 21.77,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 5.3,
+          "time": "15:25:06",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 11.45,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 5.3,
+      "exitTime": "15:25:06",
+      "exitDate": "2026-12-18",
+      "pnlPct": -53.71,
+      "exitReason": "SL",
       "note": "",
-      "livePrice": 10.5,
-      "livePnlPct": -8.3,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0,
-      "maePct": -8.73
+      "maePct": -53.71,
+      "realizedR": -1.79,
+      "mfeR": 0,
+      "maeR": -1.79,
+      "holdMins": 189
     },
     {
       "id": "2026-12-18-1216-WAAREEENER-2100-PE",
@@ -954,8 +976,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 52.6,
-      "livePnlPct": 54.71,
+      "livePrice": 52.35,
+      "livePnlPct": 53.97,
       "mfePct": 54.71,
       "maePct": 0
     },
@@ -1054,8 +1076,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 40.75,
-      "livePnlPct": 9.25,
+      "livePrice": 40.6,
+      "livePnlPct": 8.85,
       "mfePct": 13.4,
       "maePct": 0
     },
@@ -1137,27 +1159,38 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "riskDist": 23.64,
       "targetT1": 102.44,
       "targetT2": 126.08,
       "targetT3": 149.72,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 40.65,
+          "time": "15:25:06",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 78.8,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 40.65,
+      "exitTime": "15:25:06",
+      "exitDate": "2026-12-18",
+      "pnlPct": -48.41,
+      "exitReason": "SL",
       "note": "",
-      "livePrice": 61.5,
-      "livePnlPct": -21.95,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0,
-      "maePct": -21.95
+      "maePct": -48.41,
+      "realizedR": -1.61,
+      "mfeR": 0,
+      "maeR": -1.61,
+      "holdMins": 189
     },
     {
       "id": "2026-12-18-1216-SHRIRAMFIN-840-PE",
@@ -1254,8 +1287,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 7.85,
-      "livePnlPct": -9.77,
+      "livePrice": 8.75,
+      "livePnlPct": 0.57,
       "mfePct": 5.17,
       "maePct": -9.77
     },
@@ -1354,9 +1387,9 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 16.1,
-      "livePnlPct": -18.07,
-      "mfePct": 0,
+      "livePrice": 22,
+      "livePnlPct": 11.96,
+      "mfePct": 11.96,
       "maePct": -18.07
     },
     {
@@ -1454,10 +1487,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 1.96,
-      "livePnlPct": 2.62,
+      "livePrice": 1.38,
+      "livePnlPct": -27.75,
       "mfePct": 2.62,
-      "maePct": -2.62
+      "maePct": -27.75
     },
     {
       "id": "2026-12-18-1309-CIPLA-1590-CE",
@@ -1671,8 +1704,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 88.35,
-      "livePnlPct": 5.62,
+      "livePrice": 90.9,
+      "livePnlPct": 8.67,
       "mfePct": 9.98,
       "maePct": -0.54
     },
@@ -1760,31 +1793,38 @@
       "targetT1": 3.2,
       "targetT2": 3.94,
       "targetT3": 4.68,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 2.46,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 3.76,
+          "time": "15:25:06",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 50,
+      "beActive": true,
+      "trailSL": 3.316,
+      "maxFavPrice": 3.76,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 2.58,
-      "livePnlPct": 4.88,
-      "mfePct": 8.54,
+      "livePrice": 3.76,
+      "livePnlPct": 52.85,
+      "mfePct": 52.85,
       "maePct": 0
     }
   ],
-  "lastUpdated": "2026-12-18T07:57:01.275Z",
+  "lastUpdated": "2026-12-18T09:55:06.288Z",
   "upstoxId": "132199",
   "date": "2026-12-18",
   "stats": {
     "total": 17,
     "hits": 3,
-    "sls": 2,
-    "open": 12,
-    "winRate": 60
+    "sls": 5,
+    "open": 9,
+    "winRate": 38
   }
 }
