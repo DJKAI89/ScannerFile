@@ -1645,7 +1645,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 20,
       "targetT1": 100,
@@ -1657,24 +1657,34 @@
           "price": 102,
           "time": "10:45:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 94,
+          "time": "09:40:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 94,
       "maxFavPrice": 106,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 94,
+      "exitTime": "09:40:00",
+      "exitDate": "2026-12-18",
+      "pnlPct": 22.5,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 5.17% > 2.5%",
-      "livePrice": 100,
-      "livePnlPct": 25,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 32.5,
-      "maePct": 0
+      "maePct": 0,
+      "realizedR": 0.9,
+      "mfeR": 1.3,
+      "maeR": 0,
+      "holdMins": 6
     },
     {
       "id": "shadow-2026-12-18-WAAREEENER-2220-PE",
@@ -15764,25 +15774,46 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 3.6,
       "targetT1": 15.6,
       "targetT2": 19.2,
       "targetT3": 22.8,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 12,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 15.6,
+          "time": "13:20:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 13.44,
+          "time": "13:30:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 13.44,
+      "maxFavPrice": 15.6,
+      "exitPrice": 13.44,
+      "exitTime": "13:30:00",
+      "exitDate": "2026-12-18",
+      "pnlPct": 21,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 30,
+      "maePct": -7.5,
+      "realizedR": 0.7,
+      "mfeR": 1,
+      "maeR": -0.25,
+      "holdMins": 21
     },
     {
       "id": "shadow-2026-12-18-RADICO-4150-PE",
@@ -15862,25 +15893,46 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 11.43,
       "targetT1": 49.53,
       "targetT2": 60.96,
       "targetT3": 72.39,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 38.1,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 49.53,
+          "time": "14:35:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 42.672000000000004,
+          "time": "14:45:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 42.672000000000004,
+      "maxFavPrice": 49.53,
+      "exitPrice": 42.67,
+      "exitTime": "14:45:00",
+      "exitDate": "2026-12-18",
+      "pnlPct": 21,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 2.56% > 2.5%"
+      "shadowReason": "spread: 2.56% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 30,
+      "maePct": -11.42,
+      "realizedR": 0.7,
+      "mfeR": 1,
+      "maeR": -0.38,
+      "holdMins": 96
     },
     {
       "id": "shadow-2026-12-18-SHRIRAMFIN-900-PE",
@@ -15960,25 +16012,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 10.84,
       "targetT1": 54.19,
       "targetT2": 65.03,
       "targetT3": 75.87,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 32.51,
+          "time": "14:10:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 43.35,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 32.51,
+      "exitTime": "14:10:00",
+      "exitDate": "2026-12-18",
+      "pnlPct": -25.01,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25.01,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 61
     },
     {
       "id": "shadow-2026-12-18-RADICO-4300-PE",
@@ -16076,7 +16143,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 90.8,
+      "livePnlPct": -7.16,
+      "mfePct": 20.14,
+      "maePct": -15.18
     },
     {
       "id": "shadow-2026-12-18-RADICO-4450-PE",
@@ -16174,9 +16245,13 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 8.57% > 2.5%"
+      "shadowReason": "spread: 8.57% > 2.5%",
+      "livePrice": 170,
+      "livePnlPct": 0,
+      "mfePct": 0,
+      "maePct": 0
     }
   ],
   "date": "2026-12-18",
-  "lastUpdated": "2026-12-18T10:45:15.853Z"
+  "lastUpdated": "2026-12-18T16:52:09.620Z"
 }
