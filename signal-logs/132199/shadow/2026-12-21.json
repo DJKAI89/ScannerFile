@@ -78,25 +78,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "riskDist": 19.97,
       "targetT1": 99.87,
       "targetT2": 119.85,
       "targetT3": 139.81,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 59.93,
+          "time": "10:15:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 79.9,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 59.93,
+      "exitTime": "10:15:00",
+      "exitDate": "2026-12-21",
+      "pnlPct": -24.99,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 11.44% > 2.5%"
+      "shadowReason": "spread: 11.44% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -24.99,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 22
     },
     {
       "id": "shadow-2026-12-21-BEL-435-CE",
@@ -194,7 +209,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.39% > 2.5%"
+      "shadowReason": "spread: 3.39% > 2.5%",
+      "livePrice": 2.25,
+      "livePnlPct": -26.23,
+      "mfePct": 0,
+      "maePct": -27.87
     },
     {
       "id": "shadow-2026-12-21-HAL-5750-CE",
@@ -274,25 +293,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 44.72,
       "targetT1": 223.62,
       "targetT2": 268.35,
       "targetT3": 313.06,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 134.18,
+          "time": "10:15:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 178.9,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 134.18,
+      "exitTime": "10:15:00",
+      "exitDate": "2026-12-21",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 22
     },
     {
       "id": "shadow-2026-12-21-HAL-5300-CE",
@@ -390,7 +424,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.1% > 2.5%"
+      "shadowReason": "spread: 3.1% > 2.5%",
+      "livePrice": 512.4,
+      "livePnlPct": -14.6,
+      "mfePct": 0,
+      "maePct": -15.5
     },
     {
       "id": "shadow-2026-12-21-INDUSINDBK-990-CE",
@@ -5882,5 +5920,5 @@
     }
   ],
   "date": "2026-12-21",
-  "lastUpdated": "2026-12-21T04:23:53.844Z"
+  "lastUpdated": "2026-12-21T04:54:03.108Z"
 }
