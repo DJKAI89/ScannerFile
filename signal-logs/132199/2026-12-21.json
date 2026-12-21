@@ -206,8 +206,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 5.9,
-      "livePnlPct": -23.38,
+      "livePrice": 5.85,
+      "livePnlPct": -24.03,
       "mfePct": 5.19,
       "maePct": -25.97
     },
@@ -527,20 +527,27 @@
       "targetT1": 12.41,
       "targetT2": 15.27,
       "targetT3": 18.13,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 9.55,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 13.25,
+          "time": "13:37:54",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 50,
+      "beActive": true,
+      "trailSL": 11.534,
+      "maxFavPrice": 13.25,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 10.8,
-      "livePnlPct": 13.09,
-      "mfePct": 20.42,
+      "livePrice": 13.25,
+      "livePnlPct": 38.74,
+      "mfePct": 38.74,
       "maePct": -11.52
     },
     {
@@ -638,8 +645,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 5.28,
-      "livePnlPct": -16.72,
+      "livePrice": 5.65,
+      "livePnlPct": -10.88,
       "mfePct": 5.36,
       "maePct": -22.71
     },
@@ -721,36 +728,48 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 0.85,
       "targetT1": 3.68,
       "targetT2": 4.53,
       "targetT3": 5.38,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 1.79,
+          "time": "13:37:54",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 2.83,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 1.79,
+      "exitTime": "13:37:54",
+      "exitDate": "2026-12-21",
+      "pnlPct": -36.75,
+      "exitReason": "SL",
       "note": "",
-      "livePrice": 2.4,
-      "livePnlPct": -15.19,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0,
-      "maePct": -27.92
+      "maePct": -36.75,
+      "realizedR": -1.22,
+      "mfeR": 0,
+      "maeR": -1.22,
+      "holdMins": 186
     }
   ],
-  "lastUpdated": "2026-12-21T06:23:23.197Z",
+  "lastUpdated": "2026-12-21T08:07:54.521Z",
+  "upstoxId": "132199",
   "date": "2026-12-21",
   "stats": {
     "total": 7,
     "hits": 2,
-    "sls": 1,
-    "open": 4,
-    "winRate": 67
+    "sls": 2,
+    "open": 3,
+    "winRate": 50
   }
 }
