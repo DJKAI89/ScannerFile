@@ -13195,25 +13195,40 @@
         "fiiAgainst": true
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 62.5,
       "targetT1": 312.5,
       "targetT2": 375,
       "targetT3": 437.5,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 187.5,
+          "time": "10:30:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 250,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 187.5,
+      "exitTime": "10:30:00",
+      "exitDate": "2026-12-21",
+      "pnlPct": -25,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 12.65% > 2.5%"
+      "shadowReason": "spread: 12.65% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 9983
     },
     {
       "id": "shadow-2026-12-14-FORCEMOT-25750-CE",
@@ -15266,5 +15281,5 @@
     }
   ],
   "date": "2026-12-14",
-  "lastUpdated": "2026-12-21T04:52:03.995Z"
+  "lastUpdated": "2026-12-21T06:23:29.204Z"
 }
