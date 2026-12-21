@@ -6541,7 +6541,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 0.9,
       "targetT1": 4.49,
@@ -6553,24 +6553,34 @@
           "price": 4.49,
           "time": "14:25:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 4.41,
+          "time": "10:00:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 4.41,
       "maxFavPrice": 4.95,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 4.41,
+      "exitTime": "10:00:00",
+      "exitDate": "2026-12-21",
+      "pnlPct": 23.95,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 4.49,
-      "livePnlPct": 25.07,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 37.88,
-      "maePct": -9.19
+      "maePct": -9.19,
+      "realizedR": 0.96,
+      "mfeR": 1.51,
+      "maeR": -0.37,
+      "holdMins": 7
     },
     {
       "id": "shadow-2026-12-21-BSE-4350-CE",
@@ -7422,7 +7432,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 1.7,
       "targetT1": 8.5,
@@ -7434,24 +7444,34 @@
           "price": 8.5,
           "time": "14:25:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 8.32,
+          "time": "11:15:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 8.32,
       "maxFavPrice": 9.34,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 8.32,
+      "exitTime": "11:15:00",
+      "exitDate": "2026-12-21",
+      "pnlPct": 23.68,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 5.54% > 2.5%",
-      "livePrice": 8.5,
-      "livePnlPct": 25,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 37.35,
-      "maePct": 0
+      "maePct": 0,
+      "realizedR": 0.95,
+      "mfeR": 1.49,
+      "maeR": 0,
+      "holdMins": 44
     },
     {
       "id": "shadow-2026-12-21-SOLARINDS-20500-CE",
@@ -10628,7 +10648,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 1.2,
       "targetT1": 6,
@@ -10640,24 +10660,34 @@
           "price": 6,
           "time": "14:25:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 5.930000000000001,
+          "time": "10:40:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 5.930000000000001,
       "maxFavPrice": 6.65,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 5.93,
+      "exitTime": "10:40:00",
+      "exitDate": "2026-12-21",
+      "pnlPct": 24.27,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 2.68% > 2.5%",
-      "livePrice": 6,
-      "livePnlPct": 25,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 38.54,
-      "maePct": -3.12
+      "maePct": -3.12,
+      "realizedR": 0.97,
+      "mfeR": 1.54,
+      "maeR": -0.12,
+      "holdMins": 9
     },
     {
       "id": "shadow-2026-12-21-CROMPTON-202.5-CE",
@@ -10737,7 +10767,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 4.55,
       "targetT1": 22.74,
@@ -10749,24 +10779,34 @@
           "price": 22.74,
           "time": "11:50:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 22.12,
+          "time": "10:40:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 22.12,
       "maxFavPrice": 24.85,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 22.12,
+      "exitTime": "10:40:00",
+      "exitDate": "2026-12-21",
+      "pnlPct": 23.31,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 3.89% > 2.5%",
-      "livePrice": 22.74,
-      "livePnlPct": 25.01,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 36.61,
-      "maePct": -3.74
+      "maePct": -3.74,
+      "realizedR": 0.93,
+      "mfeR": 1.46,
+      "maeR": -0.15,
+      "holdMins": 9
     },
     {
       "id": "shadow-2026-12-21-GLENMARK-3300-CE",
@@ -11519,7 +11559,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 242.08,
       "targetT1": 1210.38,
@@ -11531,24 +11571,34 @@
           "price": 1210.38,
           "time": "15:00:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 1114.802,
+          "time": "13:50:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 1114.802,
       "maxFavPrice": 1260.05,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 1114.8,
+      "exitTime": "13:50:00",
+      "exitDate": "2026-12-21",
+      "pnlPct": 20.07,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 1210.38,
-      "livePnlPct": 25,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 30.13,
-      "maePct": -1.99
+      "maePct": -1.99,
+      "realizedR": 0.8,
+      "mfeR": 1.21,
+      "maeR": -0.08,
+      "holdMins": 9
     },
     {
       "id": "shadow-2026-12-21-GLENMARK-3220-CE",
@@ -12855,7 +12905,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 228.66,
       "targetT1": 990.86,
@@ -12867,24 +12917,34 @@
           "price": 990.86,
           "time": "15:00:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 853.664,
+          "time": "13:50:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 853.664,
       "maxFavPrice": 990.86,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 853.66,
+      "exitTime": "13:50:00",
+      "exitDate": "2026-12-21",
+      "pnlPct": 21,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "maxCapital",
-      "livePrice": 990.86,
-      "livePnlPct": 30,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 30,
-      "maePct": -1.57
+      "maePct": -1.57,
+      "realizedR": 0.7,
+      "mfeR": 1,
+      "maeR": -0.05,
+      "holdMins": 9
     },
     {
       "id": "shadow-2026-12-21-BOSCHLTD-56500-CE",
@@ -12964,7 +13024,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 177,
       "targetT1": 767,
@@ -12976,24 +13036,34 @@
           "price": 767,
           "time": "15:00:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 673.8,
+          "time": "13:50:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 673.8,
       "maxFavPrice": 780,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 673.8,
+      "exitTime": "13:50:00",
+      "exitDate": "2026-12-21",
+      "pnlPct": 22.1,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 728.65,
-      "livePnlPct": 23.5,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 32.2,
-      "maePct": 0
+      "maePct": 0,
+      "realizedR": 0.74,
+      "mfeR": 1.07,
+      "maeR": 0,
+      "holdMins": 9
     },
     {
       "id": "shadow-2026-12-21-GLENMARK-3240-CE",
@@ -14056,5 +14126,5 @@
     }
   ],
   "date": "2026-12-21",
-  "lastUpdated": "2026-12-21T12:13:17.041Z"
+  "lastUpdated": "2026-12-21T13:57:48.373Z"
 }
