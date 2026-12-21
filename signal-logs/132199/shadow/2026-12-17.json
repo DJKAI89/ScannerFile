@@ -6878,29 +6878,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 31.75,
       "targetT1": 158.75,
       "targetT2": 190.5,
       "targetT3": 222.25,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 134.8,
+          "time": "11:35:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 127,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 134.8,
+      "exitTime": "11:35:00",
+      "exitDate": "2026-12-21",
+      "pnlPct": 6.14,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 140.25,
-      "livePnlPct": 10.43,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 10.43,
-      "maePct": 0
+      "maePct": 0,
+      "realizedR": 0.25,
+      "mfeR": 0.42,
+      "maeR": 0,
+      "holdMins": 5868
     },
     {
       "id": "shadow-2026-12-17-BAJFINANCE-1070-CE",
@@ -9404,29 +9415,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 58.75,
       "targetT1": 293.75,
       "targetT2": 352.5,
       "targetT3": 411.25,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 262.35,
+          "time": "11:10:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 235,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 262.35,
+      "exitTime": "11:10:00",
+      "exitDate": "2026-12-21",
+      "pnlPct": 11.64,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 268.55,
-      "livePnlPct": 14.28,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 21.4,
-      "maePct": -2.13
+      "maePct": -2.13,
+      "realizedR": 0.47,
+      "mfeR": 0.86,
+      "maeR": -0.09,
+      "holdMins": 5798
     },
     {
       "id": "shadow-2026-12-17-BAJFINANCE-950-CE",
@@ -14230,29 +14252,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 60.97,
       "targetT1": 304.87,
       "targetT2": 365.85,
       "targetT3": 426.81,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 198.2,
+          "time": "11:10:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 243.9,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 198.2,
+      "exitTime": "11:10:00",
+      "exitDate": "2026-12-21",
+      "pnlPct": -18.74,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 3.57% > 2.5%",
-      "livePrice": 209.65,
-      "livePnlPct": -14.04,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 2.73,
-      "maePct": -20.77
+      "maePct": -20.77,
+      "realizedR": -0.75,
+      "mfeR": 0.11,
+      "maeR": -0.83,
+      "holdMins": 5690
     },
     {
       "id": "shadow-2026-12-17-SWIGGY-195-CE",
@@ -15252,5 +15285,5 @@
     }
   ],
   "date": "2026-12-17",
-  "lastUpdated": "2026-12-21T04:53:05.589Z"
+  "lastUpdated": "2026-12-21T06:23:59.391Z"
 }
