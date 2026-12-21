@@ -28,12 +28,31 @@
       "triggerMethod": "Break above Day High",
       "slMethod": "ATR+VIX",
       "tgtMethod": "2:1 R:R",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
-      "exitPrice": null,
-      "exitTime": null,
-      "pnlPct": null,
-      "note": ""
+      "exitPrice": 202,
+      "exitTime": "09:20:00",
+      "pnlPct": 12.26,
+      "note": "",
+      "exitDate": "2026-12-21",
+      "exitReason": "TIME_STOP",
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 202,
+          "time": "09:20:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 12.26,
+      "maePct": 0,
+      "realizedR": 3.9,
+      "mfeR": 3.9,
+      "maeR": 0,
+      "holdMins": 270680
     },
     {
       "id": "2026-06-16-1000-MMTC-STOCK",
@@ -63,12 +82,31 @@
       "triggerMethod": "Break above Day High",
       "slMethod": "ATR+VIX",
       "tgtMethod": "2:1 R:R",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
-      "exitPrice": null,
-      "exitTime": null,
-      "pnlPct": null,
-      "note": ""
+      "exitPrice": 68.66,
+      "exitTime": "09:20:00",
+      "pnlPct": -10.38,
+      "note": "",
+      "exitDate": "2026-12-21",
+      "exitReason": "TIME_STOP",
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 68.66,
+          "time": "09:20:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -10.38,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 270680
     },
     {
       "id": "2026-06-16-1000-DEVYANI-STOCK",
@@ -98,12 +136,31 @@
       "triggerMethod": "Break above Day High",
       "slMethod": "ATR+VIX",
       "tgtMethod": "2:1 R:R",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
-      "exitPrice": null,
-      "exitTime": null,
-      "pnlPct": null,
-      "note": ""
+      "exitPrice": 125.65,
+      "exitTime": "09:20:00",
+      "pnlPct": 9.27,
+      "note": "",
+      "exitDate": "2026-12-21",
+      "exitReason": "TIME_STOP",
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 125.65,
+          "time": "09:20:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 9.27,
+      "maePct": 0,
+      "realizedR": 3.61,
+      "mfeR": 3.61,
+      "maeR": 0,
+      "holdMins": 270680
     },
     {
       "id": "2026-06-16-1000-SUZLON-STOCK",
@@ -133,12 +190,31 @@
       "triggerMethod": "Break above Day High",
       "slMethod": "ATR+VIX",
       "tgtMethod": "2:1 R:R",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
-      "exitPrice": null,
-      "exitTime": null,
-      "pnlPct": null,
-      "note": ""
+      "exitPrice": 53.36,
+      "exitTime": "09:20:00",
+      "pnlPct": -8.06,
+      "note": "",
+      "exitDate": "2026-12-21",
+      "exitReason": "TIME_STOP",
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 53.36,
+          "time": "09:20:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -8.06,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 270680
     },
     {
       "id": "2026-06-16-1000-INOXWIND-STOCK",
@@ -168,12 +244,31 @@
       "triggerMethod": "Break above Day High",
       "slMethod": "ATR+VIX",
       "tgtMethod": "2:1 R:R",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
-      "exitPrice": null,
-      "exitTime": null,
-      "pnlPct": null,
-      "note": ""
+      "exitPrice": 89.11,
+      "exitTime": "09:20:00",
+      "pnlPct": -2.52,
+      "note": "",
+      "exitDate": "2026-12-21",
+      "exitReason": "TIME_STOP",
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 89.11,
+          "time": "09:20:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -2.52,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 270680
     },
     {
       "id": "2026-06-16-1000-OLAELEC-STOCK",
@@ -203,12 +298,31 @@
       "triggerMethod": "Break above Day High",
       "slMethod": "ATR+VIX",
       "tgtMethod": "R1 resistance",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
-      "exitPrice": null,
-      "exitTime": null,
-      "pnlPct": null,
-      "note": ""
+      "exitPrice": 42.41,
+      "exitTime": "09:20:00",
+      "pnlPct": -1.65,
+      "note": "",
+      "exitDate": "2026-12-21",
+      "exitReason": "TIME_STOP",
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 42.41,
+          "time": "09:20:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -1.65,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 270680
     },
     {
       "id": "2026-06-16-1000-NIFTY-23850-CE",
@@ -1109,13 +1223,13 @@
       "remainingPct": 0
     }
   ],
-  "lastUpdated": "2026-07-13T11:45:07.537Z",
+  "lastUpdated": "2026-12-21T13:57:54.252Z",
   "date": "2026-06-16",
   "stats": {
     "total": 24,
-    "hits": 0,
-    "sls": 2,
-    "open": 6,
-    "winRate": 0
+    "hits": 2,
+    "sls": 6,
+    "open": 0,
+    "winRate": 25
   }
 }
