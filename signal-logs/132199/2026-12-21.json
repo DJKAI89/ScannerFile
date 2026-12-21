@@ -658,8 +658,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 5.65,
-      "livePnlPct": -10.88,
+      "livePrice": 5.17,
+      "livePnlPct": -18.45,
       "mfePct": 5.36,
       "maePct": -22.71
     },
@@ -852,23 +852,44 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 12.25,
       "targetT1": 61.25,
       "targetT2": 73.5,
       "targetT3": 85.75,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 49,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
-      "note": ""
+      "partials": [
+        {
+          "level": "T1",
+          "price": 61.25,
+          "time": "14:40:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 53.9,
+          "time": "15:05:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 53.9,
+      "maxFavPrice": 61.25,
+      "exitPrice": 53.9,
+      "exitTime": "15:05:00",
+      "exitDate": "2026-12-21",
+      "pnlPct": 17.5,
+      "exitReason": "TRAIL_STOP",
+      "note": "",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 25,
+      "maePct": -5.51,
+      "realizedR": 0.7,
+      "mfeR": 1,
+      "maeR": -0.22,
+      "holdMins": 84
     },
     {
       "id": "2026-12-21-1341-HAL-5850-CE",
@@ -964,7 +985,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 52.55,
+      "livePnlPct": -15.04,
+      "mfePct": 0,
+      "maePct": -20.61
     },
     {
       "id": "2026-12-21-1341-CROMPTON-227.5-CE",
@@ -1060,7 +1085,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 4.88,
+      "livePnlPct": -7.05,
+      "mfePct": 0,
+      "maePct": -22.67
     },
     {
       "id": "2026-12-21-1341-SOLARINDS-20250-CE",
@@ -1156,7 +1185,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 218.05,
+      "livePnlPct": -20.85,
+      "mfePct": 4.32,
+      "maePct": -23.05
     },
     {
       "id": "2026-12-21-1341-BSE-4350-CE",
@@ -1252,7 +1285,11 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 50.75,
+      "livePnlPct": 1.3,
+      "mfePct": 4.49,
+      "maePct": -8.88
     },
     {
       "id": "2026-12-21-1341-LUPIN-2200-CE",
@@ -1348,17 +1385,20 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 16.55,
+      "livePnlPct": -20.62,
+      "mfePct": 0,
+      "maePct": -20.62
     }
   ],
-  "lastUpdated": "2026-12-21T08:59:05.385Z",
-  "upstoxId": "132199",
+  "lastUpdated": "2026-12-21T12:12:33.692Z",
   "date": "2026-12-21",
   "stats": {
     "total": 13,
-    "hits": 3,
+    "hits": 4,
     "sls": 3,
-    "open": 7,
-    "winRate": 50
+    "open": 6,
+    "winRate": 57
   }
 }
