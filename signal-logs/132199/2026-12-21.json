@@ -206,10 +206,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 6.4,
-      "livePnlPct": -16.88,
+      "livePrice": 5.9,
+      "livePnlPct": -23.38,
       "mfePct": 5.19,
-      "maePct": -16.88
+      "maePct": -25.97
     },
     {
       "id": "2026-12-21-1031-WAAREEENER-2000-PE",
@@ -289,7 +289,7 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 9.26,
       "targetT1": 40.11,
@@ -301,22 +301,32 @@
           "price": 42.35,
           "time": "11:51:45",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 37.444,
+          "time": "10:40:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 37.444,
       "maxFavPrice": 43,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 37.44,
+      "exitTime": "10:40:00",
+      "exitDate": "2026-12-21",
+      "pnlPct": 29.33,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 43,
-      "livePnlPct": 39.38,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 39.38,
-      "maePct": 0
+      "maePct": 0,
+      "realizedR": 0.98,
+      "mfeR": 1.31,
+      "maeR": 0,
+      "holdMins": 9
     },
     {
       "id": "2026-12-21-1031-CROMPTON-217.5-CE",
@@ -528,10 +538,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 11.05,
-      "livePnlPct": 15.71,
-      "mfePct": 15.71,
-      "maePct": 0
+      "livePrice": 10.8,
+      "livePnlPct": 13.09,
+      "mfePct": 20.42,
+      "maePct": -11.52
     },
     {
       "id": "2026-12-21-1031-SWIGGY-215-CE",
@@ -628,10 +638,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 5.67,
-      "livePnlPct": -10.57,
-      "mfePct": 0,
-      "maePct": -10.57
+      "livePrice": 5.28,
+      "livePnlPct": -16.72,
+      "mfePct": 5.36,
+      "maePct": -22.71
     },
     {
       "id": "2026-12-21-1031-BANKINDIA-167.5-CE",
@@ -731,17 +741,16 @@
       "livePrice": 2.4,
       "livePnlPct": -15.19,
       "mfePct": 0,
-      "maePct": -15.19
+      "maePct": -27.92
     }
   ],
-  "lastUpdated": "2026-12-21T06:22:46.192Z",
-  "upstoxId": "132199",
+  "lastUpdated": "2026-12-21T06:23:23.197Z",
   "date": "2026-12-21",
   "stats": {
     "total": 7,
-    "hits": 1,
+    "hits": 2,
     "sls": 1,
-    "open": 5,
-    "winRate": 50
+    "open": 4,
+    "winRate": 67
   }
 }
