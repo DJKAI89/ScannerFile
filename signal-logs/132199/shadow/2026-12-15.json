@@ -10192,29 +10192,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 21.89,
       "targetT1": 109.44,
       "targetT2": 131.32,
       "targetT3": 153.22,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 81.1,
+          "time": "13:40:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 87.55,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 81.1,
+      "exitTime": "13:40:00",
+      "exitDate": "2026-12-21",
+      "pnlPct": -7.37,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "minConfidence",
-      "livePrice": 90,
-      "livePnlPct": 2.8,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 18.96,
-      "maePct": 0
+      "maePct": -7.37,
+      "realizedR": -0.29,
+      "mfeR": 0.76,
+      "maeR": -0.29,
+      "holdMins": 8801
     },
     {
       "id": "shadow-2026-12-15-SONACOMS-1020-CE",
@@ -13994,29 +14005,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 3.33,
       "targetT1": 16.65,
       "targetT2": 19.98,
       "targetT3": 23.31,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 9.99,
+          "time": "14:10:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 13.32,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 9.99,
+      "exitTime": "14:10:00",
+      "exitDate": "2026-12-21",
+      "pnlPct": -25,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 16.12% > 2.5%",
-      "livePrice": 12.94,
-      "livePnlPct": -2.85,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 19.59,
-      "maePct": -9.91
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0.78,
+      "maeR": -1,
+      "holdMins": 8704
     },
     {
       "id": "shadow-2026-12-15-GAIL-190-CE",
@@ -15098,25 +15120,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 8.01,
       "targetT1": 40.06,
       "targetT2": 48.07,
       "targetT3": 56.08,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 26,
+          "time": "14:45:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 32.05,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 26,
+      "exitTime": "14:45:00",
+      "exitDate": "2026-12-21",
+      "pnlPct": -18.88,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 16.06% > 2.5%"
+      "shadowReason": "spread: 16.06% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -18.88,
+      "realizedR": -0.76,
+      "mfeR": 0,
+      "maeR": -0.76,
+      "holdMins": 8739
     },
     {
       "id": "shadow-2026-12-15-MOTHERSON-167.5-CE",
@@ -18091,5 +18128,5 @@
     }
   ],
   "date": "2026-12-15",
-  "lastUpdated": "2026-12-21T12:13:48.788Z"
+  "lastUpdated": "2026-12-21T13:56:59.321Z"
 }
