@@ -1313,27 +1313,44 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 15.03,
       "targetT1": 65.13,
       "targetT2": 80.16,
       "targetT3": 95.19,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 50.1,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 65.13,
+          "time": "09:35:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 56.111999999999995,
+          "time": "09:45:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 56.111999999999995,
+      "maxFavPrice": 65.13,
+      "exitPrice": 56.11,
+      "exitTime": "09:45:00",
+      "exitDate": "2026-12-22",
+      "pnlPct": 21,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 55.4,
-      "livePnlPct": 10.58,
-      "mfePct": 10.58,
-      "maePct": -8.88
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 30,
+      "maePct": -8.88,
+      "realizedR": 0.7,
+      "mfeR": 1,
+      "maeR": -0.3,
+      "holdMins": 1204
     },
     {
       "id": "2026-12-21-1341-LUPIN-2200-CE",
@@ -1413,37 +1430,59 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 6.25,
       "targetT1": 27.1,
       "targetT2": 33.35,
       "targetT3": 39.6,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 20.85,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 27.1,
+          "time": "09:20:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "T2",
+          "price": 33.35,
+          "time": "09:20:00",
+          "pctClosed": 30
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 29.6,
+          "time": "09:25:00",
+          "pctClosed": 20
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 29.6,
+      "maxFavPrice": 33.35,
+      "exitPrice": 29.6,
+      "exitTime": "09:25:00",
+      "exitDate": "2026-12-22",
+      "pnlPct": 41.37,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 17.9,
-      "livePnlPct": -14.15,
-      "mfePct": 0,
-      "maePct": -20.62
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 59.95,
+      "maePct": -20.62,
+      "realizedR": 1.38,
+      "mfeR": 2,
+      "maeR": -0.69,
+      "holdMins": 1184
     }
   ],
-  "lastUpdated": "2026-12-22T04:15:19.329Z",
-  "upstoxId": "132199",
+  "lastUpdated": "2026-12-22T04:16:03.307Z",
   "date": "2026-12-21",
   "stats": {
     "total": 13,
-    "hits": 4,
+    "hits": 6,
     "sls": 7,
-    "open": 2,
-    "winRate": 36
+    "open": 0,
+    "winRate": 46
   }
 }
