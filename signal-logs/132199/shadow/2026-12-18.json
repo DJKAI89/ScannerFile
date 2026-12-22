@@ -191,29 +191,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 35.55,
       "targetT1": 177.75,
       "targetT2": 213.3,
       "targetT3": 248.85,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 175,
+          "time": "09:35:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 142.2,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 175,
+      "exitTime": "09:35:00",
+      "exitDate": "2026-12-22",
+      "pnlPct": 23.07,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 15.6% > 2.5%",
-      "livePrice": 137.8,
-      "livePnlPct": -3.09,
-      "mfePct": 0,
-      "maePct": -3.09
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 23.07,
+      "maePct": -3.09,
+      "realizedR": 0.92,
+      "mfeR": 0.92,
+      "maeR": -0.12,
+      "holdMins": 5761
     },
     {
       "id": "shadow-2026-12-18-POWERINDIA-29500-CE",
@@ -9199,29 +9210,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 2.02,
       "targetT1": 10.1,
       "targetT2": 12.12,
       "targetT3": 14.14,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 6.06,
+          "time": "09:20:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 8.08,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 6.06,
+      "exitTime": "09:20:00",
+      "exitDate": "2026-12-22",
+      "pnlPct": -25,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 3.19% > 2.5%",
-      "livePrice": 8.08,
-      "livePnlPct": 0,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0,
-      "maePct": 0
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 5695
     },
     {
       "id": "shadow-2026-12-18-INDIGO-5300-CE",
@@ -16854,5 +16876,5 @@
     }
   ],
   "date": "2026-12-18",
-  "lastUpdated": "2026-12-22T01:33:42.061Z"
+  "lastUpdated": "2026-12-22T04:16:15.545Z"
 }
