@@ -16865,31 +16865,42 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 42.5,
       "targetT1": 212.5,
       "targetT2": 255,
       "targetT3": 297.5,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 205,
+          "time": "14:55:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 170,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 205,
+      "exitTime": "14:55:00",
+      "exitDate": "2026-12-22",
+      "pnlPct": 20.59,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 8.57% > 2.5%",
-      "livePrice": 170,
-      "livePnlPct": 0,
-      "mfePct": 0,
-      "maePct": 0
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 20.59,
+      "maePct": 0,
+      "realizedR": 0.82,
+      "mfeR": 0.82,
+      "maeR": 0,
+      "holdMins": 5866
     }
   ],
   "date": "2026-12-18",
-  "lastUpdated": "2026-12-22T06:55:34.674Z"
+  "lastUpdated": "2026-12-22T11:59:02.953Z"
 }
