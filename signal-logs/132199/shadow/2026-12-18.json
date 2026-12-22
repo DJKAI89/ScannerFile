@@ -515,25 +515,40 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 80.69,
       "targetT1": 403.44,
       "targetT2": 484.13,
       "targetT3": 564.82,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 250,
+          "time": "10:15:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 322.75,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 250,
+      "exitTime": "10:15:00",
+      "exitDate": "2026-12-22",
+      "pnlPct": -22.54,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 15.94% > 2.5%"
+      "shadowReason": "spread: 15.94% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -22.54,
+      "realizedR": -0.9,
+      "mfeR": 0,
+      "maeR": -0.9,
+      "holdMins": 5801
     },
     {
       "id": "shadow-2026-12-18-INDIGO-5250-CE",
@@ -16876,5 +16891,5 @@
     }
   ],
   "date": "2026-12-18",
-  "lastUpdated": "2026-12-22T04:16:15.545Z"
+  "lastUpdated": "2026-12-22T06:55:34.674Z"
 }
