@@ -206,8 +206,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 34.25,
-      "livePnlPct": 14.93,
+      "livePrice": 32.35,
+      "livePnlPct": 8.56,
       "mfePct": 14.93,
       "maePct": -12.92
     },
@@ -306,9 +306,9 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 63.8,
-      "livePnlPct": 18.59,
-      "mfePct": 18.59,
+      "livePrice": 65.5,
+      "livePnlPct": 21.75,
+      "mfePct": 21.75,
       "maePct": -9.85
     },
     {
@@ -389,7 +389,7 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 11.24,
       "targetT1": 48.69,
@@ -407,32 +407,42 @@
           "price": 66.3,
           "time": "13:41:27",
           "pctClosed": 30
+        },
+        {
+          "level": "T3",
+          "price": 70.4,
+          "time": "14:03:57",
+          "pctClosed": 20
         }
       ],
-      "remainingPct": 20,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 59.556,
       "maxFavPrice": 66.3,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 70.4,
+      "exitTime": "14:03:57",
+      "exitDate": "2026-12-22",
+      "pnlPct": 64.07,
+      "exitReason": "TARGET",
       "note": "",
-      "livePrice": 66.3,
-      "livePnlPct": 77.04,
-      "mfePct": 77.04,
-      "maePct": -13.75
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 87.98,
+      "maePct": -13.75,
+      "realizedR": 2.13,
+      "mfeR": 2.93,
+      "maeR": -0.46,
+      "holdMins": 112
     }
   ],
-  "lastUpdated": "2026-12-22T08:11:27.607Z",
+  "lastUpdated": "2026-12-22T08:33:57.455Z",
   "upstoxId": "132199",
   "date": "2026-12-22",
   "stats": {
     "total": 4,
-    "hits": 0,
+    "hits": 1,
     "sls": 1,
-    "open": 3,
-    "winRate": 0
+    "open": 2,
+    "winRate": 50
   }
 }
