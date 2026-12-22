@@ -7208,29 +7208,40 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "riskDist": 17.37,
       "targetT1": 86.87,
       "targetT2": 104.25,
       "targetT3": 121.61,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 66.85,
+          "time": "10:00:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 69.5,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 66.85,
+      "exitTime": "10:00:00",
+      "exitDate": "2026-12-22",
+      "pnlPct": -3.81,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 28.73% > 2.5%",
-      "livePrice": 67.05,
-      "livePnlPct": -3.53,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 2.3,
-      "maePct": -7.41
+      "maePct": -7.41,
+      "realizedR": -0.15,
+      "mfeR": 0.09,
+      "maeR": -0.3,
+      "holdMins": 7168
     },
     {
       "id": "shadow-2026-12-17-M&M-3400-CE",
@@ -15312,5 +15323,5 @@
     }
   ],
   "date": "2026-12-17",
-  "lastUpdated": "2026-12-22T04:16:07.216Z"
+  "lastUpdated": "2026-12-22T06:55:28.916Z"
 }
