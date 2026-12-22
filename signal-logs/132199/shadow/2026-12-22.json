@@ -2650,7 +2650,7 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 10.49,
       "targetT1": 52.44,
@@ -2662,24 +2662,34 @@
           "price": 52.44,
           "time": "15:40:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 46.146,
+          "time": "09:55:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 46.146,
       "maxFavPrice": 52.44,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 46.15,
+      "exitTime": "09:55:00",
+      "exitDate": "2026-12-22",
+      "pnlPct": 17.51,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 52.44,
-      "livePnlPct": 25.01,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 25.01,
-      "maePct": -12.87
+      "maePct": -12.87,
+      "realizedR": 0.7,
+      "mfeR": 1,
+      "maeR": -0.51,
+      "holdMins": 7
     },
     {
       "id": "shadow-2026-12-22-SUZLON-33-PE",
@@ -4000,7 +4010,7 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 0.47,
       "targetT1": 2.35,
@@ -4012,24 +4022,34 @@
           "price": 2.35,
           "time": "14:25:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 2.158,
+          "time": "09:55:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 2.158,
       "maxFavPrice": 2.44,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 2.16,
+      "exitTime": "09:55:00",
+      "exitDate": "2026-12-22",
+      "pnlPct": 19.89,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 2.35,
-      "livePnlPct": 25,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 29.79,
-      "maePct": -4.79
+      "maePct": -4.79,
+      "realizedR": 0.8,
+      "mfeR": 1.19,
+      "maeR": -0.19,
+      "holdMins": 7
     },
     {
       "id": "shadow-2026-12-22-MAHABANK-90-PE",
@@ -4109,7 +4129,7 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 1.08,
       "targetT1": 5.39,
@@ -4121,24 +4141,34 @@
           "price": 5.39,
           "time": "14:20:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 4.882000000000001,
+          "time": "09:55:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 4.882000000000001,
       "maxFavPrice": 5.53,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 4.88,
+      "exitTime": "09:55:00",
+      "exitDate": "2026-12-22",
+      "pnlPct": 19.16,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 5.39,
-      "livePnlPct": 25.06,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 28.31,
-      "maePct": -3.25
+      "maePct": -3.25,
+      "realizedR": 0.76,
+      "mfeR": 1.13,
+      "maeR": -0.13,
+      "holdMins": 7
     },
     {
       "id": "shadow-2026-12-22-MAHABANK-91-PE",
@@ -4218,7 +4248,7 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 1.23,
       "targetT1": 6.15,
@@ -4230,24 +4260,34 @@
           "price": 6.15,
           "time": "12:55:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 5.792,
+          "time": "09:55:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 5.792,
       "maxFavPrice": 6.53,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 5.79,
+      "exitTime": "09:55:00",
+      "exitDate": "2026-12-22",
+      "pnlPct": 21.36,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 2.54% > 2.5%",
-      "livePrice": 6.15,
-      "livePnlPct": 25,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 32.72,
-      "maePct": 0
+      "maePct": 0,
+      "realizedR": 0.85,
+      "mfeR": 1.31,
+      "maeR": 0,
+      "holdMins": 7
     },
     {
       "id": "shadow-2026-12-22-SUZLON-34-PE",
@@ -5966,7 +6006,7 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 0.87,
       "targetT1": 4.37,
@@ -5978,24 +6018,34 @@
           "price": 4.37,
           "time": "12:30:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 4.228,
+          "time": "09:55:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 4.228,
       "maxFavPrice": 4.75,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 4.23,
+      "exitTime": "09:55:00",
+      "exitDate": "2026-12-22",
+      "pnlPct": 22.83,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 4.37,
-      "livePnlPct": 24.86,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 35.71,
-      "maePct": -0.29
+      "maePct": -0.29,
+      "realizedR": 0.92,
+      "mfeR": 1.44,
+      "maeR": -0.01,
+      "holdMins": 7
     },
     {
       "id": "shadow-2026-12-22-COFORGE-2160-CE",
@@ -10916,7 +10966,7 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 800,
       "targetT1": 4000,
@@ -10928,24 +10978,34 @@
           "price": 4000,
           "time": "14:15:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 3770,
+          "time": "12:20:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 3770,
       "maxFavPrice": 4250,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 3770,
+      "exitTime": "12:20:00",
+      "exitDate": "2026-12-22",
+      "pnlPct": 21.41,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 7.67% > 2.5%",
-      "livePrice": 3840,
-      "livePnlPct": 20,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 32.81,
-      "maePct": 0
+      "maePct": 0,
+      "realizedR": 0.86,
+      "mfeR": 1.31,
+      "maeR": 0,
+      "holdMins": 9
     },
     {
       "id": "shadow-2026-12-22-SRF-2500-PE",
@@ -13163,5 +13223,5 @@
     }
   ],
   "date": "2026-12-22",
-  "lastUpdated": "2026-12-22T11:58:30.202Z"
+  "lastUpdated": "2026-12-22T14:54:56.266Z"
 }
