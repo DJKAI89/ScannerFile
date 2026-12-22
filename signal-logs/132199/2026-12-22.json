@@ -189,27 +189,44 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 7.45,
       "targetT1": 37.25,
       "targetT2": 44.7,
       "targetT3": 52.15,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 29.8,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 37.25,
+          "time": "13:40:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 32.78,
+          "time": "13:45:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 32.78,
+      "maxFavPrice": 37.25,
+      "exitPrice": 32.78,
+      "exitTime": "13:45:00",
+      "exitDate": "2026-12-22",
+      "pnlPct": 17.5,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 32.35,
-      "livePnlPct": 8.56,
-      "mfePct": 14.93,
-      "maePct": -12.92
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 25,
+      "maePct": -12.92,
+      "realizedR": 0.7,
+      "mfeR": 1,
+      "maeR": -0.52,
+      "holdMins": 237
     },
     {
       "id": "2026-12-22-1211-MCX-4000-CE",
@@ -289,27 +306,44 @@
         "fiiAgainst": true
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 16.14,
       "targetT1": 69.94,
       "targetT2": 82.85,
       "targetT3": 97.38,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 53.8,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 69.94,
+          "time": "14:00:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 60.256,
+          "time": "14:20:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 60.256,
+      "maxFavPrice": 69.94,
+      "exitPrice": 60.26,
+      "exitTime": "14:20:00",
+      "exitDate": "2026-12-22",
+      "pnlPct": 21,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 65.5,
-      "livePnlPct": 21.75,
-      "mfePct": 21.75,
-      "maePct": -9.85
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 30,
+      "maePct": -14.96,
+      "realizedR": 0.7,
+      "mfeR": 1,
+      "maeR": -0.5,
+      "holdMins": 129
     },
     {
       "id": "2026-12-22-1211-ATHERENERG-2140-CE",
@@ -435,14 +469,13 @@
       "holdMins": 112
     }
   ],
-  "lastUpdated": "2026-12-22T08:33:57.455Z",
-  "upstoxId": "132199",
+  "lastUpdated": "2026-12-22T11:57:42.571Z",
   "date": "2026-12-22",
   "stats": {
     "total": 4,
-    "hits": 1,
+    "hits": 3,
     "sls": 1,
-    "open": 2,
-    "winRate": 50
+    "open": 0,
+    "winRate": 75
   }
 }
