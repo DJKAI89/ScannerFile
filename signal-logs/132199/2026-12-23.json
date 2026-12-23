@@ -485,7 +485,7 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 4.56,
       "targetT1": 19.76,
@@ -497,17 +497,23 @@
           "price": 21.8,
           "time": "13:14:32",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 18.8,
+          "time": "13:14:37",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 19.064,
       "maxFavPrice": 21.8,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 18.8,
+      "exitTime": "13:14:37",
+      "exitDate": "2026-12-23",
+      "pnlPct": 33.55,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "livePrice": 21.8,
       "livePnlPct": 43.42,
@@ -718,14 +724,14 @@
       "maePct": -13.52
     }
   ],
-  "lastUpdated": "2026-12-23T07:44:32.807Z",
+  "lastUpdated": "2026-12-23T07:44:37.141Z",
   "upstoxId": "132199",
   "date": "2026-12-23",
   "stats": {
     "total": 7,
-    "hits": 0,
+    "hits": 1,
     "sls": 1,
-    "open": 6,
-    "winRate": 0
+    "open": 5,
+    "winRate": 50
   }
 }
