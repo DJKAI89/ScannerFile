@@ -8320,29 +8320,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 75.5,
       "targetT1": 377.5,
       "targetT2": 453,
       "targetT3": 528.5,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 255,
+          "time": "10:35:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 302,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 255,
+      "exitTime": "10:35:00",
+      "exitDate": "2026-12-23",
+      "pnlPct": -15.56,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 7.72% > 2.5%",
-      "livePrice": 303,
-      "livePnlPct": 0.33,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0.33,
-      "maePct": 0
+      "maePct": -15.56,
+      "realizedR": -0.62,
+      "mfeR": 0.01,
+      "maeR": -0.62,
+      "holdMins": 7210
     },
     {
       "id": "shadow-2026-12-18-CDSL-1320-CE",
@@ -16902,5 +16913,5 @@
     }
   ],
   "date": "2026-12-18",
-  "lastUpdated": "2026-12-23T04:39:25.099Z"
+  "lastUpdated": "2026-12-23T07:45:02.913Z"
 }
