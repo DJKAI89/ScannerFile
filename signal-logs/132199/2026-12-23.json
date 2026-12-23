@@ -95,10 +95,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 10.25,
-      "livePnlPct": -5.96,
+      "livePrice": 9.2,
+      "livePnlPct": -15.6,
       "mfePct": 0,
-      "maePct": -7.8
+      "maePct": -15.6
     },
     {
       "id": "2026-12-23-0959-DRREDDY-1340-PE",
@@ -195,9 +195,9 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 12.2,
-      "livePnlPct": -7.22,
-      "mfePct": 0,
+      "livePrice": 14.65,
+      "livePnlPct": 11.41,
+      "mfePct": 11.41,
       "maePct": -7.22
     },
     {
@@ -295,8 +295,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 6.7,
-      "livePnlPct": -6.29,
+      "livePrice": 6.9,
+      "livePnlPct": -3.5,
       "mfePct": 0,
       "maePct": -9.09
     },
@@ -384,24 +384,32 @@
       "targetT1": 655.5,
       "targetT2": 786.6,
       "targetT3": 917.7,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 524.4,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 676.85,
+          "time": "10:37:52",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 50,
+      "beActive": true,
+      "trailSL": 598.19,
+      "maxFavPrice": 676.85,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 498.95,
-      "livePnlPct": -4.85,
-      "mfePct": 0,
+      "livePrice": 676.85,
+      "livePnlPct": 29.07,
+      "mfePct": 29.07,
       "maePct": -8.47
     }
   ],
-  "lastUpdated": "2026-12-23T04:39:18.204Z",
+  "lastUpdated": "2026-12-23T05:07:52.738Z",
+  "upstoxId": "132199",
   "date": "2026-12-23",
   "stats": {
     "total": 4,
