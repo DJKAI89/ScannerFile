@@ -95,8 +95,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 9.2,
-      "livePnlPct": -15.6,
+      "livePrice": 10,
+      "livePnlPct": -8.26,
       "mfePct": 0,
       "maePct": -28.9
     },
@@ -295,27 +295,38 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 2.15,
       "targetT1": 9.3,
       "targetT2": 11.02,
       "targetT3": 12.96,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 5,
+          "time": "15:30:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 7.15,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 5,
+      "exitTime": "15:30:00",
+      "exitDate": "2026-12-23",
+      "pnlPct": -30.07,
+      "exitReason": "SL",
       "note": "",
-      "livePrice": 6.1,
-      "livePnlPct": -14.69,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 4.2,
-      "maePct": -22.38
+      "maePct": -30.07,
+      "realizedR": -1,
+      "mfeR": 0.14,
+      "maeR": -1,
+      "holdMins": 331
     },
     {
       "id": "2026-12-23-0959-FORCEMOT-26250-CE",
@@ -745,19 +756,19 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 19,
-      "livePnlPct": -18.45,
-      "mfePct": 0,
+      "livePrice": 20.1,
+      "livePnlPct": -13.73,
+      "mfePct": 7.73,
       "maePct": -21.24
     }
   ],
-  "lastUpdated": "2026-12-23T07:44:58.395Z",
+  "lastUpdated": "2026-12-23T11:44:36.800Z",
   "date": "2026-12-23",
   "stats": {
     "total": 7,
     "hits": 3,
-    "sls": 1,
-    "open": 3,
-    "winRate": 75
+    "sls": 2,
+    "open": 2,
+    "winRate": 60
   }
 }
