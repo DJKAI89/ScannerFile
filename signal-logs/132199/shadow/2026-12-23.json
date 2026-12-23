@@ -3484,7 +3484,7 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 13.58,
       "targetT1": 67.88,
@@ -3496,24 +3496,34 @@
           "price": 67.88,
           "time": "14:10:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 61.102000000000004,
+          "time": "09:35:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 61.102000000000004,
       "maxFavPrice": 69.25,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 61.1,
+      "exitTime": "09:35:00",
+      "exitDate": "2026-12-23",
+      "pnlPct": 18.77,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 4.03% > 2.5%",
-      "livePrice": 65.15,
-      "livePnlPct": 19.98,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 27.53,
-      "maePct": -21.09
+      "maePct": -21.09,
+      "realizedR": 0.75,
+      "mfeR": 1.1,
+      "maeR": -0.84,
+      "holdMins": 6
     },
     {
       "id": "shadow-2026-12-23-PREMIERENE-720-PE",
@@ -13706,7 +13716,7 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 48.06,
       "targetT1": 240.31,
@@ -13718,24 +13728,34 @@
           "price": 240.31,
           "time": "14:25:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 214.164,
+          "time": "12:15:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 214.164,
       "maxFavPrice": 243,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 214.16,
+      "exitTime": "12:15:00",
+      "exitDate": "2026-12-23",
+      "pnlPct": 18.2,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 2.71% > 2.5%",
-      "livePrice": 234.05,
-      "livePnlPct": 21.74,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 26.4,
-      "maePct": -4.37
+      "maePct": -4.37,
+      "realizedR": 0.73,
+      "mfeR": 1.06,
+      "maeR": -0.17,
+      "holdMins": 6
     },
     {
       "id": "shadow-2026-12-23-APOLLOHOSP-9600-CE",
@@ -17180,5 +17200,5 @@
     }
   ],
   "date": "2026-12-23",
-  "lastUpdated": "2026-12-23T11:45:27.267Z"
+  "lastUpdated": "2026-12-23T13:57:11.467Z"
 }
