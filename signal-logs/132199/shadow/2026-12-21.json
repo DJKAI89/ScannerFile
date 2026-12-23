@@ -1453,10 +1453,10 @@
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 3.6% > 2.5%",
-      "livePrice": 25.29,
-      "livePnlPct": -4.78,
+      "livePrice": 22.26,
+      "livePnlPct": -16.19,
       "mfePct": 20.63,
-      "maePct": -12.09
+      "maePct": -16.19
     },
     {
       "id": "shadow-2026-12-21-BANKINDIA-157.5-CE",
@@ -1649,25 +1649,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 725.91,
       "targetT1": 3629.56,
       "targetT2": 4355.48,
       "targetT3": 5081.38,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 2177.74,
+          "time": "13:45:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 2903.65,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 2177.74,
+      "exitTime": "13:45:00",
+      "exitDate": "2026-12-23",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 18.62% > 2.5%"
+      "shadowReason": "spread: 18.62% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 3112
     },
     {
       "id": "shadow-2026-12-21-BANKINDIA-142.5-CE",
@@ -3000,9 +3015,9 @@
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 4.18% > 2.5%",
-      "livePrice": 37.5,
-      "livePnlPct": -4.94,
-      "mfePct": 1.9,
+      "livePrice": 41.5,
+      "livePnlPct": 5.2,
+      "mfePct": 5.96,
       "maePct": -18.88
     },
     {
@@ -3328,8 +3343,8 @@
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 104.65,
-      "livePnlPct": 15,
+      "livePrice": 98.3,
+      "livePnlPct": 8.02,
       "mfePct": 24.78,
       "maePct": -20.11
     },
@@ -8291,8 +8306,8 @@
       "note": "",
       "shadow": true,
       "shadowReason": "oi_wall: spot 4284 within 0.5% under Call wall 4300",
-      "livePrice": 399,
-      "livePnlPct": -1.48,
+      "livePrice": 390,
+      "livePnlPct": -3.7,
       "mfePct": 6.52,
       "maePct": -11.19
     },
@@ -9773,8 +9788,8 @@
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 2.73% > 2.5%",
-      "livePrice": 495,
-      "livePnlPct": -20.29,
+      "livePrice": 515,
+      "livePnlPct": -17.07,
       "mfePct": 1.13,
       "maePct": -24.96
     },
@@ -14727,5 +14742,5 @@
     }
   ],
   "date": "2026-12-21",
-  "lastUpdated": "2026-12-23T07:45:12.780Z"
+  "lastUpdated": "2026-12-23T11:45:46.347Z"
 }
