@@ -1321,29 +1321,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 164.27,
       "targetT1": 821.37,
       "targetT2": 985.65,
       "targetT3": 1149.91,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 492.83,
+          "time": "11:20:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 657.1,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 492.83,
+      "exitTime": "11:20:00",
+      "exitDate": "2026-12-23",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 3.3% > 2.5%",
-      "livePrice": 528.05,
-      "livePnlPct": -19.64,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0,
-      "maePct": -19.64
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 2967
     },
     {
       "id": "shadow-2026-12-21-CROMPTON-195-CE",
@@ -1442,8 +1453,8 @@
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 3.6% > 2.5%",
-      "livePrice": 25.6,
-      "livePnlPct": -3.61,
+      "livePrice": 25.29,
+      "livePnlPct": -4.78,
       "mfePct": 20.63,
       "maePct": -12.09
     },
@@ -2989,8 +3000,8 @@
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 4.18% > 2.5%",
-      "livePrice": 38,
-      "livePnlPct": -3.68,
+      "livePrice": 37.5,
+      "livePnlPct": -4.94,
       "mfePct": 1.9,
       "maePct": -18.88
     },
@@ -3317,9 +3328,9 @@
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 87,
-      "livePnlPct": -4.4,
-      "mfePct": 12.09,
+      "livePrice": 104.65,
+      "livePnlPct": 15,
+      "mfePct": 24.78,
       "maePct": -20.11
     },
     {
@@ -8280,8 +8291,8 @@
       "note": "",
       "shadow": true,
       "shadowReason": "oi_wall: spot 4284 within 0.5% under Call wall 4300",
-      "livePrice": 386.5,
-      "livePnlPct": -4.57,
+      "livePrice": 399,
+      "livePnlPct": -1.48,
       "mfePct": 6.52,
       "maePct": -11.19
     },
@@ -9762,8 +9773,8 @@
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 2.73% > 2.5%",
-      "livePrice": 497,
-      "livePnlPct": -19.97,
+      "livePrice": 495,
+      "livePnlPct": -20.29,
       "mfePct": 1.13,
       "maePct": -24.96
     },
@@ -10096,8 +10107,8 @@
       "note": "",
       "shadow": true,
       "shadowReason": "oi_wall: spot 4284 within 0.5% under Call wall 4300",
-      "livePrice": 194.7,
-      "livePnlPct": -11.38,
+      "livePrice": 203,
+      "livePnlPct": -7.6,
       "mfePct": 10.99,
       "maePct": -20.96
     },
@@ -12579,8 +12590,8 @@
       "note": "",
       "shadow": true,
       "shadowReason": "maxCapital",
-      "livePrice": 491.2,
-      "livePnlPct": 2.12,
+      "livePrice": 495,
+      "livePnlPct": 2.91,
       "mfePct": 5.53,
       "maePct": -4.37
     },
@@ -13130,8 +13141,8 @@
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 3.09% > 2.5%",
-      "livePrice": 225,
-      "livePnlPct": 3.21,
+      "livePrice": 236.5,
+      "livePnlPct": 8.49,
       "mfePct": 17.57,
       "maePct": -3.67
     },
@@ -13696,8 +13707,8 @@
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 98.35,
-      "livePnlPct": -14.33,
+      "livePrice": 115,
+      "livePnlPct": 0.17,
       "mfePct": 15.85,
       "maePct": -23.34
     },
@@ -14257,8 +14268,8 @@
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 244.05,
-      "livePnlPct": 0.64,
+      "livePrice": 251.7,
+      "livePnlPct": 3.79,
       "mfePct": 11.75,
       "maePct": -9.48
     },
@@ -14716,5 +14727,5 @@
     }
   ],
   "date": "2026-12-21",
-  "lastUpdated": "2026-12-23T04:39:43.896Z"
+  "lastUpdated": "2026-12-23T07:45:12.780Z"
 }
