@@ -1208,29 +1208,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 187.2,
       "targetT1": 936,
       "targetT2": 1123.2,
       "targetT3": 1310.4,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 561.6,
+          "time": "09:50:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 748.8,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 561.6,
+      "exitTime": "09:50:00",
+      "exitDate": "2026-12-23",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 3.01% > 2.5%",
-      "livePrice": 562.65,
-      "livePnlPct": -24.86,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0,
-      "maePct": -24.86
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 2877
     },
     {
       "id": "shadow-2026-12-21-HAL-5250-CE",
@@ -3306,8 +3317,8 @@
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 93.95,
-      "livePnlPct": 3.24,
+      "livePrice": 87,
+      "livePnlPct": -4.4,
       "mfePct": 12.09,
       "maePct": -20.11
     },
@@ -5692,29 +5703,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 4.76,
       "targetT1": 23.81,
       "targetT2": 28.58,
       "targetT3": 33.33,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 17,
+          "time": "09:45:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 19.05,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 17,
+      "exitTime": "09:45:00",
+      "exitDate": "2026-12-23",
+      "pnlPct": -10.76,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 2.82% > 2.5%",
-      "livePrice": 19.2,
-      "livePnlPct": 0.79,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 15.75,
-      "maePct": -23.1
+      "maePct": -23.1,
+      "realizedR": -0.43,
+      "mfeR": 0.63,
+      "maeR": -0.92,
+      "holdMins": 2872
     },
     {
       "id": "shadow-2026-12-21-WAAREEENER-2060-PE",
@@ -8258,10 +8280,10 @@
       "note": "",
       "shadow": true,
       "shadowReason": "oi_wall: spot 4284 within 0.5% under Call wall 4300",
-      "livePrice": 380,
-      "livePnlPct": -6.17,
+      "livePrice": 386.5,
+      "livePnlPct": -4.57,
       "mfePct": 6.52,
-      "maePct": -10.95
+      "maePct": -11.19
     },
     {
       "id": "shadow-2026-12-21-KALYANKJIL-700-CE",
@@ -9382,25 +9404,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 1901.79,
       "targetT1": 9508.94,
       "targetT2": 11410.73,
       "targetT3": 13312.52,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 5705.36,
+          "time": "09:30:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 7607.15,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 5705.36,
+      "exitTime": "09:30:00",
+      "exitDate": "2026-12-23",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 37.58% > 2.5%"
+      "shadowReason": "spread: 37.58% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 2819
     },
     {
       "id": "shadow-2026-12-21-ATHERENERG-2240-CE",
@@ -9725,8 +9762,8 @@
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 2.73% > 2.5%",
-      "livePrice": 540,
-      "livePnlPct": -13.04,
+      "livePrice": 497,
+      "livePnlPct": -19.97,
       "mfePct": 1.13,
       "maePct": -24.96
     },
@@ -10059,10 +10096,10 @@
       "note": "",
       "shadow": true,
       "shadowReason": "oi_wall: spot 4284 within 0.5% under Call wall 4300",
-      "livePrice": 183.3,
-      "livePnlPct": -16.57,
+      "livePrice": 194.7,
+      "livePnlPct": -11.38,
       "mfePct": 10.99,
-      "maePct": -20.89
+      "maePct": -20.96
     },
     {
       "id": "shadow-2026-12-21-BSE-4150-CE",
@@ -10142,29 +10179,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 44.26,
       "targetT1": 221.31,
       "targetT2": 265.58,
       "targetT3": 309.83,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 132.79,
+          "time": "09:40:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 177.05,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 132.79,
+      "exitTime": "09:40:00",
+      "exitDate": "2026-12-23",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
       "shadowReason": "oi_wall: spot 4284 within 0.5% under Call wall 4300",
-      "livePrice": 136.05,
-      "livePnlPct": -23.16,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 14.69,
-      "maePct": -24.12
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0.59,
+      "maeR": -1,
+      "holdMins": 2829
     },
     {
       "id": "shadow-2026-12-21-BSE-4250-CE",
@@ -10592,7 +10640,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 9.02% > 2.5%"
+      "shadowReason": "spread: 9.02% > 2.5%",
+      "livePrice": 118.9,
+      "livePnlPct": -12.19,
+      "mfePct": 0,
+      "maePct": -12.19
     },
     {
       "id": "shadow-2026-12-21-WAAREEENER-2040-PE",
@@ -12083,8 +12135,8 @@
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 118.95,
-      "livePnlPct": -7.18,
+      "livePrice": 112.2,
+      "livePnlPct": -12.45,
       "mfePct": 11.2,
       "maePct": -16.39
     },
@@ -12527,8 +12579,8 @@
       "note": "",
       "shadow": true,
       "shadowReason": "maxCapital",
-      "livePrice": 466.85,
-      "livePnlPct": -2.94,
+      "livePrice": 491.2,
+      "livePnlPct": 2.12,
       "mfePct": 5.53,
       "maePct": -4.37
     },
@@ -13644,8 +13696,8 @@
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 103,
-      "livePnlPct": -10.28,
+      "livePrice": 98.35,
+      "livePnlPct": -14.33,
       "mfePct": 15.85,
       "maePct": -23.34
     },
@@ -14205,9 +14257,9 @@
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
-      "livePrice": 235.5,
-      "livePnlPct": -2.89,
-      "mfePct": 9.28,
+      "livePrice": 244.05,
+      "livePnlPct": 0.64,
+      "mfePct": 11.75,
       "maePct": -9.48
     },
     {
@@ -14664,5 +14716,5 @@
     }
   ],
   "date": "2026-12-21",
-  "lastUpdated": "2026-12-23T03:43:58.236Z"
+  "lastUpdated": "2026-12-23T04:39:43.896Z"
 }
