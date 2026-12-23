@@ -95,10 +95,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 9.6,
-      "livePnlPct": -11.93,
+      "livePrice": 9.2,
+      "livePnlPct": -15.6,
       "mfePct": 0,
-      "maePct": -15.6
+      "maePct": -28.9
     },
     {
       "id": "2026-12-23-0959-DRREDDY-1340-PE",
@@ -178,27 +178,44 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 3.94,
       "targetT1": 17.09,
       "targetT2": 20.24,
       "targetT3": 23.79,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 13.15,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 17.09,
+          "time": "12:25:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 14.725999999999999,
+          "time": "13:15:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 14.725999999999999,
+      "maxFavPrice": 17.09,
+      "exitPrice": 14.73,
+      "exitTime": "13:15:00",
+      "exitDate": "2026-12-23",
+      "pnlPct": 20.97,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 14.75,
-      "livePnlPct": 12.17,
-      "mfePct": 16.73,
-      "maePct": -7.22
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 29.96,
+      "maePct": -7.22,
+      "realizedR": 0.7,
+      "mfeR": 1,
+      "maeR": -0.24,
+      "holdMins": 196
     },
     {
       "id": "2026-12-23-0959-TECHM-940-CE",
@@ -295,10 +312,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 6.2,
-      "livePnlPct": -13.29,
-      "mfePct": 0,
-      "maePct": -13.29
+      "livePrice": 6.1,
+      "livePnlPct": -14.69,
+      "mfePct": 4.2,
+      "maePct": -22.38
     },
     {
       "id": "2026-12-23-0959-FORCEMOT-26250-CE",
@@ -378,7 +395,7 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 131.1,
       "targetT1": 655.5,
@@ -390,22 +407,32 @@
           "price": 676.85,
           "time": "10:37:52",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 700.0400000000001,
+          "time": "10:05:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 700.0400000000001,
       "maxFavPrice": 778.7,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 700.04,
+      "exitTime": "10:05:00",
+      "exitDate": "2026-12-23",
+      "pnlPct": 31.28,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 778.7,
-      "livePnlPct": 48.49,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 48.49,
-      "maePct": -8.47
+      "maePct": -8.47,
+      "realizedR": 1.25,
+      "mfeR": 1.94,
+      "maeR": -0.34,
+      "holdMins": 6
     },
     {
       "id": "2026-12-23-1209-COFORGE-2300-CE",
@@ -718,20 +745,19 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 20.15,
-      "livePnlPct": -13.52,
+      "livePrice": 19,
+      "livePnlPct": -18.45,
       "mfePct": 0,
-      "maePct": -13.52
+      "maePct": -21.24
     }
   ],
-  "lastUpdated": "2026-12-23T07:44:37.141Z",
-  "upstoxId": "132199",
+  "lastUpdated": "2026-12-23T07:44:58.395Z",
   "date": "2026-12-23",
   "stats": {
     "total": 7,
-    "hits": 1,
+    "hits": 3,
     "sls": 1,
-    "open": 5,
-    "winRate": 50
+    "open": 3,
+    "winRate": 75
   }
 }
