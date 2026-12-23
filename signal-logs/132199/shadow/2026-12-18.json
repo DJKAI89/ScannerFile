@@ -304,25 +304,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 725.91,
       "targetT1": 3629.56,
       "targetT2": 4355.48,
       "targetT3": 5081.38,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 2177.74,
+          "time": "13:45:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 2903.65,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 2177.74,
+      "exitTime": "13:45:00",
+      "exitDate": "2026-12-23",
+      "pnlPct": -25,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 6.25% > 2.5%"
+      "shadowReason": "spread: 6.25% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 7451
     },
     {
       "id": "shadow-2026-12-18-MCX-3650-CE",
@@ -843,25 +858,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 1.31,
       "targetT1": 6.55,
       "targetT2": 7.86,
       "targetT3": 9.17,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 3.93,
+          "time": "14:40:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 5.24,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 3.93,
+      "exitTime": "14:40:00",
+      "exitDate": "2026-12-23",
+      "pnlPct": -25,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 18.43% > 2.5%"
+      "shadowReason": "spread: 18.43% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 7506
     },
     {
       "id": "shadow-2026-12-18-RADICO-4650-PE",
@@ -16913,5 +16943,5 @@
     }
   ],
   "date": "2026-12-18",
-  "lastUpdated": "2026-12-23T07:45:02.913Z"
+  "lastUpdated": "2026-12-23T13:56:05.121Z"
 }
