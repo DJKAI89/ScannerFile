@@ -95,8 +95,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 9.5,
-      "livePnlPct": -12.84,
+      "livePrice": 9.6,
+      "livePnlPct": -11.93,
       "mfePct": 0,
       "maePct": -15.6
     },
@@ -195,8 +195,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 15.35,
-      "livePnlPct": 16.73,
+      "livePrice": 14.75,
+      "livePnlPct": 12.17,
       "mfePct": 16.73,
       "maePct": -7.22
     },
@@ -295,10 +295,10 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 6.35,
-      "livePnlPct": -11.19,
+      "livePrice": 6.2,
+      "livePnlPct": -13.29,
       "mfePct": 0,
-      "maePct": -11.19
+      "maePct": -13.29
     },
     {
       "id": "2026-12-23-0959-FORCEMOT-26250-CE",
@@ -402,9 +402,9 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 710.45,
-      "livePnlPct": 35.48,
-      "mfePct": 35.48,
+      "livePrice": 778.7,
+      "livePnlPct": 48.49,
+      "mfePct": 48.49,
       "maePct": -8.47
     },
     {
@@ -491,17 +491,28 @@
       "targetT1": 19.76,
       "targetT2": 23.41,
       "targetT3": 27.51,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 15.2,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 21.8,
+          "time": "13:14:32",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 50,
+      "beActive": true,
+      "trailSL": 19.064,
+      "maxFavPrice": 21.8,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 21.8,
+      "livePnlPct": 43.42,
+      "mfePct": 43.42,
+      "maePct": 0
     },
     {
       "id": "2026-12-23-1209-DIXON-12250-PE",
@@ -700,10 +711,14 @@
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
-      "note": ""
+      "note": "",
+      "livePrice": 20.15,
+      "livePnlPct": -13.52,
+      "mfePct": 0,
+      "maePct": -13.52
     }
   ],
-  "lastUpdated": "2026-12-23T07:09:51.832Z",
+  "lastUpdated": "2026-12-23T07:44:32.807Z",
   "upstoxId": "132199",
   "date": "2026-12-23",
   "stats": {
