@@ -189,22 +189,29 @@
         "fiiAgainst": true
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 4.44,
       "targetT1": 19.24,
       "targetT2": 22.79,
       "targetT3": 26.79,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 7.2,
+          "time": "15:00:26",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 14.8,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 7.2,
+      "exitTime": "15:00:26",
+      "exitDate": "2026-12-24",
+      "pnlPct": -51.35,
+      "exitReason": "SL",
       "note": ""
     },
     {
@@ -381,22 +388,29 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "riskDist": 2.04,
       "targetT1": 8.84,
       "targetT2": 10.47,
       "targetT3": 12.31,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 3.85,
+          "time": "15:00:26",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 6.8,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 3.85,
+      "exitTime": "15:00:26",
+      "exitDate": "2026-12-24",
+      "pnlPct": -43.38,
+      "exitReason": "SL",
       "note": ""
     },
     {
@@ -477,22 +491,29 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "riskDist": 6.3,
       "targetT1": 27.3,
       "targetT2": 32.34,
       "targetT3": 38.01,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 9,
+          "time": "15:00:26",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 21,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 9,
+      "exitTime": "15:00:26",
+      "exitDate": "2026-12-24",
+      "pnlPct": -57.14,
+      "exitReason": "SL",
       "note": ""
     },
     {
@@ -592,14 +613,14 @@
       "note": ""
     }
   ],
-  "lastUpdated": "2026-12-24T06:15:24.315Z",
+  "lastUpdated": "2026-12-24T09:30:27.388Z",
   "upstoxId": "132199",
   "date": "2026-12-24",
   "stats": {
     "total": 6,
     "hits": 0,
-    "sls": 1,
-    "open": 5,
+    "sls": 4,
+    "open": 2,
     "winRate": 0
   }
 }
