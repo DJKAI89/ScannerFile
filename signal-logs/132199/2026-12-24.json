@@ -292,23 +292,38 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "riskDist": 3.06,
       "targetT1": 13.26,
       "targetT2": 15.71,
       "targetT3": 18.46,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 7.14,
+          "time": "15:30:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 10.2,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
-      "note": ""
+      "exitPrice": 7.14,
+      "exitTime": "15:30:00",
+      "exitDate": "2026-12-24",
+      "pnlPct": -30,
+      "exitReason": "SL",
+      "note": "",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 5.88,
+      "maePct": -30,
+      "realizedR": -1,
+      "mfeR": 0.2,
+      "maeR": -1,
+      "holdMins": 225
     },
     {
       "id": "2026-12-24-1145-INDUSINDBK-1030-CE",
@@ -594,33 +609,47 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "riskDist": 3.09,
       "targetT1": 15.44,
       "targetT2": 18.52,
       "targetT3": 21.62,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 9.26,
+          "time": "15:40:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 12.35,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
-      "note": ""
+      "exitPrice": 9.26,
+      "exitTime": "15:40:00",
+      "exitDate": "2026-12-24",
+      "pnlPct": -25.02,
+      "exitReason": "SL",
+      "note": "",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 10.53,
+      "maePct": -25.02,
+      "realizedR": -1,
+      "mfeR": 0.42,
+      "maeR": -1,
+      "holdMins": 235
     }
   ],
-  "lastUpdated": "2026-12-24T09:30:30.762Z",
-  "upstoxId": "132199",
+  "lastUpdated": "2026-12-24T11:50:13.476Z",
   "date": "2026-12-24",
   "stats": {
     "total": 6,
     "hits": 0,
-    "sls": 4,
-    "open": 2,
+    "sls": 6,
+    "open": 0,
     "winRate": 0
   }
 }
