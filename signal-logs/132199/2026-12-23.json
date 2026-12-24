@@ -78,27 +78,38 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "riskDist": 3.27,
       "targetT1": 14.17,
       "targetT2": 16.79,
       "targetT3": 19.73,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 7.3,
+          "time": "15:34:11",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 10.9,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 7.3,
+      "exitTime": "15:34:11",
+      "exitDate": "2026-12-24",
+      "pnlPct": -33.03,
+      "exitReason": "SL",
       "note": "",
-      "livePrice": 10,
-      "livePnlPct": -8.26,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0,
-      "maePct": -28.9
+      "maePct": -33.03,
+      "realizedR": -1.1,
+      "mfeR": 0,
+      "maeR": -1.1,
+      "holdMins": 1775
     },
     {
       "id": "2026-12-23-0959-DRREDDY-1340-PE",
@@ -756,19 +767,20 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 20.1,
-      "livePnlPct": -13.73,
+      "livePrice": 18.4,
+      "livePnlPct": -21.03,
       "mfePct": 7.73,
       "maePct": -21.24
     }
   ],
-  "lastUpdated": "2026-12-24T02:11:32.583Z",
+  "lastUpdated": "2026-12-24T10:04:11.797Z",
+  "upstoxId": "132199",
   "date": "2026-12-23",
   "stats": {
     "total": 7,
     "hits": 3,
-    "sls": 2,
-    "open": 2,
-    "winRate": 60
+    "sls": 3,
+    "open": 1,
+    "winRate": 50
   }
 }
