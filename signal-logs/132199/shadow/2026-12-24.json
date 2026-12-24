@@ -1843,7 +1843,7 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 0.64,
       "targetT1": 3.2,
@@ -1855,24 +1855,34 @@
           "price": 3.2,
           "time": "13:35:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 3.1060000000000003,
+          "time": "10:00:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 3.1060000000000003,
       "maxFavPrice": 3.49,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 3.11,
+      "exitTime": "10:00:00",
+      "exitDate": "2026-12-24",
+      "pnlPct": 23.16,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 3.94% > 2.5%",
-      "livePrice": 3.2,
-      "livePnlPct": 25,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 36.33,
-      "maePct": -19.92
+      "maePct": -19.92,
+      "realizedR": 0.93,
+      "mfeR": 1.45,
+      "maeR": -0.8,
+      "holdMins": 9
     },
     {
       "id": "shadow-2026-12-24-PNB-142-PE",
@@ -3317,7 +3327,7 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 0.44,
       "targetT1": 1.89,
@@ -3329,24 +3339,34 @@
           "price": 1.89,
           "time": "13:35:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 1.7459999999999998,
+          "time": "10:00:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 1.7459999999999998,
       "maxFavPrice": 2.01,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 1.75,
+      "exitTime": "10:00:00",
+      "exitDate": "2026-12-24",
+      "pnlPct": 25.38,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 3.41% > 2.5%",
-      "livePrice": 1.89,
-      "livePnlPct": 30.34,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 38.62,
-      "maePct": -24.83
+      "maePct": -24.83,
+      "realizedR": 0.84,
+      "mfeR": 1.27,
+      "maeR": -0.82,
+      "holdMins": 9
     },
     {
       "id": "shadow-2026-12-24-ADANIPOWER-200-PE",
@@ -13416,5 +13436,5 @@
     }
   ],
   "date": "2026-12-24",
-  "lastUpdated": "2026-12-24T11:51:12.013Z"
+  "lastUpdated": "2026-12-24T17:51:06.401Z"
 }
