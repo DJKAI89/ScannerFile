@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-28",
+  "snapshot": {
+    "version": "ai-ensemble-v2",
+    "modelName": "AI Ensemble Brain",
+    "computedAt": "2026-12-28T21:42:21.566Z",
+    "stock": {
+      "trainedOn": 289,
+      "accuracy": 0.685,
+      "edge": 0.0428,
+      "walkForward": 0.479,
+      "topFeatures": [
+        {
+          "feature": "baseConf",
+          "gain": 0,
+          "splits": 42,
+          "importance": 0
+        },
+        {
+          "feature": "rr",
+          "gain": 0,
+          "splits": 11,
+          "importance": 0
+        },
+        {
+          "feature": "riskInv",
+          "gain": 0,
+          "splits": 20,
+          "importance": 0
+        },
+        {
+          "feature": "potential",
+          "gain": 0,
+          "splits": 88,
+          "importance": 0
+        },
+        {
+          "feature": "expectedWR",
+          "gain": 0,
+          "splits": 26,
+          "importance": 0
+        },
+        {
+          "feature": "reversal",
+          "gain": 0,
+          "splits": 1,
+          "importance": 0
+        },
+        {
+          "feature": "adxBull",
+          "gain": 0,
+          "splits": 2,
+          "importance": 0
+        },
+        {
+          "feature": "weekday",
+          "gain": 0,
+          "splits": 13,
+          "importance": 0
+        }
+      ],
+      "servingLabel": "stock_midday",
+      "oofEdge": -0.1375,
+      "holdoutEdge": -0.0125,
+      "calibration": "walk-forward",
+      "degraded": false
+    },
+    "option": {
+      "trainedOn": 1643,
+      "accuracy": 0.705,
+      "edge": 0.0331,
+      "walkForward": 0.506,
+      "topFeatures": [
+        {
+          "feature": "baseConf",
+          "gain": 0,
+          "splits": 34,
+          "importance": 0
+        },
+        {
+          "feature": "score",
+          "gain": 0,
+          "splits": 6,
+          "importance": 0
+        },
+        {
+          "feature": "composite",
+          "gain": 0,
+          "splits": 8,
+          "importance": 0
+        },
+        {
+          "feature": "bullish",
+          "gain": 0,
+          "splits": 13,
+          "importance": 0
+        },
+        {
+          "feature": "freshCross",
+          "gain": 0,
+          "splits": 2,
+          "importance": 0
+        },
+        {
+          "feature": "momentumFresh",
+          "gain": 0,
+          "splits": 3,
+          "importance": 0
+        },
+        {
+          "feature": "volSpike",
+          "gain": 0,
+          "splits": 4,
+          "importance": 0
+        },
+        {
+          "feature": "deltaAbs",
+          "gain": 0,
+          "splits": 14,
+          "importance": 0
+        }
+      ],
+      "servingLabel": "stock_ce",
+      "oofEdge": -0.0506,
+      "holdoutEdge": -0.0261,
+      "calibration": "walk-forward",
+      "degraded": false
+    }
+  },
+  "promotion": {
+    "stock": {
+      "promote": false,
+      "reason": "no new closed signals since the live model"
+    },
+    "option": {
+      "promote": true,
+      "reason": "out-of-fold edge 0.0292 (live 0.0413)"
+    }
+  },
+  "trainedOffline": true,
+  "userId": "132199"
+}
