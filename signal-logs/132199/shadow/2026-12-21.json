@@ -10729,29 +10729,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 33.85,
       "targetT1": 169.25,
       "targetT2": 203.1,
       "targetT3": 236.95,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 130.05,
+          "time": "13:05:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 135.4,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 130.05,
+      "exitTime": "13:05:00",
+      "exitDate": "2026-12-28",
+      "pnlPct": -3.95,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "spread: 9.02% > 2.5%",
-      "livePrice": 118.9,
-      "livePnlPct": -12.19,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 0,
-      "maePct": -12.19
+      "maePct": -12.19,
+      "realizedR": -0.16,
+      "mfeR": 0,
+      "maeR": -0.49,
+      "holdMins": 10234
     },
     {
       "id": "shadow-2026-12-21-WAAREEENER-2040-PE",
@@ -12455,25 +12466,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 1354.77,
       "targetT1": 6773.87,
       "targetT2": 8128.65,
       "targetT3": 9483.41,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 4064.33,
+          "time": "09:40:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 5419.1,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 4064.33,
+      "exitTime": "09:40:00",
+      "exitDate": "2026-12-28",
+      "pnlPct": -25,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 17.83% > 2.5%"
+      "shadowReason": "spread: 17.83% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 9839
     },
     {
       "id": "shadow-2026-12-21-MAZDOCK-1860-PE",
@@ -13142,25 +13168,40 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 3.75,
       "targetT1": 18.75,
       "targetT2": 22.5,
       "targetT3": 26.25,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "TIME_STOP",
+          "price": 11.25,
+          "time": "09:20:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 15,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 11.25,
+      "exitTime": "09:20:00",
+      "exitDate": "2026-12-28",
+      "pnlPct": -25,
+      "exitReason": "TIME_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 21.38% > 2.5%"
+      "shadowReason": "spread: 21.38% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 9819
     },
     {
       "id": "shadow-2026-12-21-GLENMARK-3100-CE",
@@ -14878,5 +14919,5 @@
     }
   ],
   "date": "2026-12-21",
-  "lastUpdated": "2026-12-28T02:03:57.522Z"
+  "lastUpdated": "2026-12-28T13:44:45.173Z"
 }
