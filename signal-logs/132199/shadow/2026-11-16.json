@@ -4274,25 +4274,28 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "EXPIRED",
       "holdDays": 2,
       "atr": 3.04,
       "targetT1": 60.45,
       "targetT2": 66.61,
       "targetT3": 67.22,
       "partials": [],
-      "remainingPct": 100,
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 58.64,
       "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
+      "exitTime": "00:27:33",
+      "exitDate": "2026-12-30",
       "pnlPct": null,
-      "exitReason": null,
+      "exitReason": "STALE_NO_DATA",
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1795600500000,
+      "livePrice": null,
+      "livePnlPct": null
     },
     {
       "id": "shadow-2026-11-16-ATHERENERG-1960-CE",
@@ -5616,5 +5619,5 @@
     }
   ],
   "date": "2026-11-16",
-  "lastUpdated": "2026-12-09T03:47:07.084Z"
+  "lastUpdated": "2026-12-29T18:58:07.363Z"
 }
