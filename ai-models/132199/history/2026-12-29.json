@@ -3,12 +3,12 @@
   "snapshot": {
     "version": "ai-ensemble-v2",
     "modelName": "AI Ensemble Brain",
-    "computedAt": "2026-12-28T21:42:21.566Z",
+    "computedAt": "2026-12-29T19:02:24.473Z",
     "stock": {
-      "trainedOn": 289,
-      "accuracy": 0.685,
-      "edge": 0.0428,
-      "walkForward": 0.479,
+      "trainedOn": 290,
+      "accuracy": 0.686,
+      "edge": 0.0396,
+      "walkForward": 0.425,
       "topFeatures": [
         {
           "feature": "baseConf",
@@ -60,8 +60,8 @@
         }
       ],
       "servingLabel": "stock_midday",
-      "oofEdge": -0.1375,
-      "holdoutEdge": -0.0125,
+      "oofEdge": -0.1515,
+      "holdoutEdge": -0.0676,
       "calibration": "walk-forward",
       "degraded": false
     },
@@ -127,5 +127,16 @@
       "degraded": false
     }
   },
-  "upstoxId": "132199"
+  "promotion": {
+    "stock": {
+      "promote": true,
+      "reason": "out-of-fold edge -0.0403 (live -0.0403)"
+    },
+    "option": {
+      "promote": false,
+      "reason": "out-of-fold edge fell 0.0292 -> -0.0613"
+    }
+  },
+  "trainedOffline": true,
+  "userId": "132199"
 }
