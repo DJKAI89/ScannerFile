@@ -677,7 +677,8 @@
       "livePrice": 15.3,
       "livePnlPct": -15.47,
       "mfePct": 0,
-      "maePct": -19.89
+      "maePct": -19.89,
+      "replayedTo": 1798538400000
     },
     {
       "id": "shadow-2026-12-29-KOTAKBANK-330-CE",
@@ -888,7 +889,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 105.85% > 2.5%"
+      "shadowReason": "spread: 105.85% > 2.5%",
+      "livePrice": 13,
+      "livePnlPct": 0,
+      "mfePct": 0,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-RELIANCE-1250-PE",
@@ -1105,7 +1110,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 146.41% > 2.5%"
+      "shadowReason": "spread: 146.41% > 2.5%",
+      "livePrice": 19.35,
+      "livePnlPct": 0,
+      "mfePct": 0,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-KOTAKBANK-342.5-CE",
@@ -1552,7 +1561,8 @@
       "livePrice": 23.35,
       "livePnlPct": 2.19,
       "mfePct": 2.19,
-      "maePct": -0.88
+      "maePct": -0.88,
+      "replayedTo": 1798538400000
     },
     {
       "id": "shadow-2026-12-29-LT-415-PE",
@@ -1654,7 +1664,8 @@
       "livePrice": 34.5,
       "livePnlPct": 0.44,
       "mfePct": 0.44,
-      "maePct": 0
+      "maePct": 0,
+      "replayedTo": 1798538400000
     },
     {
       "id": "shadow-2026-12-29-LT-419.75-PE",
@@ -1752,7 +1763,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 42.24% > 2.5%"
+      "shadowReason": "spread: 42.24% > 2.5%",
+      "livePrice": 39,
+      "livePnlPct": 0,
+      "mfePct": 0,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-TCS-2460-PE",
@@ -2189,7 +2204,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 24.97% > 2.5%"
+      "shadowReason": "spread: 24.97% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 21,
+      "livePnlPct": 5.53,
+      "mfePct": 20.85,
+      "maePct": -21.61
     },
     {
       "id": "shadow-2026-12-29-SBIN-1080-CE",
@@ -2269,25 +2289,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 4.04,
       "targetT1": 20.19,
       "targetT2": 24.22,
       "targetT3": 28.27,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 12.11,
+          "time": "10:20:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 16.15,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 12.11,
+      "exitTime": "10:20:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25.02,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 5.84% > 2.5%"
+      "shadowReason": "spread: 5.84% > 2.5%",
+      "replayedTo": 1798519500000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 6.5,
+      "maePct": -25.02,
+      "realizedR": -1,
+      "mfeR": 0.26,
+      "maeR": -1,
+      "holdMins": 63
     },
     {
       "id": "shadow-2026-12-29-ITC-302.5-PE",
@@ -2367,25 +2403,41 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 1.81,
       "targetT1": 9.06,
       "targetT2": 10.88,
       "targetT3": 12.71,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 5.44,
+          "time": "09:50:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 7.25,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 5.44,
+      "exitTime": "09:50:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -24.97,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 7.89% > 2.5%"
+      "shadowReason": "spread: 7.89% > 2.5%",
+      "replayedTo": 1798517700000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -24.97,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 33
     },
     {
       "id": "shadow-2026-12-29-AXISBANK-13100-PE",
@@ -2465,25 +2517,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 11.68,
       "targetT1": 50.63,
       "targetT2": 58.43,
       "targetT3": 68.21,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 27.27,
+          "time": "09:30:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 38.95,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 27.27,
+      "exitTime": "09:30:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -29.99,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 14% > 2.5%"
+      "shadowReason": "spread: 14% > 2.5%",
+      "replayedTo": 1798516500000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -29.99,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 13
     },
     {
       "id": "shadow-2026-12-29-LT-389.75-PE",
@@ -2563,25 +2631,47 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 1.96,
       "targetT1": 9.81,
       "targetT2": 11.77,
       "targetT3": 13.73,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 7.85,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 9.81,
+          "time": "13:05:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 9.374,
+          "time": "15:30:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 9.374,
+      "maxFavPrice": 10.55,
+      "exitPrice": 9.37,
+      "exitTime": "15:30:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 22.19,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 15.89% > 2.5%"
+      "shadowReason": "spread: 15.89% > 2.5%",
+      "replayedTo": 1798538100000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 34.39,
+      "maePct": 0,
+      "realizedR": 0.89,
+      "mfeR": 1.38,
+      "maeR": 0,
+      "holdMins": 373
     },
     {
       "id": "shadow-2026-12-29-LT-390-PE",
@@ -2661,25 +2751,47 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 1.87,
       "targetT1": 9.37,
       "targetT2": 11.25,
       "targetT3": 13.14,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 7.5,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 9.37,
+          "time": "10:40:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 9.37,
+          "time": "14:35:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 9.578,
+      "maxFavPrice": 10.7,
+      "exitPrice": 9.37,
+      "exitTime": "14:35:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 24.93,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 10.1% > 2.5%"
+      "shadowReason": "spread: 10.1% > 2.5%",
+      "replayedTo": 1798534800000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 42.67,
+      "maePct": 0,
+      "realizedR": 1,
+      "mfeR": 1.71,
+      "maeR": 0,
+      "holdMins": 318
     },
     {
       "id": "shadow-2026-12-29-AXISBANK-13300-PE",
@@ -2759,25 +2871,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 44.56,
       "targetT1": 222.81,
       "targetT2": 267.38,
       "targetT3": 311.93,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 133.69,
+          "time": "09:35:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 178.25,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 133.69,
+      "exitTime": "09:35:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 21.77% > 2.5%"
+      "shadowReason": "spread: 21.77% > 2.5%",
+      "replayedTo": 1798516800000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 18
     },
     {
       "id": "shadow-2026-12-29-RELIANCE-1230-PE",
@@ -2857,25 +2985,53 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 1.58,
       "targetT1": 7.88,
       "targetT2": 9.45,
       "targetT3": 11.02,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 6.3,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 7.88,
+          "time": "09:25:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "T2",
+          "price": 9.45,
+          "time": "09:25:00",
+          "pctClosed": 30
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 7.88,
+          "time": "09:30:00",
+          "pctClosed": 20
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 8.501999999999999,
+      "maxFavPrice": 9.45,
+      "exitPrice": 7.88,
+      "exitTime": "09:30:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 32.56,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1798516500000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 50,
+      "maePct": 0,
+      "realizedR": 1.3,
+      "mfeR": 1.99,
+      "maeR": 0,
+      "holdMins": 13
     },
     {
       "id": "shadow-2026-12-29-KOTAKBANK-320-CE",
@@ -2973,7 +3129,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 35.73% > 2.5%"
+      "shadowReason": "spread: 35.73% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 19.2,
+      "livePnlPct": -14.48,
+      "mfePct": 0,
+      "maePct": -14.48
     },
     {
       "id": "shadow-2026-12-29-TATAMOTORS-1820-PE",
@@ -3053,25 +3214,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 0.99,
       "targetT1": 4.29,
       "targetT2": 4.95,
       "targetT3": 5.78,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 2.31,
+          "time": "09:35:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 3.3,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 2.31,
+      "exitTime": "09:35:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -30,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 13.74% > 2.5%"
+      "shadowReason": "spread: 13.74% > 2.5%",
+      "replayedTo": 1798516800000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -30,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 18
     },
     {
       "id": "shadow-2026-12-29-TATAMOTORS-1860-PE",
@@ -3169,7 +3346,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 8.74% > 2.5%"
+      "shadowReason": "spread: 8.74% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 41,
+      "livePnlPct": 7.89,
+      "mfePct": 17.11,
+      "maePct": -10.79
     },
     {
       "id": "shadow-2026-12-29-LT-399.75-PE",
@@ -3267,7 +3449,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 12.13% > 2.5%"
+      "shadowReason": "spread: 12.13% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 20.25,
+      "livePnlPct": 16.05,
+      "mfePct": 16.05,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-SBIN-1070-CE",
@@ -3347,25 +3534,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 6.43,
       "targetT1": 32.13,
       "targetT2": 38.55,
       "targetT3": 44.99,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 19.27,
+          "time": "10:40:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 25.7,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 19.27,
+      "exitTime": "10:40:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25.02,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 6.17% > 2.5%"
+      "shadowReason": "spread: 6.17% > 2.5%",
+      "replayedTo": 1798520700000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 6.03,
+      "maePct": -25.02,
+      "realizedR": -1,
+      "mfeR": 0.24,
+      "maeR": -1,
+      "holdMins": 83
     },
     {
       "id": "shadow-2026-12-29-LT-420-PE",
@@ -3463,7 +3666,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 9.17% > 2.5%"
+      "shadowReason": "spread: 9.17% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 40,
+      "livePnlPct": 5.26,
+      "mfePct": 7.76,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-TCS-2540-PE",
@@ -3543,25 +3751,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 17.49,
       "targetT1": 87.44,
       "targetT2": 104.93,
       "targetT3": 122.42,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 52.46,
+          "time": "09:55:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 69.95,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 52.46,
+      "exitTime": "09:55:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 5.67% > 2.5%"
+      "shadowReason": "spread: 5.67% > 2.5%",
+      "replayedTo": 1798518000000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 38
     },
     {
       "id": "shadow-2026-12-29-INFY-1100-PE",
@@ -3641,25 +3865,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 5.12,
       "targetT1": 25.62,
       "targetT2": 30.75,
       "targetT3": 35.86,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 15.38,
+          "time": "09:55:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 20.5,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 15.38,
+      "exitTime": "09:55:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -24.98,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 2.63% > 2.5%"
+      "shadowReason": "spread: 2.63% > 2.5%",
+      "replayedTo": 1798518000000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -24.98,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 38
     },
     {
       "id": "shadow-2026-12-29-RELIANCE-1260-PE",
@@ -3739,25 +3979,47 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 8.5,
       "targetT1": 42.5,
       "targetT2": 51,
       "targetT3": 59.5,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 34,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 42.5,
+          "time": "11:10:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 42.5,
+          "time": "13:10:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 42.6,
+      "maxFavPrice": 47.7,
+      "exitPrice": 42.5,
+      "exitTime": "13:10:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 25,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 2.78% > 2.5%"
+      "shadowReason": "spread: 2.78% > 2.5%",
+      "replayedTo": 1798529700000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 40.29,
+      "maePct": 0,
+      "realizedR": 1,
+      "mfeR": 1.61,
+      "maeR": 0,
+      "holdMins": 233
     },
     {
       "id": "shadow-2026-12-29-LT-394.75-PE",
@@ -3855,7 +4117,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 10.62% > 2.5%"
+      "shadowReason": "spread: 10.62% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 14.15,
+      "livePnlPct": 14.11,
+      "mfePct": 17.74,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-LT-395-PE",
@@ -3953,7 +4220,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 17.59% > 2.5%"
+      "shadowReason": "spread: 17.59% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 14.6,
+      "livePnlPct": 13.18,
+      "mfePct": 18.6,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-LT-400-PE",
@@ -4051,7 +4323,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 10.85% > 2.5%"
+      "shadowReason": "spread: 10.85% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 19.5,
+      "livePnlPct": 8.03,
+      "mfePct": 13.02,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-LT-405-PE",
@@ -4149,7 +4426,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 41.84% > 2.5%"
+      "shadowReason": "spread: 41.84% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 24.3,
+      "livePnlPct": 3.4,
+      "mfePct": 5.53,
+      "maePct": -2.13
     },
     {
       "id": "shadow-2026-12-29-ADANIENT-6800-PE",
@@ -4247,7 +4529,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 34.47% > 2.5%"
+      "shadowReason": "spread: 34.47% > 2.5%",
+      "livePrice": 744,
+      "livePnlPct": 0,
+      "mfePct": 0,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-ICICIBANK-2340-PE",
@@ -4345,7 +4631,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 62.29% > 2.5%"
+      "shadowReason": "spread: 62.29% > 2.5%",
+      "livePrice": 214,
+      "livePnlPct": 0,
+      "mfePct": 0,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-LT-425-PE",
@@ -4443,7 +4733,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.88% > 2.5%"
+      "shadowReason": "spread: 4.88% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 45,
+      "livePnlPct": 4.65,
+      "mfePct": 4.65,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-TCS-2500-PE",
@@ -4523,25 +4818,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 7.89,
       "targetT1": 39.44,
       "targetT2": 47.33,
       "targetT3": 55.22,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 23.66,
+          "time": "09:35:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 31.55,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 23.66,
+      "exitTime": "09:35:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25.01,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.73% > 2.5%"
+      "shadowReason": "spread: 3.73% > 2.5%",
+      "replayedTo": 1798516800000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25.01,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 18
     },
     {
       "id": "shadow-2026-12-29-LT-410-PE",
@@ -4639,7 +4950,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.13% > 2.5%"
+      "shadowReason": "spread: 3.13% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 30.3,
+      "livePnlPct": 8.41,
+      "mfePct": 9.12,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-INFY-1114-PE",
@@ -4737,7 +5053,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 2.75% > 2.5%"
+      "shadowReason": "spread: 2.75% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 30,
+      "livePnlPct": -4.76,
+      "mfePct": 12.86,
+      "maePct": -14.92
     },
     {
       "id": "shadow-2026-12-29-TCS-2480-PE",
@@ -4817,25 +5138,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 4.4,
       "targetT1": 22,
       "targetT2": 26.4,
       "targetT3": 30.8,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 13.2,
+          "time": "09:30:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 17.6,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 13.2,
+      "exitTime": "09:30:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.29% > 2.5%"
+      "shadowReason": "spread: 4.29% > 2.5%",
+      "replayedTo": 1798516500000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 13
     },
     {
       "id": "shadow-2026-12-29-INFY-1074-PE",
@@ -4915,25 +5252,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 1.03,
       "targetT1": 4.48,
       "targetT2": 5.18,
       "targetT3": 6.05,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 2.42,
+          "time": "09:25:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 3.45,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 2.42,
+      "exitTime": "09:25:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -29.86,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 5.22% > 2.5%"
+      "shadowReason": "spread: 5.22% > 2.5%",
+      "replayedTo": 1798516200000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -29.86,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 8
     },
     {
       "id": "shadow-2026-12-29-INFY-1080-PE",
@@ -5013,25 +5366,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 1.51,
       "targetT1": 7.56,
       "targetT2": 9.07,
       "targetT3": 10.58,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 4.54,
+          "time": "09:25:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 6.05,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 4.54,
+      "exitTime": "09:25:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -24.96,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.51% > 2.5%"
+      "shadowReason": "spread: 3.51% > 2.5%",
+      "replayedTo": 1798516200000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -24.96,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 8
     },
     {
       "id": "shadow-2026-12-29-ITC-297.5-PE",
@@ -5111,25 +5480,41 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 0.75,
       "targetT1": 3.75,
       "targetT2": 4.5,
       "targetT3": 5.25,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 2.25,
+          "time": "09:30:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 3,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 2.25,
+      "exitTime": "09:30:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 11.97% > 2.5%"
+      "shadowReason": "spread: 11.97% > 2.5%",
+      "replayedTo": 1798516500000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 13
     },
     {
       "id": "shadow-2026-12-29-ICICIBANK-2140-PE",
@@ -5209,25 +5594,47 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 3.31,
       "targetT1": 16.56,
       "targetT2": 19.88,
       "targetT3": 23.18,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 13.25,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 16.56,
+          "time": "09:25:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 14.573999999999998,
+          "time": "09:35:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 14.573999999999998,
+      "maxFavPrice": 16.56,
+      "exitPrice": 14.57,
+      "exitTime": "09:35:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 17.48,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 8.73% > 2.5%"
+      "shadowReason": "spread: 8.73% > 2.5%",
+      "replayedTo": 1798516800000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 24.98,
+      "maePct": -0.75,
+      "realizedR": 0.7,
+      "mfeR": 1,
+      "maeR": -0.03,
+      "holdMins": 18
     },
     {
       "id": "shadow-2026-12-29-ICICIBANK-2160-PE",
@@ -5307,25 +5714,41 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 7.6,
       "targetT1": 38,
       "targetT2": 45.6,
       "targetT3": 53.2,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 22.8,
+          "time": "12:10:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 30.4,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 22.8,
+      "exitTime": "12:10:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.02% > 2.5%"
+      "shadowReason": "spread: 4.02% > 2.5%",
+      "replayedTo": 1798526100000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 18.42,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0.74,
+      "maeR": -1,
+      "holdMins": 173
     },
     {
       "id": "shadow-2026-12-29-ITC-300-PE",
@@ -5405,25 +5828,41 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 1.35,
       "targetT1": 6.75,
       "targetT2": 8.1,
       "targetT3": 9.45,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 4.05,
+          "time": "09:30:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 5.4,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 4.05,
+      "exitTime": "09:30:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 9.71% > 2.5%"
+      "shadowReason": "spread: 9.71% > 2.5%",
+      "replayedTo": 1798516500000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 13
     },
     {
       "id": "shadow-2026-12-29-RELIANCE-1270-PE",
@@ -5503,25 +5942,47 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 11.04,
       "targetT1": 55.19,
       "targetT2": 66.22,
       "targetT3": 77.27,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 44.15,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 55.19,
+          "time": "11:25:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 50.376,
+          "time": "14:10:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 50.376,
+      "maxFavPrice": 57,
+      "exitPrice": 50.38,
+      "exitTime": "14:10:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 19.55,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1798533300000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 29.11,
+      "maePct": 0,
+      "realizedR": 0.78,
+      "mfeR": 1.16,
+      "maeR": 0,
+      "holdMins": 293
     },
     {
       "id": "shadow-2026-12-29-RELIANCE-1300-PE",
@@ -5619,7 +6080,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1798538400000,
+      "livePrice": 85.3,
+      "livePnlPct": 15.27,
+      "mfePct": 17.57,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-ADANIENT-6400-PE",
@@ -5717,7 +6183,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 11.78% > 2.5%"
+      "shadowReason": "spread: 11.78% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 354,
+      "livePnlPct": 14.19,
+      "mfePct": 18.98,
+      "maePct": -10.37
     },
     {
       "id": "shadow-2026-12-29-LT-430-PE",
@@ -5815,7 +6286,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 7.98% > 2.5%"
+      "shadowReason": "spread: 7.98% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 49.6,
+      "livePnlPct": 1.64,
+      "mfePct": 2.46,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-KOTAKBANK-293-CE",
@@ -5913,7 +6389,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 30.51% > 2.5%"
+      "shadowReason": "spread: 30.51% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 48.65,
+      "livePnlPct": -7.42,
+      "mfePct": 0,
+      "maePct": -13.04
     },
     {
       "id": "shadow-2026-12-29-KOTAKBANK-303-CE",
@@ -6011,7 +6492,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 38.62% > 2.5%"
+      "shadowReason": "spread: 38.62% > 2.5%",
+      "livePrice": 41.3,
+      "livePnlPct": 0,
+      "mfePct": 0,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-TATAMOTORS-1880-PE",
@@ -6109,7 +6594,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 16.08% > 2.5%"
+      "shadowReason": "spread: 16.08% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 60.6,
+      "livePnlPct": 6.32,
+      "mfePct": 11.84,
+      "maePct": -5.26
     },
     {
       "id": "shadow-2026-12-29-SONACOMS-1000-CE",
@@ -6189,25 +6679,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 3.34,
       "targetT1": 16.69,
       "targetT2": 20.02,
       "targetT3": 23.37,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 10.01,
+          "time": "10:10:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 13.35,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 10.01,
+      "exitTime": "10:10:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25.02,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 5.5% > 2.5%"
+      "shadowReason": "spread: 5.5% > 2.5%",
+      "replayedTo": 1798518900000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 2.62,
+      "maePct": -25.02,
+      "realizedR": -1,
+      "mfeR": 0.1,
+      "maeR": -1,
+      "holdMins": 12
     },
     {
       "id": "shadow-2026-12-29-AMBUJACEM-345-PE",
@@ -6305,7 +6811,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 101.28% > 2.5%"
+      "shadowReason": "spread: 101.28% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 11.65,
+      "livePnlPct": -13.7,
+      "mfePct": 0,
+      "maePct": -18.89
     },
     {
       "id": "shadow-2026-12-29-BSE-4200-CE",
@@ -6385,25 +6896,47 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 4.26,
       "targetT1": 21.31,
       "targetT2": 25.58,
       "targetT3": 29.83,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 17.05,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 21.31,
+          "time": "10:10:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 18.753999999999998,
+          "time": "10:25:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 18.753999999999998,
+      "maxFavPrice": 21.31,
+      "exitPrice": 18.75,
+      "exitTime": "10:25:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 17.49,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.39% > 2.5%"
+      "shadowReason": "spread: 4.39% > 2.5%",
+      "replayedTo": 1798519800000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 24.99,
+      "maePct": -3.23,
+      "realizedR": 0.7,
+      "mfeR": 1,
+      "maeR": -0.13,
+      "holdMins": 27
     },
     {
       "id": "shadow-2026-12-29-BAJAJ-AUTO-10500-PE",
@@ -6483,25 +7016,53 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 16.28,
       "targetT1": 81.38,
       "targetT2": 97.65,
       "targetT3": 113.94,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 65.1,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 81.38,
+          "time": "10:05:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "T2",
+          "price": 97.65,
+          "time": "10:05:00",
+          "pctClosed": 30
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 87.882,
+          "time": "10:10:00",
+          "pctClosed": 20
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 87.882,
+      "maxFavPrice": 97.65,
+      "exitPrice": 87.88,
+      "exitTime": "10:10:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 34.51,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 12.8% > 2.5%"
+      "shadowReason": "spread: 12.8% > 2.5%",
+      "replayedTo": 1798518900000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 50,
+      "maePct": 0,
+      "realizedR": 1.38,
+      "mfeR": 2,
+      "maeR": 0,
+      "holdMins": 12
     },
     {
       "id": "shadow-2026-12-29-DIVISLAB-13000-CE",
@@ -6581,25 +7142,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 30.67,
       "targetT1": 153.37,
       "targetT2": 184.05,
       "targetT3": 214.71,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 92.03,
+          "time": "10:15:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 122.7,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 92.03,
+      "exitTime": "10:15:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.26% > 2.5%"
+      "shadowReason": "spread: 4.26% > 2.5%",
+      "replayedTo": 1798519200000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 17
     },
     {
       "id": "shadow-2026-12-29-TATACONSUM-1100-PE",
@@ -6679,25 +7256,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 8.25,
       "targetT1": 41.25,
       "targetT2": 49.5,
       "targetT3": 57.75,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 24.75,
+          "time": "10:45:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 33,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 24.75,
+      "exitTime": "10:45:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1798521000000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 6.06,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0.24,
+      "maeR": -1,
+      "holdMins": 47
     },
     {
       "id": "shadow-2026-12-29-MOTHERSON-170-PE",
@@ -6777,25 +7370,47 @@
         "fiiAgainst": true
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 0.41,
       "targetT1": 2.04,
       "targetT2": 2.44,
       "targetT3": 2.85,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 1.63,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 2.04,
+          "time": "10:25:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 1.9540000000000002,
+          "time": "10:40:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 1.9540000000000002,
+      "maxFavPrice": 2.2,
+      "exitPrice": 1.95,
+      "exitTime": "10:40:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 22.52,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade"
+      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade",
+      "replayedTo": 1798520700000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 34.97,
+      "maePct": -22.09,
+      "realizedR": 0.9,
+      "mfeR": 1.39,
+      "maeR": -0.88,
+      "holdMins": 42
     },
     {
       "id": "shadow-2026-12-29-BAJAJ-AUTO-10600-PE",
@@ -6875,25 +7490,47 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 40,
       "targetT1": 200,
       "targetT2": 240,
       "targetT3": 280,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 160,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 200,
+          "time": "10:40:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 176,
+          "time": "10:50:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 176,
+      "maxFavPrice": 200,
+      "exitPrice": 176,
+      "exitTime": "10:50:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 17.5,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 8.92% > 2.5%"
+      "shadowReason": "spread: 8.92% > 2.5%",
+      "replayedTo": 1798521300000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 25,
+      "maePct": -2.66,
+      "realizedR": 0.7,
+      "mfeR": 1,
+      "maeR": -0.11,
+      "holdMins": 52
     },
     {
       "id": "shadow-2026-12-29-KALYANKJIL-710-CE",
@@ -6973,25 +7610,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 2.19,
       "targetT1": 10.94,
       "targetT2": 13.13,
       "targetT3": 15.32,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 6.56,
+          "time": "10:05:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 8.75,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 6.56,
+      "exitTime": "10:05:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25.03,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 6.13% > 2.5%"
+      "shadowReason": "spread: 6.13% > 2.5%",
+      "replayedTo": 1798518600000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25.03,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 7
     },
     {
       "id": "shadow-2026-12-29-DIVISLAB-13100-CE",
@@ -7071,25 +7724,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 16.17,
       "targetT1": 80.87,
       "targetT2": 97.05,
       "targetT3": 113.21,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 48.53,
+          "time": "10:15:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 64.7,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 48.53,
+      "exitTime": "10:15:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -24.99,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.26% > 2.5%"
+      "shadowReason": "spread: 4.26% > 2.5%",
+      "replayedTo": 1798519200000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -24.99,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 17
     },
     {
       "id": "shadow-2026-12-29-YESBANK-20-CE",
@@ -7169,25 +7838,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 0.29,
       "targetT1": 1.44,
       "targetT2": 1.72,
       "targetT3": 2.01,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 0.86,
+          "time": "10:30:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 1.15,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 0.86,
+      "exitTime": "10:30:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25.22,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 5.08% > 2.5%"
+      "shadowReason": "spread: 5.08% > 2.5%",
+      "replayedTo": 1798520100000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25.22,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 32
     },
     {
       "id": "shadow-2026-12-29-SONACOMS-1010-CE",
@@ -7267,25 +7952,53 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 1.33,
       "targetT1": 6.63,
       "targetT2": 7.95,
       "targetT3": 9.27,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 5.3,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 7.05,
+          "time": "10:05:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "T2",
+          "price": 7.95,
+          "time": "10:05:00",
+          "pctClosed": 30
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 7.152,
+          "time": "10:10:00",
+          "pctClosed": 20
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 7.152,
+      "maxFavPrice": 7.95,
+      "exitPrice": 7.15,
+      "exitTime": "10:10:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 38.5,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 8.56% > 2.5%"
+      "shadowReason": "spread: 8.56% > 2.5%",
+      "replayedTo": 1798518900000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 50,
+      "maePct": 0,
+      "realizedR": 1.53,
+      "mfeR": 1.99,
+      "maeR": 0,
+      "holdMins": 12
     },
     {
       "id": "shadow-2026-12-29-BSE-4100-CE",
@@ -7365,25 +8078,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 27.75,
       "targetT1": 138.75,
       "targetT2": 166.5,
       "targetT3": 194.25,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 83.25,
+          "time": "13:30:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 111,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 83.25,
+      "exitTime": "13:30:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.31% > 2.5%"
+      "shadowReason": "spread: 3.31% > 2.5%",
+      "replayedTo": 1798530900000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0.27,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0.01,
+      "maeR": -1,
+      "holdMins": 212
     },
     {
       "id": "shadow-2026-12-29-BSE-4150-CE",
@@ -7463,25 +8192,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 16.17,
       "targetT1": 80.87,
       "targetT2": 97.05,
       "targetT3": 113.21,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 48.53,
+          "time": "13:35:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 64.7,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 48.53,
+      "exitTime": "13:35:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -24.99,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 5.67% > 2.5%"
+      "shadowReason": "spread: 5.67% > 2.5%",
+      "replayedTo": 1798531200000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -24.99,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 217
     },
     {
       "id": "shadow-2026-12-29-SONACOMS-950-CE",
@@ -7579,7 +8324,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.44% > 2.5%"
+      "shadowReason": "spread: 4.44% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 54.95,
+      "livePnlPct": -10.07,
+      "mfePct": 0,
+      "maePct": -13.67
     },
     {
       "id": "shadow-2026-12-29-HAL-5400-CE",
@@ -7659,25 +8409,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 13.1,
       "targetT1": 65.5,
       "targetT2": 78.6,
       "targetT3": 91.7,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 39.3,
+          "time": "10:15:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 52.4,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 39.3,
+      "exitTime": "10:15:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 6.86% > 2.5%"
+      "shadowReason": "spread: 6.86% > 2.5%",
+      "replayedTo": 1798519200000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 17
     },
     {
       "id": "shadow-2026-12-29-SONACOMS-960-CE",
@@ -7775,7 +8541,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 6.67% > 2.5%"
+      "shadowReason": "spread: 6.67% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 43.35,
+      "livePnlPct": -15,
+      "mfePct": 0,
+      "maePct": -15.78
     },
     {
       "id": "shadow-2026-12-29-SONACOMS-970-CE",
@@ -7873,7 +8644,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 5.44% > 2.5%"
+      "shadowReason": "spread: 5.44% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 39.4,
+      "livePnlPct": -4.83,
+      "mfePct": 6.16,
+      "maePct": -10.51
     },
     {
       "id": "shadow-2026-12-29-DIXON-12500-PE",
@@ -7953,25 +8729,47 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 60.29,
       "targetT1": 301.44,
       "targetT2": 361.73,
       "targetT3": 422.02,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 241.15,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 301.44,
+          "time": "12:40:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 275.826,
+          "time": "14:45:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 275.826,
+      "maxFavPrice": 312,
+      "exitPrice": 275.83,
+      "exitTime": "14:45:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 19.69,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.74% > 2.5%"
+      "shadowReason": "spread: 4.74% > 2.5%",
+      "replayedTo": 1798535400000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 29.38,
+      "maePct": -13.75,
+      "realizedR": 0.79,
+      "mfeR": 1.18,
+      "maeR": -0.55,
+      "holdMins": 287
     },
     {
       "id": "shadow-2026-12-29-HAL-5300-CE",
@@ -8051,25 +8849,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 38.3,
       "targetT1": 191.5,
       "targetT2": 229.8,
       "targetT3": 268.1,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 114.9,
+          "time": "10:15:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 153.2,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 114.9,
+      "exitTime": "10:15:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 5.23% > 2.5%"
+      "shadowReason": "spread: 5.23% > 2.5%",
+      "replayedTo": 1798519200000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 17
     },
     {
       "id": "shadow-2026-12-29-DIVISLAB-12400-CE",
@@ -8167,7 +8981,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.39% > 2.5%"
+      "shadowReason": "spread: 3.39% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 794.1,
+      "livePnlPct": 10.47,
+      "mfePct": 17.49,
+      "maePct": -4.43
     },
     {
       "id": "shadow-2026-12-29-BAJAJ-AUTO-11200-PE",
@@ -8265,7 +9084,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 14.38% > 2.5%"
+      "shadowReason": "spread: 14.38% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 819,
+      "livePnlPct": -2.5,
+      "mfePct": 0,
+      "maePct": -6.55
     },
     {
       "id": "shadow-2026-12-29-SONACOMS-900-CE",
@@ -8363,7 +9187,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 2.55% > 2.5%"
+      "shadowReason": "spread: 2.55% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 108,
+      "livePnlPct": -6.37,
+      "mfePct": 0,
+      "maePct": -10.06
     },
     {
       "id": "shadow-2026-12-29-DATAPATTNS-5000-CE",
@@ -8443,25 +9272,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 45.84,
       "targetT1": 229.19,
       "targetT2": 275.02,
       "targetT3": 320.87,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 137.51,
+          "time": "13:40:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 183.35,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 137.51,
+      "exitTime": "13:40:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 2.79% > 2.5%"
+      "shadowReason": "spread: 2.79% > 2.5%",
+      "replayedTo": 1798531500000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 222
     },
     {
       "id": "shadow-2026-12-29-HAL-5350-CE",
@@ -8541,25 +9386,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 23.94,
       "targetT1": 119.69,
       "targetT2": 143.63,
       "targetT3": 167.57,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 71.81,
+          "time": "10:15:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 95.75,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 71.81,
+      "exitTime": "10:15:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 10.82% > 2.5%"
+      "shadowReason": "spread: 10.82% > 2.5%",
+      "replayedTo": 1798519200000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 17
     },
     {
       "id": "shadow-2026-12-29-TATACONSUM-1070-PE",
@@ -8639,25 +9500,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 2.05,
       "targetT1": 10.25,
       "targetT2": 12.3,
       "targetT3": 14.35,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 6.15,
+          "time": "10:20:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 8.2,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 6.15,
+      "exitTime": "10:20:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 6.45% > 2.5%"
+      "shadowReason": "spread: 6.45% > 2.5%",
+      "replayedTo": 1798519500000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 22
     },
     {
       "id": "shadow-2026-12-29-DATAPATTNS-4800-CE",
@@ -8755,7 +9632,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1798538400000,
+      "livePrice": 303.2,
+      "livePnlPct": -20.95,
+      "mfePct": 0,
+      "maePct": -21.16
     },
     {
       "id": "shadow-2026-12-29-TATACONSUM-1060-PE",
@@ -8835,25 +9717,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 1.11,
       "targetT1": 4.81,
       "targetT2": 5.55,
       "targetT3": 6.48,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 2.59,
+          "time": "10:10:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 3.7,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 2.59,
+      "exitTime": "10:10:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -30,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 8.96% > 2.5%"
+      "shadowReason": "spread: 8.96% > 2.5%",
+      "replayedTo": 1798518900000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -30,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 12
     },
     {
       "id": "shadow-2026-12-29-MOTHERSON-172.5-PE",
@@ -8951,7 +9849,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade"
+      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade",
+      "replayedTo": 1798538400000,
+      "livePrice": 4.42,
+      "livePnlPct": 7.8,
+      "mfePct": 7.8,
+      "maePct": -13.41
     },
     {
       "id": "shadow-2026-12-29-BAJAJ-AUTO-11700-PE",
@@ -9049,7 +9952,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 23.11% > 2.5%"
+      "shadowReason": "spread: 23.11% > 2.5%",
+      "livePrice": 1338.85,
+      "livePnlPct": 0,
+      "mfePct": 0,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-BAJAJ-AUTO-10800-PE",
@@ -9147,7 +10054,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.45% > 2.5%"
+      "shadowReason": "spread: 3.45% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 420,
+      "livePnlPct": 21.11,
+      "mfePct": 21.11,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-ADANIENSOL-1260-PE",
@@ -9227,25 +10139,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 1.55,
       "targetT1": 7.75,
       "targetT2": 9.3,
       "targetT3": 10.85,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 4.65,
+          "time": "10:25:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 6.2,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 4.65,
+      "exitTime": "10:25:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 10.53% > 2.5%"
+      "shadowReason": "spread: 10.53% > 2.5%",
+      "replayedTo": 1798519800000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 27
     },
     {
       "id": "shadow-2026-12-29-KALYANKJIL-720-CE",
@@ -9325,25 +10253,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 0.86,
       "targetT1": 3.71,
       "targetT2": 4.28,
       "targetT3": 4.99,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 1.99,
+          "time": "10:05:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 2.85,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 1.99,
+      "exitTime": "10:05:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -30.18,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.72% > 2.5%"
+      "shadowReason": "spread: 4.72% > 2.5%",
+      "replayedTo": 1798518600000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -30.18,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 7
     },
     {
       "id": "shadow-2026-12-29-TATACONSUM-1090-PE",
@@ -9423,25 +10367,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 5.9,
       "targetT1": 29.5,
       "targetT2": 35.4,
       "targetT3": 41.3,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 17.7,
+          "time": "10:40:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 23.6,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 17.7,
+      "exitTime": "10:40:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.33% > 2.5%"
+      "shadowReason": "spread: 3.33% > 2.5%",
+      "replayedTo": 1798520700000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 42
     },
     {
       "id": "shadow-2026-12-29-MOTHERSON-177.5-PE",
@@ -9539,7 +10499,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade"
+      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade",
+      "replayedTo": 1798538400000,
+      "livePrice": 9.32,
+      "livePnlPct": 4.37,
+      "mfePct": 4.37,
+      "maePct": -8.06
     },
     {
       "id": "shadow-2026-12-29-DIXON-12250-PE",
@@ -9619,25 +10584,47 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 16.75,
       "targetT1": 83.75,
       "targetT2": 100.5,
       "targetT3": 117.25,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 67,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 83.75,
+          "time": "10:05:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 73.7,
+          "time": "10:10:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 73.7,
+      "maxFavPrice": 83.75,
+      "exitPrice": 73.7,
+      "exitTime": "10:10:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 17.5,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.01% > 2.5%"
+      "shadowReason": "spread: 4.01% > 2.5%",
+      "replayedTo": 1798518900000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 25,
+      "maePct": 0,
+      "realizedR": 0.7,
+      "mfeR": 1,
+      "maeR": 0,
+      "holdMins": 12
     },
     {
       "id": "shadow-2026-12-29-DIVISLAB-12100-CE",
@@ -9735,7 +10722,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.17% > 2.5%"
+      "shadowReason": "spread: 3.17% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 1066,
+      "livePnlPct": 4.6,
+      "mfePct": 14.68,
+      "maePct": -4.23
     },
     {
       "id": "shadow-2026-12-29-KALYANKJIL-630-CE",
@@ -9833,7 +10825,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1798538400000,
+      "livePrice": 95.8,
+      "livePnlPct": 9.3,
+      "mfePct": 9.3,
+      "maePct": -4.34
     },
     {
       "id": "shadow-2026-12-29-ADANIENSOL-1380-PE",
@@ -9931,7 +10928,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1798538400000,
+      "livePrice": 122.5,
+      "livePnlPct": 2.34,
+      "mfePct": 2.34,
+      "maePct": -4.18
     },
     {
       "id": "shadow-2026-12-29-TATACONSUM-1080-PE",
@@ -10011,25 +11013,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 3.74,
       "targetT1": 18.69,
       "targetT2": 22.42,
       "targetT3": 26.17,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 11.21,
+          "time": "10:30:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 14.95,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 11.21,
+      "exitTime": "10:30:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25.02,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 5.02% > 2.5%"
+      "shadowReason": "spread: 5.02% > 2.5%",
+      "replayedTo": 1798520100000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 1.67,
+      "maePct": -25.02,
+      "realizedR": -1,
+      "mfeR": 0.07,
+      "maeR": -1,
+      "holdMins": 32
     },
     {
       "id": "shadow-2026-12-29-BAJAJ-AUTO-11000-PE",
@@ -10127,7 +11145,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.21% > 2.5%"
+      "shadowReason": "spread: 4.21% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 625,
+      "livePnlPct": 11.76,
+      "mfePct": 11.76,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-UNOMINDA-1420-PE",
@@ -10207,25 +11230,41 @@
         "fiiAgainst": true
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 3.61,
       "targetT1": 18.06,
       "targetT2": 21.67,
       "targetT3": 25.28,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 10.84,
+          "time": "10:05:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 14.45,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 10.84,
+      "exitTime": "10:05:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -24.98,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade"
+      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade",
+      "replayedTo": 1798518600000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -24.98,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 7
     },
     {
       "id": "shadow-2026-12-29-UNOMINDA-1400-CE",
@@ -10305,25 +11344,41 @@
         "fiiAgainst": true
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 4.04,
       "targetT1": 20.19,
       "targetT2": 24.22,
       "targetT3": 28.27,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 12.11,
+          "time": "10:05:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 16.15,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 12.11,
+      "exitTime": "10:05:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 25.02,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade"
+      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade",
+      "replayedTo": 1798518600000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 25.02,
+      "maePct": 0,
+      "realizedR": 1,
+      "mfeR": 1,
+      "maeR": 0,
+      "holdMins": 7
     },
     {
       "id": "shadow-2026-12-29-DIVISLAB-12300-CE",
@@ -10421,7 +11476,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.09% > 2.5%"
+      "shadowReason": "spread: 3.09% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 880,
+      "livePnlPct": 5.23,
+      "mfePct": 14.56,
+      "maePct": -4.33
     },
     {
       "id": "shadow-2026-12-29-YESBANK-18-CE",
@@ -10519,7 +11579,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1798538400000,
+      "livePrice": 3.17,
+      "livePnlPct": -1.25,
+      "mfePct": 0,
+      "maePct": -11.21
     },
     {
       "id": "shadow-2026-12-29-YESBANK-19-CE",
@@ -10617,7 +11682,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.23% > 2.5%"
+      "shadowReason": "spread: 3.23% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 2.2,
+      "livePnlPct": 0.92,
+      "mfePct": 7.8,
+      "maePct": -15.14
     },
     {
       "id": "shadow-2026-12-29-MOTHERSON-175-PE",
@@ -10715,7 +11785,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade"
+      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade",
+      "replayedTo": 1798538400000,
+      "livePrice": 7.58,
+      "livePnlPct": 16.62,
+      "mfePct": 16.62,
+      "maePct": -14.46
     },
     {
       "id": "shadow-2026-12-29-ADANIENSOL-1360-PE",
@@ -10813,7 +11888,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.34% > 2.5%"
+      "shadowReason": "spread: 3.34% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 112,
+      "livePnlPct": 12.06,
+      "mfePct": 12.06,
+      "maePct": -4.95
     },
     {
       "id": "shadow-2026-12-29-UNOMINDA-1440-PE",
@@ -10893,25 +11973,47 @@
         "fiiAgainst": true
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 7.43,
       "targetT1": 37.13,
       "targetT2": 44.55,
       "targetT3": 51.99,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 29.7,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 38.05,
+          "time": "10:15:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 37.13,
+          "time": "10:45:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 37.942,
+      "maxFavPrice": 42.4,
+      "exitPrice": 37.13,
+      "exitTime": "10:45:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 26.56,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade"
+      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade",
+      "replayedTo": 1798521000000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 42.76,
+      "maePct": -19.53,
+      "realizedR": 1.06,
+      "mfeR": 1.71,
+      "maeR": -0.78,
+      "holdMins": 47
     },
     {
       "id": "shadow-2026-12-29-BSE-4000-CE",
@@ -11009,7 +12111,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1798538400000,
+      "livePrice": 195,
+      "livePnlPct": -6.7,
+      "mfePct": 2.39,
+      "maePct": -18.66
     },
     {
       "id": "shadow-2026-12-29-BSE-4050-CE",
@@ -11089,25 +12196,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 41.34,
       "targetT1": 206.69,
       "targetT2": 248.02,
       "targetT3": 289.37,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 124.01,
+          "time": "13:45:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 165.35,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 124.01,
+      "exitTime": "13:45:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 6.11% > 2.5%"
+      "shadowReason": "spread: 6.11% > 2.5%",
+      "replayedTo": 1798531800000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 227
     },
     {
       "id": "shadow-2026-12-29-MOTHERSON-180-PE",
@@ -11205,7 +12328,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade"
+      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade",
+      "replayedTo": 1798538400000,
+      "livePrice": 14.22,
+      "livePnlPct": 13.76,
+      "mfePct": 13.76,
+      "maePct": -4
     },
     {
       "id": "shadow-2026-12-29-DIVISLAB-11300-CE",
@@ -11303,7 +12431,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1798538400000,
+      "livePrice": 1887.3,
+      "livePnlPct": 3.36,
+      "mfePct": 7.01,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-DIVISLAB-11400-CE",
@@ -11401,7 +12534,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1798538400000,
+      "livePrice": 1785,
+      "livePnlPct": 2.81,
+      "mfePct": 4.25,
+      "maePct": -1.51
     },
     {
       "id": "shadow-2026-12-29-HAL-5200-CE",
@@ -11481,25 +12619,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 63.75,
       "targetT1": 318.75,
       "targetT2": 382.5,
       "targetT3": 446.25,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 191.25,
+          "time": "10:20:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 255,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 191.25,
+      "exitTime": "10:20:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 2.59% > 2.5%"
+      "shadowReason": "spread: 2.59% > 2.5%",
+      "replayedTo": 1798519500000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 22
     },
     {
       "id": "shadow-2026-12-29-BSE-3800-CE",
@@ -11597,7 +12751,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1798538400000,
+      "livePrice": 419.45,
+      "livePnlPct": 2.23,
+      "mfePct": 2.23,
+      "maePct": -10.27
     },
     {
       "id": "shadow-2026-12-29-BSE-3850-CE",
@@ -11695,7 +12854,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 2.8% > 2.5%"
+      "shadowReason": "spread: 2.8% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 332.25,
+      "livePnlPct": -8.26,
+      "mfePct": 0,
+      "maePct": -9.43
     },
     {
       "id": "shadow-2026-12-29-BSE-3900-CE",
@@ -11793,7 +12957,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.15% > 2.5%"
+      "shadowReason": "spread: 3.15% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 290,
+      "livePnlPct": -8.17,
+      "mfePct": 0,
+      "maePct": -12.92
     },
     {
       "id": "shadow-2026-12-29-AMBUJACEM-340-PE",
@@ -11873,25 +13042,53 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 2.75,
       "targetT1": 13.75,
       "targetT2": 16.5,
       "targetT3": 19.25,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 11,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 13.75,
+          "time": "14:45:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "T2",
+          "price": 16.5,
+          "time": "14:45:00",
+          "pctClosed": 30
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 13.75,
+          "time": "14:50:00",
+          "pctClosed": 20
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 17.25,
+      "maxFavPrice": 18.9,
+      "exitPrice": 13.75,
+      "exitTime": "14:50:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 32.5,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 120.33% > 2.5%"
+      "shadowReason": "spread: 120.33% > 2.5%",
+      "replayedTo": 1798535700000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 71.82,
+      "maePct": 0,
+      "realizedR": 1.3,
+      "mfeR": 2.87,
+      "maeR": 0,
+      "holdMins": 292
     },
     {
       "id": "shadow-2026-12-29-MOTHERSON-182.5-PE",
@@ -11989,7 +13186,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade"
+      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade",
+      "livePrice": 17.24,
+      "livePnlPct": 0,
+      "mfePct": 0,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-DIVISLAB-12900-CE",
@@ -12069,25 +13270,53 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 52.5,
       "targetT1": 262.5,
       "targetT2": 315,
       "targetT3": 367.5,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 210,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 262.5,
+          "time": "10:50:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "T2",
+          "price": 315,
+          "time": "10:55:00",
+          "pctClosed": 30
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 262.5,
+          "time": "11:00:00",
+          "pctClosed": 20
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 292.9,
+      "maxFavPrice": 324.4,
+      "exitPrice": 262.5,
+      "exitTime": "11:00:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 32.5,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 5.28% > 2.5%"
+      "shadowReason": "spread: 5.28% > 2.5%",
+      "replayedTo": 1798521900000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 54.48,
+      "maePct": -16.9,
+      "realizedR": 1.3,
+      "mfeR": 2.18,
+      "maeR": -0.68,
+      "holdMins": 57
     },
     {
       "id": "shadow-2026-12-29-MANAPPURAM-260-PE",
@@ -12167,25 +13396,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 2.76,
       "targetT1": 13.81,
       "targetT2": 16.58,
       "targetT3": 19.33,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 8.29,
+          "time": "10:55:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 11.05,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 8.29,
+      "exitTime": "10:55:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -24.98,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 14.05% > 2.5%"
+      "shadowReason": "spread: 14.05% > 2.5%",
+      "replayedTo": 1798521600000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 8.6,
+      "maePct": -24.98,
+      "realizedR": -1,
+      "mfeR": 0.34,
+      "maeR": -1,
+      "holdMins": 52
     },
     {
       "id": "shadow-2026-12-29-DIVISLAB-13200-CE",
@@ -12265,25 +13510,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 7.5,
       "targetT1": 32.5,
       "targetT2": 37.5,
       "targetT3": 43.79,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 17.5,
+          "time": "10:15:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 25,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 17.5,
+      "exitTime": "10:15:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -30,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.21% > 2.5%"
+      "shadowReason": "spread: 3.21% > 2.5%",
+      "replayedTo": 1798519200000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -30,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 12
     },
     {
       "id": "shadow-2026-12-29-KALYANKJIL-690-CE",
@@ -12363,25 +13624,47 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 6.35,
       "targetT1": 31.75,
       "targetT2": 38.1,
       "targetT3": 44.45,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 25.4,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 31.75,
+          "time": "12:40:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 31.75,
+          "time": "13:20:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 32.19,
+      "maxFavPrice": 36,
+      "exitPrice": 31.75,
+      "exitTime": "13:20:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 25,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1798530300000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 41.73,
+      "maePct": -9.65,
+      "realizedR": 1,
+      "mfeR": 1.67,
+      "maeR": -0.39,
+      "holdMins": 197
     },
     {
       "id": "shadow-2026-12-29-KALYANKJIL-680-CE",
@@ -12461,25 +13744,47 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 9.12,
       "targetT1": 45.62,
       "targetT2": 54.75,
       "targetT3": 63.86,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 36.5,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 46.35,
+          "time": "13:05:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 40.1,
+          "time": "15:37:48",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 40.878,
+      "maxFavPrice": 46.35,
+      "exitPrice": 40.1,
+      "exitTime": "15:37:48",
+      "exitDate": "2026-12-29",
+      "pnlPct": 18.42,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.5% > 2.5%"
+      "shadowReason": "spread: 4.5% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 26.99,
+      "maePct": -9.59,
+      "realizedR": 0.74,
+      "mfeR": 1.08,
+      "maeR": -0.38,
+      "holdMins": 334
     },
     {
       "id": "shadow-2026-12-29-UNOMINDA-1400-PE",
@@ -12559,25 +13864,53 @@
         "fiiAgainst": true
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 1.4,
       "targetT1": 6.05,
       "targetT2": 6.98,
       "targetT3": 8.14,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 4.65,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 6.05,
+          "time": "10:15:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "T2",
+          "price": 6.98,
+          "time": "10:15:00",
+          "pctClosed": 30
+        },
+        {
+          "level": "T3",
+          "price": 8.14,
+          "time": "10:15:00",
+          "pctClosed": 20
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 6.140000000000001,
+      "maxFavPrice": 6.98,
+      "exitPrice": 8.14,
+      "exitTime": "10:15:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 45.1,
+      "exitReason": "TARGET",
       "note": "",
       "shadow": true,
-      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade"
+      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade",
+      "replayedTo": 1798519200000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 75.05,
+      "maePct": -3.23,
+      "realizedR": 1.5,
+      "mfeR": 2.49,
+      "maeR": -0.11,
+      "holdMins": 12
     },
     {
       "id": "shadow-2026-12-29-DIVISLAB-11800-CE",
@@ -12675,7 +14008,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 2.66% > 2.5%"
+      "shadowReason": "spread: 2.66% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 1470,
+      "livePnlPct": 13.08,
+      "mfePct": 13.08,
+      "maePct": -1.11
     },
     {
       "id": "shadow-2026-12-29-SONACOMS-980-CE",
@@ -12755,25 +14093,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 8.25,
       "targetT1": 41.25,
       "targetT2": 49.5,
       "targetT3": 57.75,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 24.75,
+          "time": "13:40:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 33,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 24.75,
+      "exitTime": "13:40:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 8.55% > 2.5%"
+      "shadowReason": "spread: 8.55% > 2.5%",
+      "replayedTo": 1798531500000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 217
     },
     {
       "id": "shadow-2026-12-29-SONACOMS-990-CE",
@@ -12853,25 +14207,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 5.91,
       "targetT1": 29.56,
       "targetT2": 35.47,
       "targetT3": 41.38,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 17.74,
+          "time": "10:10:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 23.65,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 17.74,
+      "exitTime": "10:10:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -24.99,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 5.78% > 2.5%"
+      "shadowReason": "spread: 5.78% > 2.5%",
+      "replayedTo": 1798518900000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -24.99,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 7
     },
     {
       "id": "shadow-2026-12-29-DIVISLAB-11700-CE",
@@ -12969,7 +14339,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 2.67% > 2.5%"
+      "shadowReason": "spread: 2.67% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 1488,
+      "livePnlPct": 6.29,
+      "mfePct": 10,
+      "maePct": -1.56
     },
     {
       "id": "shadow-2026-12-29-DIVISLAB-12200-CE",
@@ -13067,7 +14442,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.29% > 2.5%"
+      "shadowReason": "spread: 3.29% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 1020,
+      "livePnlPct": 12.83,
+      "mfePct": 15.04,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-KALYANKJIL-660-CE",
@@ -13165,7 +14545,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.37% > 2.5%"
+      "shadowReason": "spread: 4.37% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 62.5,
+      "livePnlPct": 12.11,
+      "mfePct": 20,
+      "maePct": -3.14
     },
     {
       "id": "shadow-2026-12-29-BAJAJ-AUTO-10400-PE",
@@ -13245,25 +14630,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 5.45,
       "targetT1": 23.6,
       "targetT2": 27.22,
       "targetT3": 31.72,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 12.7,
+          "time": "10:10:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 18.15,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 12.7,
+      "exitTime": "10:10:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -30.03,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 9.17% > 2.5%"
+      "shadowReason": "spread: 9.17% > 2.5%",
+      "replayedTo": 1798518900000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -30.03,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 7
     },
     {
       "id": "shadow-2026-12-29-TATACONSUM-1120-PE",
@@ -13343,25 +14744,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 13.75,
       "targetT1": 68.75,
       "targetT2": 82.5,
       "targetT3": 96.25,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 41.25,
+          "time": "10:45:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 55,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 41.25,
+      "exitTime": "10:45:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 2.9% > 2.5%"
+      "shadowReason": "spread: 2.9% > 2.5%",
+      "replayedTo": 1798521000000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 42
     },
     {
       "id": "shadow-2026-12-29-DATAPATTNS-4900-CE",
@@ -13441,25 +14858,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 72.43,
       "targetT1": 362.13,
       "targetT2": 434.55,
       "targetT3": 506.99,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 217.27,
+          "time": "14:50:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 289.7,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 217.27,
+      "exitTime": "14:50:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.3% > 2.5%"
+      "shadowReason": "spread: 4.3% > 2.5%",
+      "replayedTo": 1798535700000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 287
     },
     {
       "id": "shadow-2026-12-29-DIVISLAB-11200-CE",
@@ -13557,7 +14990,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.1% > 2.5%"
+      "shadowReason": "spread: 3.1% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 2003.2,
+      "livePnlPct": 5.99,
+      "mfePct": 10.18,
+      "maePct": -1.14
     },
     {
       "id": "shadow-2026-12-29-ADANIENSOL-1280-PE",
@@ -13637,25 +15075,47 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 4.87,
       "targetT1": 24.37,
       "targetT2": 29.25,
       "targetT3": 34.11,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 19.5,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 24.37,
+          "time": "12:35:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 24.37,
+          "time": "12:40:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 25.778,
+      "maxFavPrice": 28.7,
+      "exitPrice": 24.37,
+      "exitTime": "12:40:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 24.97,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 23.88% > 2.5%"
+      "shadowReason": "spread: 23.88% > 2.5%",
+      "replayedTo": 1798527900000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 47.18,
+      "maePct": 0,
+      "realizedR": 1,
+      "mfeR": 1.89,
+      "maeR": 0,
+      "holdMins": 157
     },
     {
       "id": "shadow-2026-12-29-MOTHERSON-185-PE",
@@ -13753,7 +15213,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade"
+      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade",
+      "replayedTo": 1798538400000,
+      "livePrice": 18.7,
+      "livePnlPct": -5.08,
+      "mfePct": 0,
+      "maePct": -6.09
     },
     {
       "id": "shadow-2026-12-29-BEL-405-PE",
@@ -13833,25 +15298,47 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 0.69,
       "targetT1": 3.44,
       "targetT2": 4.13,
       "targetT3": 4.82,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 2.75,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 3.44,
+          "time": "10:55:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 3.026,
+          "time": "11:00:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 3.026,
+      "maxFavPrice": 3.44,
+      "exitPrice": 3.03,
+      "exitTime": "11:00:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 17.56,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 8.85% > 2.5%"
+      "shadowReason": "spread: 8.85% > 2.5%",
+      "replayedTo": 1798521900000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 25.09,
+      "maePct": 0,
+      "realizedR": 0.7,
+      "mfeR": 1,
+      "maeR": 0,
+      "holdMins": 15
     },
     {
       "id": "shadow-2026-12-29-TATACONSUM-1110-PE",
@@ -13931,25 +15418,47 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 7.52,
       "targetT1": 37.62,
       "targetT2": 45.15,
       "targetT3": 52.66,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 30.1,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 37.65,
+          "time": "10:55:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 33.388,
+          "time": "11:15:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 33.388,
+      "maxFavPrice": 37.9,
+      "exitPrice": 33.39,
+      "exitTime": "11:15:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 18,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.72% > 2.5%"
+      "shadowReason": "spread: 4.72% > 2.5%",
+      "replayedTo": 1798522800000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 25.91,
+      "maePct": 0,
+      "realizedR": 0.72,
+      "mfeR": 1.04,
+      "maeR": 0,
+      "holdMins": 30
     },
     {
       "id": "shadow-2026-12-29-MOTHERSON-190-PE",
@@ -14047,7 +15556,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade"
+      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade",
+      "replayedTo": 1798538400000,
+      "livePrice": 21.6,
+      "livePnlPct": 0,
+      "mfePct": 0,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-ADANIENSOL-1300-PE",
@@ -14133,11 +15647,18 @@
       "targetT1": 51.13,
       "targetT2": 61.35,
       "targetT3": 71.59,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 40.9,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 51.13,
+          "time": "13:50:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 50,
+      "beActive": true,
+      "trailSL": 48.262,
+      "maxFavPrice": 54.4,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
@@ -14145,7 +15666,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 7.31% > 2.5%"
+      "shadowReason": "spread: 7.31% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 54.4,
+      "livePnlPct": 33.01,
+      "mfePct": 33.01,
+      "maePct": -11.12
     },
     {
       "id": "shadow-2026-12-29-BEL-410-PE",
@@ -14225,25 +15751,47 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 1.91,
       "targetT1": 9.56,
       "targetT2": 11.48,
       "targetT3": 13.41,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 7.65,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 9.56,
+          "time": "11:25:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 9.154,
+          "time": "14:00:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 9.154,
+      "maxFavPrice": 10.3,
+      "exitPrice": 9.15,
+      "exitTime": "14:00:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 22.31,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 6.9% > 2.5%"
+      "shadowReason": "spread: 6.9% > 2.5%",
+      "replayedTo": 1798532700000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 34.64,
+      "maePct": -13.07,
+      "realizedR": 0.89,
+      "mfeR": 1.39,
+      "maeR": -0.52,
+      "holdMins": 195
     },
     {
       "id": "shadow-2026-12-29-SONACOMS-940-CE",
@@ -14341,7 +15889,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 5.37% > 2.5%"
+      "shadowReason": "spread: 5.37% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 64,
+      "livePnlPct": -8.77,
+      "mfePct": 0,
+      "maePct": -8.77
     },
     {
       "id": "shadow-2026-12-29-TATACONSUM-1140-PE",
@@ -14439,7 +15992,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1798538400000,
+      "livePrice": 54.5,
+      "livePnlPct": -19.26,
+      "mfePct": 0,
+      "maePct": -22.96
     },
     {
       "id": "shadow-2026-12-29-BEL-420-PE",
@@ -14525,11 +16083,18 @@
       "targetT1": 21.62,
       "targetT2": 25.95,
       "targetT3": 30.26,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 17.3,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 21.62,
+          "time": "14:20:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 50,
+      "beActive": true,
+      "trailSL": 19.458000000000002,
+      "maxFavPrice": 22.05,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
@@ -14537,7 +16102,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.03% > 2.5%"
+      "shadowReason": "spread: 4.03% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 21.3,
+      "livePnlPct": 23.12,
+      "mfePct": 27.46,
+      "maePct": -1.73
     },
     {
       "id": "shadow-2026-12-29-SONACOMS-870-CE",
@@ -14635,7 +16205,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1798538400000,
+      "livePrice": 137.7,
+      "livePnlPct": -1.64,
+      "mfePct": 0,
+      "maePct": -1.64
     },
     {
       "id": "shadow-2026-12-29-BANDHANBNK-147.5-PE",
@@ -14715,25 +16290,53 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 0.25,
       "targetT1": 1.25,
       "targetT2": 1.5,
       "targetT3": 1.75,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 1,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 1.25,
+          "time": "12:30:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "T2",
+          "price": 1.7,
+          "time": "12:30:00",
+          "pctClosed": 30
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 1.25,
+          "time": "12:30:00",
+          "pctClosed": 20
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 1.55,
+      "maxFavPrice": 1.7,
+      "exitPrice": 1.25,
+      "exitTime": "12:30:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 38.5,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 102.4% > 2.5%"
+      "shadowReason": "spread: 102.4% > 2.5%",
+      "replayedTo": 1798527300000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 70,
+      "maePct": 0,
+      "realizedR": 1.54,
+      "mfeR": 2.8,
+      "maeR": 0,
+      "holdMins": 105
     },
     {
       "id": "shadow-2026-12-29-BANDHANBNK-155-PE",
@@ -14813,25 +16416,47 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 2,
       "targetT1": 10,
       "targetT2": 12,
       "targetT3": 14,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 8,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 10,
+          "time": "13:40:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 10,
+          "time": "14:40:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 10.450000000000001,
+      "maxFavPrice": 11.65,
+      "exitPrice": 10,
+      "exitTime": "14:40:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 25,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 12.5% > 2.5%"
+      "shadowReason": "spread: 12.5% > 2.5%",
+      "replayedTo": 1798535100000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 45.63,
+      "maePct": -22.5,
+      "realizedR": 1,
+      "mfeR": 1.83,
+      "maeR": -0.9,
+      "holdMins": 235
     },
     {
       "id": "shadow-2026-12-29-BANDHANBNK-160-PE",
@@ -14911,25 +16536,47 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 3.25,
       "targetT1": 16.25,
       "targetT2": 19.5,
       "targetT3": 22.75,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 13,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 16.25,
+          "time": "12:30:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 14.3,
+          "time": "12:35:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 14.3,
+      "maxFavPrice": 16.25,
+      "exitPrice": 14.3,
+      "exitTime": "12:35:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 17.5,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.39% > 2.5%"
+      "shadowReason": "spread: 4.39% > 2.5%",
+      "replayedTo": 1798527600000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 25,
+      "maePct": -7.69,
+      "realizedR": 0.7,
+      "mfeR": 1,
+      "maeR": -0.31,
+      "holdMins": 110
     },
     {
       "id": "shadow-2026-12-29-TATACONSUM-1130-PE",
@@ -15009,25 +16656,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 14.12,
       "targetT1": 70.62,
       "targetT2": 84.75,
       "targetT3": 98.86,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 42.38,
+          "time": "14:10:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 56.5,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 42.38,
+      "exitTime": "14:10:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -24.99,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 5.03% > 2.5%"
+      "shadowReason": "spread: 5.03% > 2.5%",
+      "replayedTo": 1798533300000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -24.99,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 205
     },
     {
       "id": "shadow-2026-12-29-TATACONSUM-1210-PE",
@@ -15125,7 +16788,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1798538400000,
+      "livePrice": 132,
+      "livePnlPct": 0,
+      "mfePct": 0,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-MOTHERSON-195-PE",
@@ -15223,7 +16891,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade"
+      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade",
+      "livePrice": 29.3,
+      "livePnlPct": 0,
+      "mfePct": 0,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-BSE-3700-CE",
@@ -15321,7 +16993,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1798538400000,
+      "livePrice": 505,
+      "livePnlPct": 0.8,
+      "mfePct": 2.79,
+      "maePct": -4.99
     },
     {
       "id": "shadow-2026-12-29-YESBANK-17-CE",
@@ -15419,7 +17096,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1798538400000,
+      "livePrice": 4.16,
+      "livePnlPct": 2.21,
+      "mfePct": 4.67,
+      "maePct": -3.44
     },
     {
       "id": "shadow-2026-12-29-ADANIENSOL-1340-PE",
@@ -15517,7 +17199,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 5.5% > 2.5%"
+      "shadowReason": "spread: 5.5% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 95,
+      "livePnlPct": 6.74,
+      "mfePct": 6.74,
+      "maePct": -10.73
     },
     {
       "id": "shadow-2026-12-29-BANDHANBNK-165-PE",
@@ -15597,25 +17284,47 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 4.5,
       "targetT1": 22.5,
       "targetT2": 27,
       "targetT3": 31.5,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 18,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 22.5,
+          "time": "14:45:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 19.8,
+          "time": "15:10:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 19.8,
+      "maxFavPrice": 22.5,
+      "exitPrice": 19.8,
+      "exitTime": "15:10:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 17.5,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 2.98% > 2.5%"
+      "shadowReason": "spread: 2.98% > 2.5%",
+      "replayedTo": 1798536900000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 25,
+      "maePct": -5.56,
+      "realizedR": 0.7,
+      "mfeR": 1,
+      "maeR": -0.22,
+      "holdMins": 265
     },
     {
       "id": "shadow-2026-12-29-TATACONSUM-1150-PE",
@@ -15713,7 +17422,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1798538400000,
+      "livePrice": 63.15,
+      "livePnlPct": -18.25,
+      "mfePct": 0,
+      "maePct": -19.61
     },
     {
       "id": "shadow-2026-12-29-TATACONSUM-1160-PE",
@@ -15811,7 +17525,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.31% > 2.5%"
+      "shadowReason": "spread: 3.31% > 2.5%",
+      "replayedTo": 1798538400000,
+      "livePrice": 78.7,
+      "livePnlPct": -10.82,
+      "mfePct": 0,
+      "maePct": -10.82
     },
     {
       "id": "shadow-2026-12-29-TATACONSUM-1170-PE",
@@ -15909,7 +17628,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1798538400000,
+      "livePrice": 84.1,
+      "livePnlPct": -15.48,
+      "mfePct": 0,
+      "maePct": -15.48
     },
     {
       "id": "shadow-2026-12-29-TATACONSUM-1180-PE",
@@ -16007,7 +17731,12 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "replayedTo": 1798538400000,
+      "livePrice": 109.8,
+      "livePnlPct": 0,
+      "mfePct": 0,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-MANAPPURAM-250-PE",
@@ -16087,25 +17816,41 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 0.55,
       "targetT1": 2.75,
       "targetT2": 3.3,
       "targetT3": 3.85,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 1.65,
+          "time": "10:55:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 2.2,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 1.65,
+      "exitTime": "10:55:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": -25,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 66.67% > 2.5%"
+      "shadowReason": "spread: 66.67% > 2.5%",
+      "replayedTo": 1798521600000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -25,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 10
     },
     {
       "id": "shadow-2026-12-29-DIVISLAB-12800-CE",
@@ -16185,25 +17930,47 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 1,
       "riskDist": 83.68,
       "targetT1": 418.38,
       "targetT2": 502.05,
       "targetT3": 585.74,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 334.7,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 418.38,
+          "time": "11:05:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 418.38,
+          "time": "11:30:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 427.542,
+      "maxFavPrice": 477.75,
+      "exitPrice": 418.38,
+      "exitTime": "11:30:00",
+      "exitDate": "2026-12-29",
+      "pnlPct": 25,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 8.19% > 2.5%"
+      "shadowReason": "spread: 8.19% > 2.5%",
+      "replayedTo": 1798523700000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 42.74,
+      "maePct": 0,
+      "realizedR": 1,
+      "mfeR": 1.71,
+      "maeR": 0,
+      "holdMins": 45
     },
     {
       "id": "shadow-2026-12-29-BSE-3950-CE",
@@ -16301,7 +18068,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.72% > 2.5%"
+      "shadowReason": "spread: 3.72% > 2.5%",
+      "livePrice": 233.4,
+      "livePnlPct": -11.92,
+      "mfePct": 0,
+      "maePct": -11.92
     },
     {
       "id": "shadow-2026-12-29-AMBUJACEM-360-PE",
@@ -16399,7 +18170,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 11.86% > 2.5%"
+      "shadowReason": "spread: 11.86% > 2.5%",
+      "livePrice": 33,
+      "livePnlPct": 8.91,
+      "mfePct": 8.91,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-TATACONSUM-1220-PE",
@@ -16497,7 +18272,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 146,
+      "livePnlPct": 0,
+      "mfePct": 0,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-LT-385-PE",
@@ -16595,7 +18374,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 5.99% > 2.5%"
+      "shadowReason": "spread: 5.99% > 2.5%",
+      "livePrice": 3.55,
+      "livePnlPct": -12.35,
+      "mfePct": 0,
+      "maePct": -12.35
     },
     {
       "id": "shadow-2026-12-29-RELIANCE-1220-PE",
@@ -16693,7 +18476,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.47% > 2.5%"
+      "shadowReason": "spread: 3.47% > 2.5%",
+      "livePrice": 4.5,
+      "livePnlPct": 11.11,
+      "mfePct": 11.11,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-INFY-1094-PE",
@@ -16791,7 +18578,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 6.48% > 2.5%"
+      "shadowReason": "spread: 6.48% > 2.5%",
+      "livePrice": 11.1,
+      "livePnlPct": 10.45,
+      "mfePct": 10.45,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-TATAMOTORS-1940-PE",
@@ -16889,7 +18680,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "maxCapital"
+      "shadowReason": "maxCapital",
+      "livePrice": 122.5,
+      "livePnlPct": 0.66,
+      "mfePct": 0.66,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-ITC-307.5-PE",
@@ -16987,7 +18782,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 8.54% > 2.5%"
+      "shadowReason": "spread: 8.54% > 2.5%",
+      "livePrice": 10.75,
+      "livePnlPct": -4.87,
+      "mfePct": 0,
+      "maePct": -4.87
     },
     {
       "id": "shadow-2026-12-29-LT-379.75-PE",
@@ -17067,25 +18866,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 0.15,
       "targetT1": 0.65,
       "targetT2": 0.75,
       "targetT3": 0.88,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 0.05,
+          "time": "15:37:48",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 0.5,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 0.05,
+      "exitTime": "15:37:48",
+      "exitDate": "2026-12-29",
+      "pnlPct": -90,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 18.18% > 2.5%"
+      "shadowReason": "spread: 18.18% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -90,
+      "realizedR": -3,
+      "mfeR": 0,
+      "maeR": -3,
+      "holdMins": 232
     },
     {
       "id": "shadow-2026-12-29-ADANIENT-6100-PE",
@@ -17165,25 +18979,52 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING_CALM",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 7.39,
       "targetT1": 36.94,
       "targetT2": 44.33,
       "targetT3": 51.72,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 36.94,
+          "time": "15:37:48",
+          "pctClosed": 50
+        },
+        {
+          "level": "T2",
+          "price": 44.33,
+          "time": "15:37:48",
+          "pctClosed": 30
+        },
+        {
+          "level": "T3",
+          "price": 60,
+          "time": "15:37:48",
+          "pctClosed": 20
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 29.55,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 60,
+      "exitTime": "15:37:48",
+      "exitDate": "2026-12-29",
+      "pnlPct": 48.12,
+      "exitReason": "TARGET",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 15.02% > 2.5%"
+      "shadowReason": "spread: 15.02% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 103.05,
+      "maePct": 0,
+      "realizedR": 1.92,
+      "mfeR": 4.12,
+      "maeR": 0,
+      "holdMins": 232
     },
     {
       "id": "shadow-2026-12-29-RELIANCE-1280-PE",
@@ -17281,7 +19122,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 65.05,
+      "livePnlPct": 2.44,
+      "mfePct": 2.44,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-WIPRO-450-CE",
@@ -17361,25 +19206,40 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 1.21,
       "targetT1": 6.06,
       "targetT2": 7.27,
       "targetT3": 8.48,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 0.2,
+          "time": "15:37:48",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 4.85,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 0.2,
+      "exitTime": "15:37:48",
+      "exitDate": "2026-12-29",
+      "pnlPct": -95.88,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 8.16% > 2.5%"
+      "shadowReason": "spread: 8.16% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -95.88,
+      "realizedR": -3.84,
+      "mfeR": 0,
+      "maeR": -3.84,
+      "holdMins": 232
     },
     {
       "id": "shadow-2026-12-29-RELIANCE-1320-PE",
@@ -17477,7 +19337,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 104.3,
+      "livePnlPct": -0.67,
+      "mfePct": 0,
+      "maePct": -0.67
     },
     {
       "id": "shadow-2026-12-29-RELIANCE-1340-PE",
@@ -17575,7 +19439,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 123.7,
+      "livePnlPct": 0.65,
+      "mfePct": 0.65,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-RELIANCE-1350-PE",
@@ -17673,7 +19541,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 135,
+      "livePnlPct": 1.73,
+      "mfePct": 1.73,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-WIPRO-440-CE",
@@ -17771,7 +19643,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.49% > 2.5%"
+      "shadowReason": "spread: 4.49% > 2.5%",
+      "livePrice": 11.2,
+      "livePnlPct": -21.95,
+      "mfePct": 0,
+      "maePct": -21.95
     },
     {
       "id": "shadow-2026-12-29-INFY-1120-PE",
@@ -17869,7 +19745,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.05% > 2.5%"
+      "shadowReason": "spread: 3.05% > 2.5%",
+      "livePrice": 36,
+      "livePnlPct": 0.56,
+      "mfePct": 0.56,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-SBIN-1060-CE",
@@ -17967,7 +19847,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 2.87% > 2.5%"
+      "shadowReason": "spread: 2.87% > 2.5%",
+      "livePrice": 23.75,
+      "livePnlPct": -5.19,
+      "mfePct": 0,
+      "maePct": -5.19
     },
     {
       "id": "shadow-2026-12-29-RELIANCE-1360-PE",
@@ -18065,7 +19949,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 145,
+      "livePnlPct": 1.05,
+      "mfePct": 1.05,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-RELIANCE-1370-PE",
@@ -18163,7 +20051,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 154.8,
+      "livePnlPct": -0.45,
+      "mfePct": 0,
+      "maePct": -0.45
     },
     {
       "id": "shadow-2026-12-29-RELIANCE-1380-PE",
@@ -18261,7 +20153,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 164.5,
+      "livePnlPct": 0.18,
+      "mfePct": 0.18,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-RELIANCE-1400-PE",
@@ -18359,7 +20255,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 185.85,
+      "livePnlPct": 1.28,
+      "mfePct": 1.28,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-KOTAKBANK-310-CE",
@@ -18457,7 +20357,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 6.63% > 2.5%"
+      "shadowReason": "spread: 6.63% > 2.5%",
+      "livePrice": 29.6,
+      "livePnlPct": 0,
+      "mfePct": 0,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-KOTAKBANK-332.5-CE",
@@ -18555,7 +20459,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 96.3% > 2.5%"
+      "shadowReason": "spread: 96.3% > 2.5%",
+      "livePrice": 9.25,
+      "livePnlPct": 0,
+      "mfePct": 0,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-SBIN-1050-CE",
@@ -18653,7 +20561,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 5.06% > 2.5%"
+      "shadowReason": "spread: 5.06% > 2.5%",
+      "livePrice": 33.25,
+      "livePnlPct": -7.64,
+      "mfePct": 0,
+      "maePct": -7.64
     },
     {
       "id": "shadow-2026-12-29-RELIANCE-1330-PE",
@@ -18751,7 +20663,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 115,
+      "livePnlPct": 0.88,
+      "mfePct": 0.88,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-ITC-292.5-CE",
@@ -18831,25 +20747,40 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 1.03,
       "targetT1": 3.07,
       "targetT2": 2.05,
       "targetT3": 1.03,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 5.6,
+          "time": "15:37:48",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 4.1,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 5.6,
+      "exitTime": "15:37:48",
+      "exitDate": "2026-12-29",
+      "pnlPct": -36.59,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 11.92% > 2.5%"
+      "shadowReason": "spread: 11.92% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -36.59,
+      "realizedR": -1.46,
+      "mfeR": 0,
+      "maeR": -1.46,
+      "holdMins": 232
     },
     {
       "id": "shadow-2026-12-29-TATAMOTORS-1900-PE",
@@ -18947,7 +20878,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.54% > 2.5%"
+      "shadowReason": "spread: 3.54% > 2.5%",
+      "livePrice": 80.1,
+      "livePnlPct": -4.64,
+      "mfePct": 0,
+      "maePct": -4.64
     },
     {
       "id": "shadow-2026-12-29-INFY-1220-PE",
@@ -19045,7 +20980,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 137,
+      "livePnlPct": 1.18,
+      "mfePct": 1.18,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-CANBK-122-PE",
@@ -19125,25 +21064,52 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 3,
       "riskDist": 0.21,
       "targetT1": 1.06,
       "targetT2": 1.27,
       "targetT3": 1.48,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 1.06,
+          "time": "15:37:48",
+          "pctClosed": 50
+        },
+        {
+          "level": "T2",
+          "price": 1.27,
+          "time": "15:37:48",
+          "pctClosed": 30
+        },
+        {
+          "level": "T3",
+          "price": 1.6,
+          "time": "15:37:48",
+          "pctClosed": 20
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 0.85,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 1.6,
+      "exitTime": "15:37:48",
+      "exitDate": "2026-12-29",
+      "pnlPct": 44.83,
+      "exitReason": "TARGET",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 15.57% > 2.5%"
+      "shadowReason": "spread: 15.57% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 88.24,
+      "maePct": 0,
+      "realizedR": 1.81,
+      "mfeR": 3.57,
+      "maeR": 0,
+      "holdMins": 198
     },
     {
       "id": "shadow-2026-12-29-DIVISLAB-12500-CE",
@@ -19241,7 +21207,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 2.55% > 2.5%"
+      "shadowReason": "spread: 2.55% > 2.5%",
+      "livePrice": 740,
+      "livePnlPct": 8.94,
+      "mfePct": 8.94,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-DIVISLAB-12600-CE",
@@ -19339,7 +21309,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 5.82% > 2.5%"
+      "shadowReason": "spread: 5.82% > 2.5%",
+      "livePrice": 660.75,
+      "livePnlPct": 10.22,
+      "mfePct": 10.22,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-DIVISLAB-12700-CE",
@@ -19437,7 +21411,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 6.51% > 2.5%"
+      "shadowReason": "spread: 6.51% > 2.5%",
+      "livePrice": 550,
+      "livePnlPct": 7.84,
+      "mfePct": 7.84,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-BEL-400-PE",
@@ -19517,25 +21495,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 2,
       "riskDist": 0.25,
       "targetT1": 1.25,
       "targetT2": 1.5,
       "targetT3": 1.75,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 0.5,
+          "time": "15:37:48",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 1,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 0.5,
+      "exitTime": "15:37:48",
+      "exitDate": "2026-12-29",
+      "pnlPct": -50,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 19.05% > 2.5%"
+      "shadowReason": "spread: 19.05% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -50,
+      "realizedR": -2,
+      "mfeR": 0,
+      "maeR": -2,
+      "holdMins": 198
     },
     {
       "id": "shadow-2026-12-29-POLICYBZR-1240-CE",
@@ -19615,25 +21608,52 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 1.86,
       "targetT1": 9.31,
       "targetT2": 11.18,
       "targetT3": 13.06,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 9.31,
+          "time": "15:37:48",
+          "pctClosed": 50
+        },
+        {
+          "level": "T2",
+          "price": 11.18,
+          "time": "15:37:48",
+          "pctClosed": 30
+        },
+        {
+          "level": "T3",
+          "price": 17.9,
+          "time": "15:37:48",
+          "pctClosed": 20
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 7.45,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 17.9,
+      "exitTime": "15:37:48",
+      "exitDate": "2026-12-29",
+      "pnlPct": 55.56,
+      "exitReason": "TARGET",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 6.45% > 2.5%"
+      "shadowReason": "spread: 6.45% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 140.27,
+      "maePct": 0,
+      "realizedR": 2.23,
+      "mfeR": 5.62,
+      "maeR": 0,
+      "holdMins": 198
     },
     {
       "id": "shadow-2026-12-29-AMBUJACEM-350-PE",
@@ -19731,7 +21751,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 17.01% > 2.5%"
+      "shadowReason": "spread: 17.01% > 2.5%",
+      "livePrice": 23.6,
+      "livePnlPct": 12.38,
+      "mfePct": 12.38,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-HAL-5450-CE",
@@ -19811,25 +21835,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 3,
       "targetT1": 13,
       "targetT2": 15,
       "targetT3": 17.52,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 4,
+          "time": "15:37:48",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 10,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 4,
+      "exitTime": "15:37:48",
+      "exitDate": "2026-12-29",
+      "pnlPct": -60,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.98% > 2.5%"
+      "shadowReason": "spread: 4.98% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -60,
+      "realizedR": -2,
+      "mfeR": 0,
+      "maeR": -2,
+      "holdMins": 198
     },
     {
       "id": "shadow-2026-12-29-BANDHANBNK-152.5-PE",
@@ -19927,7 +21966,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 36.48% > 2.5%"
+      "shadowReason": "spread: 36.48% > 2.5%",
+      "livePrice": 5.01,
+      "livePnlPct": -6.53,
+      "mfePct": 0,
+      "maePct": -6.53
     },
     {
       "id": "shadow-2026-12-29-CANBK-123-PE",
@@ -20025,7 +22068,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 15.38% > 2.5%"
+      "shadowReason": "spread: 15.38% > 2.5%",
+      "livePrice": 2.4,
+      "livePnlPct": 20,
+      "mfePct": 20,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-BHEL-440-CE",
@@ -20105,25 +22152,40 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 3.81,
       "targetT1": 19.06,
       "targetT2": 22.88,
       "targetT3": 26.68,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 11.2,
+          "time": "15:37:48",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 15.25,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 11.2,
+      "exitTime": "15:37:48",
+      "exitDate": "2026-12-29",
+      "pnlPct": -26.56,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.55% > 2.5%"
+      "shadowReason": "spread: 4.55% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -26.56,
+      "realizedR": -1.06,
+      "mfeR": 0,
+      "maeR": -1.06,
+      "holdMins": 198
     },
     {
       "id": "shadow-2026-12-29-HAL-4950-CE",
@@ -20221,7 +22283,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.2% > 2.5%"
+      "shadowReason": "spread: 3.2% > 2.5%",
+      "livePrice": 495.75,
+      "livePnlPct": -1.83,
+      "mfePct": 0,
+      "maePct": -1.83
     },
     {
       "id": "shadow-2026-12-29-BEL-415-PE",
@@ -20319,7 +22385,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 6.14% > 2.5%"
+      "shadowReason": "spread: 6.14% > 2.5%",
+      "livePrice": 16.25,
+      "livePnlPct": 10.17,
+      "mfePct": 10.17,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-AMBUJACEM-330-PE",
@@ -20399,25 +22469,40 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 0.75,
       "targetT1": 3.75,
       "targetT2": 4.5,
       "targetT3": 5.25,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 1.75,
+          "time": "15:37:48",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 3,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 1.75,
+      "exitTime": "15:37:48",
+      "exitDate": "2026-12-29",
+      "pnlPct": -41.67,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 122.58% > 2.5%"
+      "shadowReason": "spread: 122.58% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -41.67,
+      "realizedR": -1.67,
+      "mfeR": 0,
+      "maeR": -1.67,
+      "holdMins": 198
     },
     {
       "id": "shadow-2026-12-29-CANBK-128-PE",
@@ -20515,7 +22600,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 3.18% > 2.5%"
+      "shadowReason": "spread: 3.18% > 2.5%",
+      "livePrice": 7.1,
+      "livePnlPct": 4.11,
+      "mfePct": 4.11,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-DIVISLAB-11500-CE",
@@ -20613,7 +22702,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 1689,
+      "livePnlPct": -0.22,
+      "mfePct": 0,
+      "maePct": -0.22
     },
     {
       "id": "shadow-2026-12-29-CANBK-130-PE",
@@ -20711,7 +22804,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "aiBlock"
+      "shadowReason": "aiBlock",
+      "livePrice": 9.4,
+      "livePnlPct": 6.33,
+      "mfePct": 6.33,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-BHEL-450-CE",
@@ -20791,25 +22888,40 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 1,
       "riskDist": 1.56,
       "targetT1": 7.81,
       "targetT2": 9.38,
       "targetT3": 10.95,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 0.2,
+          "time": "15:37:48",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 6.25,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 0.2,
+      "exitTime": "15:37:48",
+      "exitDate": "2026-12-29",
+      "pnlPct": -96.8,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.76% > 2.5%"
+      "shadowReason": "spread: 4.76% > 2.5%",
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -96.8,
+      "realizedR": -3.88,
+      "mfeR": 0,
+      "maeR": -3.88,
+      "holdMins": 198
     },
     {
       "id": "shadow-2026-12-29-DIVISLAB-11900-CE",
@@ -20907,7 +23019,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 2.81% > 2.5%"
+      "shadowReason": "spread: 2.81% > 2.5%",
+      "livePrice": 1383.05,
+      "livePnlPct": 6.31,
+      "mfePct": 6.31,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-AMBUJACEM-355-PE",
@@ -21005,7 +23121,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 18.49% > 2.5%"
+      "shadowReason": "spread: 18.49% > 2.5%",
+      "livePrice": 30.95,
+      "livePnlPct": 19.04,
+      "mfePct": 19.04,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-BANDHANBNK-167.5-PE",
@@ -21103,7 +23223,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.13% > 2.5%"
+      "shadowReason": "spread: 4.13% > 2.5%",
+      "livePrice": 23,
+      "livePnlPct": 13.58,
+      "mfePct": 13.58,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-BANDHANBNK-170-PE",
@@ -21201,7 +23325,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 5.74% > 2.5%"
+      "shadowReason": "spread: 5.74% > 2.5%",
+      "livePrice": 25.2,
+      "livePnlPct": 9.52,
+      "mfePct": 9.52,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-BEL-430-PE",
@@ -21299,7 +23427,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "oi_wall: spot 401 within 0.5% over Put wall 400"
+      "shadowReason": "oi_wall: spot 401 within 0.5% over Put wall 400",
+      "livePrice": 31.35,
+      "livePnlPct": 4.67,
+      "mfePct": 4.67,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-POLICYBZR-1160-CE",
@@ -21397,7 +23529,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 5.35% > 2.5%"
+      "shadowReason": "spread: 5.35% > 2.5%",
+      "livePrice": 90,
+      "livePnlPct": 7.14,
+      "mfePct": 7.14,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-DIVISLAB-11600-CE",
@@ -21495,7 +23631,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 2.75% > 2.5%"
+      "shadowReason": "spread: 2.75% > 2.5%",
+      "livePrice": 1590,
+      "livePnlPct": -4.22,
+      "mfePct": 0,
+      "maePct": -4.22
     },
     {
       "id": "shadow-2026-12-29-AMBUJACEM-375-PE",
@@ -21593,7 +23733,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 5.2% > 2.5%"
+      "shadowReason": "spread: 5.2% > 2.5%",
+      "livePrice": 45.9,
+      "livePnlPct": -2.34,
+      "mfePct": 0,
+      "maePct": -2.34
     },
     {
       "id": "shadow-2026-12-29-BEL-450-PE",
@@ -21691,7 +23835,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "oi_wall: spot 401 within 0.5% over Put wall 400"
+      "shadowReason": "oi_wall: spot 401 within 0.5% over Put wall 400",
+      "livePrice": 52.1,
+      "livePnlPct": 4.51,
+      "mfePct": 4.51,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-POLICYBZR-1140-CE",
@@ -21789,7 +23937,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 5.27% > 2.5%"
+      "shadowReason": "spread: 5.27% > 2.5%",
+      "livePrice": 96.1,
+      "livePnlPct": -11.43,
+      "mfePct": 0,
+      "maePct": -11.43
     },
     {
       "id": "shadow-2026-12-29-AMBUJACEM-365-PE",
@@ -21887,7 +24039,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 8.93% > 2.5%"
+      "shadowReason": "spread: 8.93% > 2.5%",
+      "livePrice": 37.3,
+      "livePnlPct": 3.61,
+      "mfePct": 3.61,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-BHEL-430-CE",
@@ -21985,7 +24141,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 6.94% > 2.5%"
+      "shadowReason": "spread: 6.94% > 2.5%",
+      "livePrice": 21,
+      "livePnlPct": -17.65,
+      "mfePct": 0,
+      "maePct": -17.65
     },
     {
       "id": "shadow-2026-12-29-AMBUJACEM-370-PE",
@@ -22083,7 +24243,11 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 6.76% > 2.5%"
+      "shadowReason": "spread: 6.76% > 2.5%",
+      "livePrice": 43.5,
+      "livePnlPct": 2.35,
+      "mfePct": 2.35,
+      "maePct": 0
     },
     {
       "id": "shadow-2026-12-29-BSE-3650-CE",
@@ -22181,9 +24345,13 @@
       "exitReason": null,
       "note": "",
       "shadow": true,
-      "shadowReason": "spread: 4.75% > 2.5%"
+      "shadowReason": "spread: 4.75% > 2.5%",
+      "livePrice": 561.2,
+      "livePnlPct": -0.36,
+      "mfePct": 0,
+      "maePct": -0.36
     }
   ],
   "date": "2026-12-29",
-  "lastUpdated": "2026-12-29T08:04:45.702Z"
+  "lastUpdated": "2026-12-29T10:09:04.354Z"
 }
