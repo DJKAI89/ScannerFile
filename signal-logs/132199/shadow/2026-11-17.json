@@ -7134,25 +7134,41 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "atr": 5.99,
       "targetT1": 159.73,
       "targetT2": 180.24,
       "targetT3": 184.74,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 137.25,
+          "time": "09:20:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 146.24,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 137.25,
+      "exitTime": "09:20:00",
+      "exitDate": "2026-11-18",
+      "pnlPct": -6.15,
+      "exitReason": "SL",
       "note": "",
       "shadow": true,
-      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade"
+      "shadowReason": "mtf_avoid: Daily trend and another higher timeframe are against this trade",
+      "replayedTo": 1794973500000,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 0,
+      "maePct": -6.15,
+      "realizedR": -1,
+      "mfeR": 0,
+      "maeR": -1,
+      "holdMins": 1115
     },
     {
       "id": "shadow-2026-11-17-PNB-148-CE",
@@ -8256,5 +8272,5 @@
     }
   ],
   "date": "2026-11-17",
-  "lastUpdated": "2026-12-09T03:47:05.295Z"
+  "lastUpdated": "2026-12-29T18:58:05.310Z"
 }
