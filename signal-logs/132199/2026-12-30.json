@@ -95,11 +95,11 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 7.35,
-      "livePnlPct": 8.89,
-      "mfePct": 8.89,
+      "livePrice": 7.95,
+      "livePnlPct": 17.78,
+      "mfePct": 22.22,
       "maePct": -0.74,
-      "replayedTo": 1798612200000
+      "replayedTo": 1798624200000
     },
     {
       "id": "2026-12-30-1133-INFY-1060-PE",
@@ -196,11 +196,11 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 22.4,
-      "livePnlPct": 0.67,
-      "mfePct": 0.67,
+      "livePrice": 24.25,
+      "livePnlPct": 8.99,
+      "mfePct": 11.69,
       "maePct": -2.92,
-      "replayedTo": 1798612200000
+      "replayedTo": 1798624200000
     },
     {
       "id": "2026-12-30-1133-ICICIBANK-2080-PE",
@@ -280,28 +280,45 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 5.67,
       "targetT1": 24.57,
       "targetT2": 30.24,
       "targetT3": 35.91,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 18.9,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 24.57,
+          "time": "13:05:00",
+          "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 24.57,
+          "time": "13:45:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 0,
+      "beActive": true,
+      "trailSL": 24.898,
+      "maxFavPrice": 28.3,
+      "exitPrice": 24.57,
+      "exitTime": "13:45:00",
+      "exitDate": "2026-12-30",
+      "pnlPct": 30,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 18.55,
-      "livePnlPct": -1.85,
-      "mfePct": 0,
+      "livePrice": null,
+      "livePnlPct": null,
+      "mfePct": 49.74,
       "maePct": -7.41,
-      "replayedTo": 1798612200000
+      "replayedTo": 1798618200000,
+      "realizedR": 1,
+      "mfeR": 1.66,
+      "maeR": -0.25,
+      "holdMins": 132
     },
     {
       "id": "2026-12-30-1133-ITC-300-PE",
@@ -387,32 +404,38 @@
       "targetT1": 8.44,
       "targetT2": 10.13,
       "targetT3": 11.82,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 6.75,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 8.44,
+          "time": "12:55:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 50,
+      "beActive": true,
+      "trailSL": 8.036000000000001,
+      "maxFavPrice": 9.05,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 6.75,
-      "livePnlPct": 0,
-      "mfePct": 0,
+      "livePrice": 8.44,
+      "livePnlPct": 25.04,
+      "mfePct": 34.07,
       "maePct": -3.7,
-      "replayedTo": 1798612200000
+      "replayedTo": 1798624200000
     }
   ],
-  "lastUpdated": "2026-12-30T06:39:58.007Z",
-  "upstoxId": "132199",
+  "lastUpdated": "2026-12-30T09:59:45.001Z",
   "date": "2026-12-30",
   "stats": {
     "total": 4,
-    "hits": 0,
+    "hits": 1,
     "sls": 0,
-    "open": 4,
-    "winRate": null
+    "open": 3,
+    "winRate": 100
   }
 }
