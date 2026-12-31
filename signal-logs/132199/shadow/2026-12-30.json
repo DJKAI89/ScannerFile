@@ -1289,8 +1289,8 @@
       "shadow": true,
       "shadowReason": "maxCapital",
       "replayedTo": 1798625400000,
-      "livePrice": 64.4,
-      "livePnlPct": 0.23,
+      "livePrice": 64.25,
+      "livePnlPct": 0,
       "mfePct": 6.3,
       "maePct": -7
     },
@@ -4334,8 +4334,8 @@
       "shadow": true,
       "shadowReason": "maxCapital",
       "replayedTo": 1798625400000,
-      "livePrice": 160.45,
-      "livePnlPct": 17.12,
+      "livePrice": 158.1,
+      "livePnlPct": 15.4,
       "mfePct": 17.52,
       "maePct": -15.29
     },
@@ -4741,8 +4741,8 @@
       "shadow": true,
       "shadowReason": "aiBlock",
       "replayedTo": 1798625400000,
-      "livePrice": 77.05,
-      "livePnlPct": -14.44,
+      "livePrice": 76.6,
+      "livePnlPct": -14.94,
       "mfePct": 4.05,
       "maePct": -16.94
     },
@@ -4947,8 +4947,8 @@
       "shadow": true,
       "shadowReason": "aiBlock",
       "replayedTo": 1798625400000,
-      "livePrice": 51.7,
-      "livePnlPct": -14.33,
+      "livePrice": 50.6,
+      "livePnlPct": -16.16,
       "mfePct": 1.74,
       "maePct": -18.72
     },
@@ -5144,7 +5144,7 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 6.01,
       "targetT1": 26.06,
@@ -5156,25 +5156,35 @@
           "price": 26.06,
           "time": "10:35:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 22.454,
+          "time": "11:40:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 22.454,
       "maxFavPrice": 26.06,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 22.45,
+      "exitTime": "11:40:00",
+      "exitDate": "2026-12-30",
+      "pnlPct": 20.98,
+      "exitReason": "TRAIL_STOP",
       "note": "",
       "shadow": true,
       "shadowReason": "aiBlock",
       "replayedTo": 1798625400000,
-      "livePrice": 26.06,
-      "livePnlPct": 29.98,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 29.98,
-      "maePct": -6.48
+      "maePct": -6.48,
+      "realizedR": 0.7,
+      "mfeR": 1,
+      "maeR": -0.22,
+      "holdMins": 7
     },
     {
       "id": "shadow-2026-12-30-SBIN-1090-PE",
@@ -5994,8 +6004,8 @@
       "shadow": true,
       "shadowReason": "aiBlock",
       "replayedTo": 1798625400000,
-      "livePrice": 259.6,
-      "livePnlPct": 16,
+      "livePrice": 255.95,
+      "livePnlPct": 14.37,
       "mfePct": 18.86,
       "maePct": -12.35
     },
@@ -6585,5 +6595,5 @@
     }
   ],
   "date": "2026-12-30",
-  "lastUpdated": "2026-12-31T06:02:49.435Z"
+  "lastUpdated": "2026-12-31T06:04:34.295Z"
 }
