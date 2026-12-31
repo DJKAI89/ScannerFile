@@ -4131,41 +4131,26 @@
     "SBIN": {
       "symbol": "SBIN",
       "name": "State Bank of India",
-      "generated_at": "2026-12-31T11:38:44+05:30",
+      "generated_at": "2026-12-31T23:36:23+05:30",
       "data_source": "Upstox daily candles",
-      "last_close": 1071.7,
-      "last_date": "2026-12-30",
+      "last_close": 1083.0,
+      "last_date": "2026-12-31",
       "best_algo": "gru",
       "algos": {
         "lstm": {
           "name": "LSTM",
-          "rmse": 0.021807,
+          "rmse": 0.021174,
           "forecast": [
             {
-              "date": "2026-12-31",
-              "high": 1075.71,
-              "low": 1053.09,
-              "close": 1063.6,
-              "prev_close": 1071.7,
-              "signal": {
-                "label": "HOLD",
-                "confidence": 38.4,
-                "confidence_orig": 38.4,
-                "confidence_delta": "+0.0",
-                "regime_adjusted": false,
-                "regime_direction": "—"
-              }
-            },
-            {
               "date": "2027-01-01",
-              "high": 1091.04,
-              "low": 1068.04,
-              "close": 1078.61,
-              "prev_close": 1063.6,
+              "high": 1091.44,
+              "low": 1065.47,
+              "close": 1077.05,
+              "prev_close": 1083.0,
               "signal": {
                 "label": "HOLD",
-                "confidence": 38.3,
-                "confidence_orig": 38.3,
+                "confidence": 37.4,
+                "confidence_orig": 37.4,
                 "confidence_delta": "+0.0",
                 "regime_adjusted": false,
                 "regime_direction": "—"
@@ -4173,14 +4158,14 @@
             },
             {
               "date": "2027-01-04",
-              "high": 1090.37,
-              "low": 1067.5,
-              "close": 1078.04,
-              "prev_close": 1078.61,
+              "high": 1088.62,
+              "low": 1062.81,
+              "close": 1074.31,
+              "prev_close": 1077.05,
               "signal": {
                 "label": "HOLD",
-                "confidence": 38.3,
-                "confidence_orig": 38.3,
+                "confidence": 37.4,
+                "confidence_orig": 37.4,
                 "confidence_delta": "+0.0",
                 "regime_adjusted": false,
                 "regime_direction": "—"
@@ -4188,14 +4173,14 @@
             },
             {
               "date": "2027-01-05",
-              "high": 1074.22,
-              "low": 1052.46,
-              "close": 1062.63,
-              "prev_close": 1078.04,
+              "high": 1073.34,
+              "low": 1048.46,
+              "close": 1059.59,
+              "prev_close": 1074.31,
               "signal": {
                 "label": "HOLD",
-                "confidence": 38.2,
-                "confidence_orig": 38.2,
+                "confidence": 37.4,
+                "confidence_orig": 37.4,
                 "confidence_delta": "+0.0",
                 "regime_adjusted": false,
                 "regime_direction": "—"
@@ -4203,52 +4188,52 @@
             },
             {
               "date": "2027-01-06",
-              "high": 1078.05,
-              "low": 1056.14,
-              "close": 1066.34,
-              "prev_close": 1062.63,
+              "high": 1076.88,
+              "low": 1052.01,
+              "close": 1063.14,
+              "prev_close": 1059.59,
               "signal": {
                 "label": "HOLD",
-                "confidence": 38.1,
-                "confidence_orig": 38.1,
+                "confidence": 37.3,
+                "confidence_orig": 37.3,
+                "confidence_delta": "+0.0",
+                "regime_adjusted": false,
+                "regime_direction": "—"
+              }
+            },
+            {
+              "date": "2027-01-07",
+              "high": 1065.83,
+              "low": 1041.42,
+              "close": 1052.37,
+              "prev_close": 1063.14,
+              "signal": {
+                "label": "HOLD",
+                "confidence": 37.3,
+                "confidence_orig": 37.3,
                 "confidence_delta": "+0.0",
                 "regime_adjusted": false,
                 "regime_direction": "—"
               }
             }
           ],
-          "exp_change_pct": -0.5,
+          "exp_change_pct": -2.83,
           "cache_status": "miss"
         },
         "bilstm": {
           "name": "BiLSTM",
-          "rmse": 0.0139,
+          "rmse": 0.016622,
           "forecast": [
             {
-              "date": "2026-12-31",
-              "high": 1108.31,
-              "low": 1085.09,
-              "close": 1096.01,
-              "prev_close": 1071.7,
-              "signal": {
-                "label": "HOLD",
-                "confidence": 38.3,
-                "confidence_orig": 38.3,
-                "confidence_delta": "+0.0",
-                "regime_adjusted": false,
-                "regime_direction": "—"
-              }
-            },
-            {
               "date": "2027-01-01",
-              "high": 1108.65,
-              "low": 1085.43,
-              "close": 1096.32,
-              "prev_close": 1096.01,
+              "high": 1080.67,
+              "low": 1058.3,
+              "close": 1067.81,
+              "prev_close": 1083.0,
               "signal": {
                 "label": "HOLD",
-                "confidence": 38.3,
-                "confidence_orig": 38.3,
+                "confidence": 39.5,
+                "confidence_orig": 39.5,
                 "confidence_delta": "+0.0",
                 "regime_adjusted": false,
                 "regime_direction": "—"
@@ -4256,14 +4241,14 @@
             },
             {
               "date": "2027-01-04",
-              "high": 1102.72,
-              "low": 1079.66,
-              "close": 1090.63,
-              "prev_close": 1096.32,
+              "high": 1074.82,
+              "low": 1051.89,
+              "close": 1062.01,
+              "prev_close": 1067.81,
               "signal": {
                 "label": "HOLD",
-                "confidence": 38.3,
-                "confidence_orig": 38.3,
+                "confidence": 39.5,
+                "confidence_orig": 39.5,
                 "confidence_delta": "+0.0",
                 "regime_adjusted": false,
                 "regime_direction": "—"
@@ -4271,14 +4256,14 @@
             },
             {
               "date": "2027-01-05",
-              "high": 1093.64,
-              "low": 1070.8,
-              "close": 1081.95,
-              "prev_close": 1090.63,
+              "high": 1068.06,
+              "low": 1044.65,
+              "close": 1055.42,
+              "prev_close": 1062.01,
               "signal": {
                 "label": "HOLD",
-                "confidence": 38.3,
-                "confidence_orig": 38.3,
+                "confidence": 39.5,
+                "confidence_orig": 39.5,
                 "confidence_delta": "+0.0",
                 "regime_adjusted": false,
                 "regime_direction": "—"
@@ -4286,208 +4271,224 @@
             },
             {
               "date": "2027-01-06",
-              "high": 1093.51,
-              "low": 1070.57,
-              "close": 1081.78,
-              "prev_close": 1081.95,
+              "high": 1065.61,
+              "low": 1041.84,
+              "close": 1052.94,
+              "prev_close": 1055.42,
               "signal": {
                 "label": "HOLD",
-                "confidence": 38.2,
-                "confidence_orig": 38.2,
+                "confidence": 39.5,
+                "confidence_orig": 39.5,
+                "confidence_delta": "+0.0",
+                "regime_adjusted": false,
+                "regime_direction": "—"
+              }
+            },
+            {
+              "date": "2027-01-07",
+              "high": 1061.22,
+              "low": 1037.33,
+              "close": 1048.7,
+              "prev_close": 1052.94,
+              "signal": {
+                "label": "HOLD",
+                "confidence": 39.5,
+                "confidence_orig": 39.5,
                 "confidence_delta": "+0.0",
                 "regime_adjusted": false,
                 "regime_direction": "—"
               }
             }
           ],
-          "exp_change_pct": 0.94,
+          "exp_change_pct": -3.17,
           "cache_status": "miss"
         },
         "gru": {
           "name": "GRU",
-          "rmse": 0.013495,
+          "rmse": 0.014262,
           "forecast": [
             {
-              "date": "2026-12-31",
-              "high": 1084.35,
-              "low": 1064.56,
-              "close": 1074.57,
-              "prev_close": 1071.7,
+              "date": "2027-01-01",
+              "high": 1087.6,
+              "low": 1068.7,
+              "close": 1077.82,
+              "prev_close": 1083.0,
               "signal": {
                 "label": "HOLD",
-                "confidence": 34.1,
-                "confidence_orig": 34.1,
+                "confidence": 37.6,
+                "confidence_orig": 37.6,
                 "confidence_delta": "+0.0",
                 "regime_adjusted": false,
                 "regime_direction": "—"
               }
             },
             {
-              "date": "2027-01-01",
-              "high": 1073.32,
-              "low": 1053.64,
-              "close": 1063.74,
-              "prev_close": 1074.57,
-              "signal": {
-                "label": "BUY",
-                "confidence": 42.2,
-                "confidence_orig": 34.2,
-                "confidence_delta": "+8.0",
-                "regime_adjusted": true,
-                "regime_direction": "↑ boosted"
-              }
-            },
-            {
               "date": "2027-01-04",
-              "high": 1068.6,
-              "low": 1048.88,
-              "close": 1058.93,
-              "prev_close": 1063.74,
+              "high": 1083.11,
+              "low": 1064.34,
+              "close": 1073.4,
+              "prev_close": 1077.82,
               "signal": {
-                "label": "BUY",
-                "confidence": 42.5,
-                "confidence_orig": 34.5,
-                "confidence_delta": "+8.0",
-                "regime_adjusted": true,
-                "regime_direction": "↑ boosted"
+                "label": "HOLD",
+                "confidence": 37.4,
+                "confidence_orig": 37.4,
+                "confidence_delta": "+0.0",
+                "regime_adjusted": false,
+                "regime_direction": "—"
               }
             },
             {
               "date": "2027-01-05",
-              "high": 1065.69,
-              "low": 1045.92,
-              "close": 1055.9,
-              "prev_close": 1058.93,
+              "high": 1078.2,
+              "low": 1059.5,
+              "close": 1068.65,
+              "prev_close": 1073.4,
               "signal": {
-                "label": "BUY",
-                "confidence": 42.7,
-                "confidence_orig": 34.7,
-                "confidence_delta": "+8.0",
-                "regime_adjusted": true,
-                "regime_direction": "↑ boosted"
+                "label": "HOLD",
+                "confidence": 37.3,
+                "confidence_orig": 37.3,
+                "confidence_delta": "+0.0",
+                "regime_adjusted": false,
+                "regime_direction": "—"
               }
             },
             {
               "date": "2027-01-06",
-              "high": 1063.51,
-              "low": 1043.77,
-              "close": 1053.7,
-              "prev_close": 1055.9,
+              "high": 1075.23,
+              "low": 1056.54,
+              "close": 1065.73,
+              "prev_close": 1068.65,
               "signal": {
-                "label": "BUY",
-                "confidence": 42.8,
-                "confidence_orig": 34.8,
-                "confidence_delta": "+8.0",
-                "regime_adjusted": true,
-                "regime_direction": "↑ boosted"
+                "label": "HOLD",
+                "confidence": 37.3,
+                "confidence_orig": 37.3,
+                "confidence_delta": "+0.0",
+                "regime_adjusted": false,
+                "regime_direction": "—"
+              }
+            },
+            {
+              "date": "2027-01-07",
+              "high": 1071.0,
+              "low": 1052.32,
+              "close": 1061.57,
+              "prev_close": 1065.73,
+              "signal": {
+                "label": "HOLD",
+                "confidence": 37.3,
+                "confidence_orig": 37.3,
+                "confidence_delta": "+0.0",
+                "regime_adjusted": false,
+                "regime_direction": "—"
               }
             }
           ],
-          "exp_change_pct": -1.68,
+          "exp_change_pct": -1.98,
           "cache_status": "miss"
         },
         "cnn_lstm": {
           "name": "CNN-LSTM",
-          "rmse": 0.017425,
+          "rmse": 0.017477,
           "forecast": [
             {
-              "date": "2026-12-31",
-              "high": 1119.17,
-              "low": 1094.79,
-              "close": 1106.34,
-              "prev_close": 1071.7,
-              "signal": {
-                "label": "HOLD",
-                "confidence": 35.8,
-                "confidence_orig": 35.8,
-                "confidence_delta": "+0.0",
-                "regime_adjusted": false,
-                "regime_direction": "—"
-              }
-            },
-            {
               "date": "2027-01-01",
-              "high": 1102.97,
-              "low": 1078.45,
-              "close": 1090.45,
-              "prev_close": 1106.34,
+              "high": 1124.24,
+              "low": 1097.25,
+              "close": 1109.14,
+              "prev_close": 1083.0,
               "signal": {
-                "label": "HOLD",
-                "confidence": 35.8,
-                "confidence_orig": 35.8,
-                "confidence_delta": "+0.0",
-                "regime_adjusted": false,
-                "regime_direction": "—"
+                "label": "BUY",
+                "confidence": 42.6,
+                "confidence_orig": 34.6,
+                "confidence_delta": "+8.0",
+                "regime_adjusted": true,
+                "regime_direction": "↑ boosted"
               }
             },
             {
               "date": "2027-01-04",
-              "high": 1095.99,
-              "low": 1071.73,
-              "close": 1083.57,
-              "prev_close": 1090.45,
+              "high": 1115.02,
+              "low": 1088.78,
+              "close": 1099.89,
+              "prev_close": 1109.14,
               "signal": {
-                "label": "HOLD",
-                "confidence": 35.8,
-                "confidence_orig": 35.8,
-                "confidence_delta": "+0.0",
-                "regime_adjusted": false,
-                "regime_direction": "—"
+                "label": "BUY",
+                "confidence": 42.6,
+                "confidence_orig": 34.6,
+                "confidence_delta": "+8.0",
+                "regime_adjusted": true,
+                "regime_direction": "↑ boosted"
               }
             },
             {
               "date": "2027-01-05",
-              "high": 1106.14,
-              "low": 1080.42,
-              "close": 1092.72,
-              "prev_close": 1083.57,
+              "high": 1115.58,
+              "low": 1088.46,
+              "close": 1100.13,
+              "prev_close": 1099.89,
               "signal": {
-                "label": "HOLD",
-                "confidence": 35.8,
-                "confidence_orig": 35.8,
-                "confidence_delta": "+0.0",
-                "regime_adjusted": false,
-                "regime_direction": "—"
+                "label": "BUY",
+                "confidence": 42.6,
+                "confidence_orig": 34.6,
+                "confidence_delta": "+8.0",
+                "regime_adjusted": true,
+                "regime_direction": "↑ boosted"
               }
             },
             {
               "date": "2027-01-06",
-              "high": 1110.47,
-              "low": 1084.93,
-              "close": 1097.12,
-              "prev_close": 1092.72,
+              "high": 1109.2,
+              "low": 1082.54,
+              "close": 1094.07,
+              "prev_close": 1100.13,
               "signal": {
-                "label": "HOLD",
-                "confidence": 35.8,
-                "confidence_orig": 35.8,
-                "confidence_delta": "+0.0",
-                "regime_adjusted": false,
-                "regime_direction": "—"
+                "label": "BUY",
+                "confidence": 42.6,
+                "confidence_orig": 34.6,
+                "confidence_delta": "+8.0",
+                "regime_adjusted": true,
+                "regime_direction": "↑ boosted"
+              }
+            },
+            {
+              "date": "2027-01-07",
+              "high": 1100.18,
+              "low": 1073.58,
+              "close": 1085.19,
+              "prev_close": 1094.07,
+              "signal": {
+                "label": "BUY",
+                "confidence": 42.6,
+                "confidence_orig": 34.6,
+                "confidence_delta": "+8.0",
+                "regime_adjusted": true,
+                "regime_direction": "↑ boosted"
               }
             }
           ],
-          "exp_change_pct": 2.37,
+          "exp_change_pct": 0.2,
           "cache_status": "miss"
         }
       },
       "errors": {},
       "consensus": {
-        "up": 2,
-        "down": 2,
+        "up": 1,
+        "down": 3,
         "total": 4,
-        "label": "MIXED",
+        "label": "DOWN",
         "signal_votes": {
-          "HOLD": 4
+          "HOLD": 3,
+          "BUY": 1
         }
       },
       "regime": {
         "regime": "BULL",
         "recommended_model": "CNN-LSTM",
         "sufficient_data": true,
-        "rows": 2226,
-        "sma_fast": 1071.109,
-        "sma_slow": 1035.4002500000001,
-        "description": "Market is BULL | SMA50=1071.11, SMA200=1035.40 | Close=1071.70 | Recommended model: CNN-LSTM"
+        "rows": 2227,
+        "sma_fast": 1073.295,
+        "sma_slow": 1035.25425,
+        "description": "Market is BULL | SMA50=1073.30, SMA200=1035.25 | Close=1083.00 | Recommended model: CNN-LSTM"
       },
       "patterns": [
         {
@@ -4511,14 +4512,6 @@
       ],
       "insight": "⚠️ Bearish pattern inside BULL trend — possible short-term pullback. Trend is still up.",
       "historical": [
-        {
-          "date": "2026-07-09",
-          "high": 1031.7,
-          "low": 1019.3,
-          "close": 1022.1,
-          "open": 1019.8,
-          "volume": 7661699.0
-        },
         {
           "date": "2026-07-10",
           "high": 1047.8,
@@ -5470,15 +5463,23 @@
           "close": 1071.7,
           "open": 1088.4,
           "volume": 6920159.0
+        },
+        {
+          "date": "2026-12-31",
+          "high": 1083.0,
+          "low": 1068.5,
+          "close": 1083.0,
+          "open": 1074.0,
+          "volume": 5711368.0
         }
       ],
       "track": {
         "n": 0,
-        "pending": 1
+        "pending": 2
       }
     }
   },
-  "lastUpdated": "2026-12-31T23:33:52+05:30",
+  "lastUpdated": "2026-12-31T23:36:25+05:30",
   "upstoxId": "132199",
   "date": "2026-12-31"
 }
