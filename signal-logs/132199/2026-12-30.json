@@ -207,8 +207,8 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 25,
-      "livePnlPct": 12.36,
+      "livePrice": 24.7,
+      "livePnlPct": 11.01,
       "mfePct": 12.36,
       "maePct": -2.92,
       "replayedTo": 1798625400000
@@ -409,7 +409,7 @@
         "fiiAgainst": false
       },
       "regime": "NEUTRAL",
-      "status": "OPEN",
+      "status": "TARGET_HIT",
       "holdDays": 2,
       "riskDist": 1.69,
       "targetT1": 8.44,
@@ -421,33 +421,42 @@
           "price": 8.44,
           "time": "12:55:00",
           "pctClosed": 50
+        },
+        {
+          "level": "TRAIL_STOP",
+          "price": 8.136000000000001,
+          "time": "11:40:00",
+          "pctClosed": 50
         }
       ],
-      "remainingPct": 50,
+      "remainingPct": 0,
       "beActive": true,
       "trailSL": 8.136000000000001,
       "maxFavPrice": 9.15,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 8.14,
+      "exitTime": "11:40:00",
+      "exitDate": "2026-12-30",
+      "pnlPct": 22.79,
+      "exitReason": "TRAIL_STOP",
       "note": "",
-      "livePrice": 9.15,
-      "livePnlPct": 35.56,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 35.56,
       "maePct": -3.7,
-      "replayedTo": 1798625400000
+      "replayedTo": 1798625400000,
+      "realizedR": 0.91,
+      "mfeR": 1.42,
+      "maeR": -0.15,
+      "holdMins": 7
     }
   ],
-  "lastUpdated": "2026-12-31T03:11:42.311Z",
-  "upstoxId": "132199",
+  "lastUpdated": "2026-12-31T03:11:51.857Z",
   "date": "2026-12-30",
   "stats": {
     "total": 4,
-    "hits": 1,
+    "hits": 2,
     "sls": 1,
-    "open": 2,
-    "winRate": 50
+    "open": 1,
+    "winRate": 67
   }
 }
