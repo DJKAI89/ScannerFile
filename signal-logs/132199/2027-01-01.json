@@ -95,11 +95,11 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 6.84,
-      "livePnlPct": -0.29,
+      "livePrice": 7.24,
+      "livePnlPct": 5.54,
       "mfePct": 11.08,
       "maePct": -3.94,
-      "replayedTo": 1798789200000
+      "replayedTo": 1798798200000
     },
     {
       "id": "2027-01-01-0920-HINDALCO-900-PE",
@@ -196,11 +196,11 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 15.25,
-      "livePnlPct": -8.41,
+      "livePrice": 17.4,
+      "livePnlPct": 4.5,
       "mfePct": 6.01,
       "maePct": -9.01,
-      "replayedTo": 1798789200000
+      "replayedTo": 1798798200000
     },
     {
       "id": "2027-01-01-1045-WAAREEENER-1840-PE",
@@ -516,28 +516,39 @@
         "fiiAgainst": false
       },
       "regime": "TRENDING",
-      "status": "OPEN",
+      "status": "SL_HIT",
       "holdDays": 3,
       "riskDist": 15.55,
       "targetT1": 67.4,
       "targetT2": 82.95,
       "targetT3": 98.5,
-      "partials": [],
-      "remainingPct": 100,
+      "partials": [
+        {
+          "level": "SL",
+          "price": 36.3,
+          "time": "14:00:00",
+          "pctClosed": 100
+        }
+      ],
+      "remainingPct": 0,
       "beActive": false,
       "trailSL": null,
       "maxFavPrice": 51.85,
-      "exitPrice": null,
-      "exitTime": null,
-      "exitDate": null,
-      "pnlPct": null,
-      "exitReason": null,
+      "exitPrice": 36.3,
+      "exitTime": "14:00:00",
+      "exitDate": "2027-01-01",
+      "pnlPct": -29.99,
+      "exitReason": "SL",
       "note": "",
-      "livePrice": 45.2,
-      "livePnlPct": -12.83,
+      "livePrice": null,
+      "livePnlPct": null,
       "mfePct": 2.22,
-      "maePct": -18.03,
-      "replayedTo": 1798789200000
+      "maePct": -29.99,
+      "replayedTo": 1798791900000,
+      "realizedR": -1,
+      "mfeR": 0.07,
+      "maeR": -1,
+      "holdMins": 195
     },
     {
       "id": "2027-01-01-1202-EICHERMOT-9100-CE",
@@ -634,11 +645,11 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 129.25,
-      "livePnlPct": 4.49,
-      "mfePct": 4.77,
-      "maePct": -13.54,
-      "replayedTo": 1798789200000
+      "livePrice": 113,
+      "livePnlPct": -8.65,
+      "mfePct": 5.01,
+      "maePct": -17.18,
+      "replayedTo": 1798798200000
     },
     {
       "id": "2027-01-01-1256-HYUNDAI-1840-PE",
@@ -735,11 +746,11 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "replayedTo": 1798789200000,
-      "livePrice": 52.05,
-      "livePnlPct": -2.44,
-      "mfePct": 1.97,
-      "maePct": -2.44
+      "replayedTo": 1798798200000,
+      "livePrice": 59,
+      "livePnlPct": 10.59,
+      "mfePct": 12.65,
+      "maePct": -6.94
     },
     {
       "id": "2027-01-01-1256-BAJAJ-AUTO-11200-CE",
@@ -836,21 +847,21 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "replayedTo": 1798789200000,
-      "livePrice": 187.5,
-      "livePnlPct": -0.79,
+      "replayedTo": 1798798200000,
+      "livePrice": 150.1,
+      "livePnlPct": -20.58,
       "mfePct": 0,
-      "maePct": -1.69
+      "maePct": -22.25
     }
   ],
-  "lastUpdated": "2027-01-01T07:49:35.622Z",
+  "lastUpdated": "2027-01-01T11:55:46.737Z",
   "upstoxId": "132199",
   "date": "2027-01-01",
   "stats": {
     "total": 8,
     "hits": 2,
-    "sls": 0,
-    "open": 6,
-    "winRate": 100
+    "sls": 1,
+    "open": 5,
+    "winRate": 67
   }
 }
