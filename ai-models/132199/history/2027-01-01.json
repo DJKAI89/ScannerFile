@@ -3,7 +3,7 @@
   "snapshot": {
     "version": "ai-ensemble-v2",
     "modelName": "AI Ensemble Brain",
-    "computedAt": "2026-12-31T18:58:07.733Z",
+    "computedAt": "2027-01-01T19:01:36.794Z",
     "stock": {
       "trainedOn": 290,
       "accuracy": 0.686,
@@ -66,66 +66,77 @@
       "degraded": false
     },
     "option": {
-      "trainedOn": 1727,
-      "accuracy": 0.644,
-      "edge": 0.0288,
-      "walkForward": 0.529,
+      "trainedOn": 1752,
+      "accuracy": 0.636,
+      "edge": 0.0273,
+      "walkForward": 0.5,
       "topFeatures": [
         {
           "feature": "baseConf",
           "gain": 0,
-          "splits": 44,
+          "splits": 37,
           "importance": 0
         },
         {
           "feature": "score",
           "gain": 0,
-          "splits": 1,
+          "splits": 6,
           "importance": 0
         },
         {
           "feature": "composite",
           "gain": 0,
-          "splits": 1,
+          "splits": 14,
+          "importance": 0
+        },
+        {
+          "feature": "bullish",
+          "gain": 0,
+          "splits": 15,
           "importance": 0
         },
         {
           "feature": "volSpike",
           "gain": 0,
-          "splits": 12,
+          "splits": 3,
+          "importance": 0
+        },
+        {
+          "feature": "oiBuildUp",
+          "gain": 0,
+          "splits": 1,
           "importance": 0
         },
         {
           "feature": "deltaAbs",
           "gain": 0,
-          "splits": 13,
+          "splits": 10,
           "importance": 0
         },
         {
           "feature": "iv",
           "gain": 0,
-          "splits": 39,
-          "importance": 0
-        },
-        {
-          "feature": "thetaAbs",
-          "gain": 0,
-          "splits": 41,
-          "importance": 0
-        },
-        {
-          "feature": "capitalLoad",
-          "gain": 0,
-          "splits": 19,
+          "splits": 20,
           "importance": 0
         }
       ],
-      "servingLabel": "stock_pe",
-      "oofEdge": -0.0576,
-      "holdoutEdge": -0.009,
+      "servingLabel": "stock_ce",
+      "oofEdge": -0.0763,
+      "holdoutEdge": -0.0158,
       "calibration": "walk-forward",
       "degraded": false
     }
   },
-  "upstoxId": "132199"
+  "promotion": {
+    "stock": {
+      "promote": false,
+      "reason": "no new closed signals since the live model"
+    },
+    "option": {
+      "promote": true,
+      "reason": "out-of-fold edge 0.0103 (live 0.0353)"
+    }
+  },
+  "trainedOffline": true,
+  "userId": "132199"
 }
