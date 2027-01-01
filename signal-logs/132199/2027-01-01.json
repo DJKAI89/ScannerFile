@@ -95,11 +95,11 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 6.78,
-      "livePnlPct": -1.17,
+      "livePrice": 6.87,
+      "livePnlPct": 0.15,
       "mfePct": 11.08,
-      "maePct": -1.17,
-      "replayedTo": 1798781100000
+      "maePct": -3.94,
+      "replayedTo": 1798783800000
     },
     {
       "id": "2027-01-01-0920-HINDALCO-900-PE",
@@ -196,11 +196,11 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 15.75,
-      "livePnlPct": -5.41,
+      "livePrice": 15.55,
+      "livePnlPct": -6.61,
       "mfePct": 6.01,
-      "maePct": -6.61,
-      "replayedTo": 1798781100000
+      "maePct": -9.01,
+      "replayedTo": 1798783800000
     },
     {
       "id": "2027-01-01-1045-WAAREEENER-1840-PE",
@@ -286,22 +286,29 @@
       "targetT1": 48.36,
       "targetT2": 59.52,
       "targetT3": 70.68,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 37.2,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 48.36,
+          "time": "11:10:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 50,
+      "beActive": true,
+      "trailSL": 41.664,
+      "maxFavPrice": 48.36,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 43.75,
-      "livePnlPct": 17.61,
-      "mfePct": 17.61,
+      "livePrice": 47.3,
+      "livePnlPct": 27.15,
+      "mfePct": 30,
       "maePct": -1.34,
-      "replayedTo": 1798781100000
+      "replayedTo": 1798783800000
     },
     {
       "id": "2027-01-01-1045-HYUNDAI-1840-PE",
@@ -387,22 +394,29 @@
       "targetT1": 63.25,
       "targetT2": 77.85,
       "targetT3": 92.45,
-      "partials": [],
-      "remainingPct": 100,
-      "beActive": false,
-      "trailSL": null,
-      "maxFavPrice": 48.65,
+      "partials": [
+        {
+          "level": "T1",
+          "price": 63.25,
+          "time": "11:10:00",
+          "pctClosed": 50
+        }
+      ],
+      "remainingPct": 50,
+      "beActive": true,
+      "trailSL": 54.49,
+      "maxFavPrice": 63.25,
       "exitPrice": null,
       "exitTime": null,
       "exitDate": null,
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 58.65,
-      "livePnlPct": 20.55,
-      "mfePct": 20.55,
+      "livePrice": 60.3,
+      "livePnlPct": 23.95,
+      "mfePct": 30.01,
       "maePct": -2.36,
-      "replayedTo": 1798781100000
+      "replayedTo": 1798783800000
     },
     {
       "id": "2027-01-01-1045-M&M-3600-CE",
@@ -499,14 +513,14 @@
       "pnlPct": null,
       "exitReason": null,
       "note": "",
-      "livePrice": 50.8,
-      "livePnlPct": -2.03,
-      "mfePct": 0.29,
+      "livePrice": 53,
+      "livePnlPct": 2.22,
+      "mfePct": 2.22,
       "maePct": -11.48,
-      "replayedTo": 1798781100000
+      "replayedTo": 1798783800000
     }
   ],
-  "lastUpdated": "2027-01-01T05:31:01.798Z",
+  "lastUpdated": "2027-01-01T06:17:59.505Z",
   "upstoxId": "132199",
   "date": "2027-01-01",
   "stats": {
